@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-23T19:15:03.504Z",
+ "generado": "2026-12-23T19:58:24.141Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-23T19:15:03.504Z",
+   "ultimo_ok": "2026-12-23T19:58:24.141Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-23T19:15:03.504Z",
+   "ultimo_ok": "2026-12-23T19:58:24.141Z",
    "error": null,
-   "lectura": "2026-12-23T19:04:43.034Z"
+   "lectura": "2026-12-23T19:48:09.969Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-23T19:15:03.504Z",
+   "ultimo_ok": "2026-12-23T19:58:24.141Z",
    "error": null
   }
  },
@@ -142,6 +142,18 @@
    "lat": -33.675,
    "lon": -71.2283,
    "cambio": "2026-12-23T19:04:43.034Z"
+  },
+  {
+   "id": "918096651",
+   "nombre": "El Guanaco Chico",
+   "estado": "En combate",
+   "comuna": "Teno",
+   "region": "Maule",
+   "superficie_ha": 0.6,
+   "inicio": "2026-12-23",
+   "lat": -34.8433,
+   "lon": -71.1734,
+   "cambio": "2026-12-23T19:33:28.541Z"
   }
  ],
  "dudosos": [],
