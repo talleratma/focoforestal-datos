@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-23T13:58:51.439Z",
+ "generado": "2026-12-23T15:48:09.560Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-23T13:58:51.439Z",
+   "ultimo_ok": "2026-12-23T15:48:09.560Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-23T13:58:51.439Z",
+   "ultimo_ok": "2026-12-23T15:48:09.560Z",
    "error": null,
-   "lectura": "2026-12-23T13:47:39.192Z"
+   "lectura": "2026-12-23T15:47:29.572Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-23T13:58:51.439Z",
+   "ultimo_ok": "2026-12-23T15:48:09.560Z",
    "error": null
   }
  },
@@ -122,14 +122,14 @@
   {
    "id": "917900593",
    "nombre": "El Prado A y B Part.",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Mulchén",
    "region": "Biobío",
    "superficie_ha": 1.95,
    "inicio": "2026-12-22",
    "lat": -37.9197,
    "lon": -72.1311,
-   "cambio": "2026-12-23T12:33:15.224Z"
+   "cambio": "2026-12-23T14:04:33.480Z"
   }
  ],
  "dudosos": [],
