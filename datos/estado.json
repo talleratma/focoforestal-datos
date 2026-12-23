@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-23T18:15:34.108Z",
+ "generado": "2026-12-23T19:15:03.504Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-23T18:15:34.108Z",
+   "ultimo_ok": "2026-12-23T19:15:03.504Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-23T18:15:34.108Z",
+   "ultimo_ok": "2026-12-23T19:15:03.504Z",
    "error": null,
-   "lectura": "2026-12-23T18:04:59.266Z"
+   "lectura": "2026-12-23T19:04:43.034Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-23T18:15:34.108Z",
+   "ultimo_ok": "2026-12-23T19:15:03.504Z",
    "error": null
   }
  },
@@ -132,16 +132,16 @@
    "cambio": "2026-12-23T14:04:33.480Z"
   },
   {
-   "id": "918043995",
-   "nombre": "La Florida",
-   "estado": "Controlado",
-   "comuna": "Parral",
-   "region": "Maule",
-   "superficie_ha": 2.5,
+   "id": "918092351",
+   "nombre": "Vicuña Mackenna 2",
+   "estado": "En combate",
+   "comuna": "Melipilla",
+   "region": "Metropolitana",
+   "superficie_ha": 0.01,
    "inicio": "2026-12-23",
-   "lat": -36.0858,
-   "lon": -71.9069,
-   "cambio": "2026-12-23T18:04:59.266Z"
+   "lat": -33.675,
+   "lon": -71.2283,
+   "cambio": "2026-12-23T19:04:43.034Z"
   }
  ],
  "dudosos": [],
