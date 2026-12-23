@@ -49,7 +49,8 @@ export function leerFoco(f) {
 export const nombrePropio = s => (s || 'Sin nombre').replace(/\/\/.*$/, '').trim().toLocaleLowerCase('es').replace(/(^|[\s\-(.])(\p{L})/gu, (_, a, b) => a + b.toLocaleUpperCase('es'))
   .replace(/ (De|Del|La|Las|Los|El|Y|En)(?= )/g, m => m.toLowerCase()).replace(/\b(Ii|Iii|Iv|Km)\b/g, m => m === 'Km' ? 'km' : m.toUpperCase()).replace(/\b\p{L}{2}-\d+/gu, m => m.toUpperCase());
 export const activo = f => !/extinguido/i.test(f.estado);
-export const enCombate = f => /combate/i.test(f.estado);
+// Activo y sin controlar. Un estado nuevo o desconocido (por ejemplo "En trayecto") cuenta como peligroso.
+export const enCombate = f => activo(f) && !/controlado|observaci/i.test(f.estado);
 
 // Solo une alerta y foco si hay un único candidato. Ante la duda, no inventa.
 export function cruzar(al, focos) {
