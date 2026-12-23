@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-23T15:48:09.560Z",
+ "generado": "2026-12-23T16:32:20.997Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-23T15:48:09.560Z",
+   "ultimo_ok": "2026-12-23T16:32:20.997Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-23T15:48:09.560Z",
+   "ultimo_ok": "2026-12-23T16:32:20.997Z",
    "error": null,
-   "lectura": "2026-12-23T15:47:29.572Z"
+   "lectura": "2026-12-23T16:18:27.715Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-23T15:48:09.560Z",
+   "ultimo_ok": "2026-12-23T16:32:20.997Z",
    "error": null
   }
  },
@@ -130,6 +130,18 @@
    "lat": -37.9197,
    "lon": -72.1311,
    "cambio": "2026-12-23T14:04:33.480Z"
+  },
+  {
+   "id": "918034064",
+   "nombre": "Camino la Farfana",
+   "estado": "En combate",
+   "comuna": "Maipú",
+   "region": "Metropolitana",
+   "superficie_ha": 0.01,
+   "inicio": "2026-12-23",
+   "lat": -33.4811,
+   "lon": -70.7802,
+   "cambio": "2026-12-23T16:18:27.715Z"
   }
  ],
  "dudosos": [],
