@@ -1,3 +1,4 @@
 hora_utc,senapred_ok,senapred_ms,alertas_total,alertas_forestales,con_coordenada,conaf_ok,conaf_ms,focos_total,focos_activos,atraso_conaf_min,telegram_ok,telegram_ms,evacuaciones_24h,errores
 2026-12-23T02:23:34.215Z,true,1461,22,2,0,true,338,753,5,5.9,true,519,0,""
 2026-12-23T02:50:50.816Z,true,2018,22,2,0,true,434,753,5,3.4,true,640,0,""
+2026-12-23T03:20:49.987Z,true,1428,22,2,0,true,372,753,5,3.5,true,489,0,""
