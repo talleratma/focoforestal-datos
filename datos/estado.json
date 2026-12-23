@@ -1,0 +1,137 @@
+{
+ "generado": "2026-12-23T02:23:34.215Z",
+ "fuentes": {
+  "senapred": {
+   "ok": true,
+   "ultimo_ok": "2026-12-23T02:23:34.215Z",
+   "error": null
+  },
+  "conaf": {
+   "ok": true,
+   "ultimo_ok": "2026-12-23T02:23:34.215Z",
+   "error": null,
+   "lectura": "2026-12-23T02:17:41.146Z"
+  },
+  "telegram": {
+   "ok": true,
+   "ultimo_ok": "2026-12-23T02:23:34.215Z",
+   "error": null
+  }
+ },
+ "alertas": [
+  {
+   "id": "7bbd5e50-43da-49e4-be91-c682d07982bb",
+   "nivel": "preventiva",
+   "titulo": "Se declara Alerta Temprana Preventiva para las provincias de Copiapó y Huasco por amenaza de incendios forestales",
+   "comunas": [],
+   "provincias": [
+    "Copiapó",
+    "Huasco"
+   ],
+   "region": "Región de Atacama",
+   "cancelada": false,
+   "claves": {
+    "comunas": [],
+    "provincias": [
+     "copiapo",
+     "huasco"
+    ],
+    "region": null
+   },
+   "fecha": "2026-12-19T21:43:31.3131-03:00",
+   "incendio": null,
+   "superficie_ha": null,
+   "estado": null,
+   "texto": "De acuerdo con el análisis del riesgo por parte de CONAF en relación con la Alerta Meteorológica AA211 de la Dirección Meteorológica de Chile (DMC) por evento de altas temperaturas extremas (máximas entre 32 y 38°C) en sectores de cordillera de la costa, valles, pampa y precordillera de la región entre el 20 y 22 de diciembre, señala que existen zonas en las provincias de Copiapó y Huasco con alta probabilidad de generación y propagación de incendios forestales.\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED declara Alerta Temprana Preventiva Provincial, por amenaza de incendios forestales, vigente a contar de hoy y hasta que las condiciones así lo ameriten.\nA partir de la declaración de Alerta Temprana Preventiva por amenaza de incendios forestales, se refuerza el llamado a las personas que eviten el uso del fuego al aire libre, no realicen actividades que puedan ocasionar chispas en zonas de vegetación -como utilización de maquinaria- e informen de inmediato la presencia de humo o focos de incendio a los organismos de respuesta. Por otra parte, el SINAPRED refuerza la vigilancia permanente del territorio generando el alistamiento de capacidades operativas para responder oportunamente.",
+   "enlace": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-provincias-de-copiapo-y-huasco-por-amenaza-de-incendios-forestales-2026-12-19-21-44-30",
+   "cruce": "sin nombre de incendio",
+   "foco": null
+  },
+  {
+   "id": "0b2752b0-136e-45dd-99aa-857c2a3ea9fc",
+   "nivel": "preventiva",
+   "titulo": "Se declara Alerta Temprana Preventiva para la Región de Coquimbo por amenaza de incendios forestales",
+   "comunas": [],
+   "provincias": [],
+   "region": "Región de Coquimbo",
+   "cancelada": false,
+   "claves": {
+    "comunas": [],
+    "provincias": [],
+    "region": "coquimbo"
+   },
+   "fecha": "2026-12-16T16:19:04.044-03:00",
+   "incendio": null,
+   "superficie_ha": null,
+   "estado": null,
+   "texto": "De acuerdo con la información proporcionada por CONAF, tras el análisis técnico del Aviso CNA B10-01/2026, de los Mapas de Riesgo y el informe de Botón Rojo preparado por el Departamento de Desarrollo e Investigación de la gerencia de protección contra incendios forestales de CONAF, prevé un aumento de las condiciones para el inicio y propagación de incendios de forestales.\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED Coquimbo declara Alerta Temprana Preventiva Regional por amenaza de incendios forestales, vigente a contar de hoy y hasta que las condiciones así lo ameriten. La declaración de dicha alerta se constituye como un estado de reforzamiento de la vigilancia, mediante el monitoreo preciso y riguroso de las condiciones de riesgo y las respectivas vulnerabilidades asociadas a la amenaza, coordinando y activando al Sistema Nacional de Prevención y Respuesta ante Desastres con el fin de actuar oportunamente frente a eventuales situaciones de emergencia.",
+   "enlace": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-coquimbo-por-amenaza-de-incendios-forestales-2026-12-16-16-21-18",
+   "cruce": "sin nombre de incendio",
+   "foco": null
+  }
+ ],
+ "focos": [
+  {
+   "id": "910658886",
+   "nombre": "El Cipres",
+   "estado": "Bajo observación",
+   "comuna": "Ancud",
+   "region": "Los Lagos",
+   "superficie_ha": 6.7,
+   "inicio": "2026-11-28",
+   "lat": -41.9741,
+   "lon": -73.622,
+   "cambio": "2026-12-18T16:48:18.420Z"
+  },
+  {
+   "id": "911164799",
+   "nombre": "Caracol 2",
+   "estado": "En combate",
+   "comuna": "San Pablo",
+   "region": "Los Lagos",
+   "superficie_ha": 1.9,
+   "inicio": "2026-11-30",
+   "lat": -40.4334,
+   "lon": -73.1541,
+   "cambio": "2026-12-15T23:24:50.168Z"
+  },
+  {
+   "id": "911585497",
+   "nombre": "La Estación",
+   "estado": "Bajo observación",
+   "comuna": "Ancud",
+   "region": "Los Lagos",
+   "superficie_ha": 3.2,
+   "inicio": "2026-12-01",
+   "lat": -42.2352,
+   "lon": -73.7541,
+   "cambio": "2026-12-18T16:04:34.387Z"
+  },
+  {
+   "id": "917573942",
+   "nombre": "Pitraco HJ-496",
+   "estado": "Controlado",
+   "comuna": "Galvarino",
+   "region": "La Araucanía",
+   "superficie_ha": 2.2,
+   "inicio": "2026-12-22",
+   "lat": -38.5111,
+   "lon": -72.7914,
+   "cambio": "2026-12-22T19:17:22.476Z"
+  },
+  {
+   "id": "917885445",
+   "nombre": "12 de Febrero 2",
+   "estado": "En trayecto",
+   "comuna": "San Felipe",
+   "region": "Valparaíso",
+   "superficie_ha": 0.0606,
+   "inicio": "2026-12-22",
+   "lat": -32.7617,
+   "lon": -70.7239,
+   "cambio": "2026-12-23T02:17:41.146Z"
+  }
+ ],
+ "dudosos": [],
+ "evacuaciones": []
+}
