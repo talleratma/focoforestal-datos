@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-23T16:32:20.997Z",
+ "generado": "2026-12-23T17:22:51.767Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-23T16:32:20.997Z",
+   "ultimo_ok": "2026-12-23T17:22:51.767Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-23T16:32:20.997Z",
+   "ultimo_ok": "2026-12-23T17:22:51.767Z",
    "error": null,
-   "lectura": "2026-12-23T16:18:27.715Z"
+   "lectura": "2026-12-23T17:18:19.243Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-23T16:32:20.997Z",
+   "ultimo_ok": "2026-12-23T17:22:51.767Z",
    "error": null
   }
  },
@@ -134,14 +134,26 @@
   {
    "id": "918034064",
    "nombre": "Camino la Farfana",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Maipú",
    "region": "Metropolitana",
    "superficie_ha": 0.01,
    "inicio": "2026-12-23",
    "lat": -33.4811,
    "lon": -70.7802,
-   "cambio": "2026-12-23T16:18:27.715Z"
+   "cambio": "2026-12-23T16:48:23.180Z"
+  },
+  {
+   "id": "918043995",
+   "nombre": "La Florida",
+   "estado": "En combate",
+   "comuna": "Parral",
+   "region": "Maule",
+   "superficie_ha": 1,
+   "inicio": "2026-12-23",
+   "lat": -36.0858,
+   "lon": -71.9069,
+   "cambio": "2026-12-23T17:03:12.419Z"
   }
  ],
  "dudosos": [],
