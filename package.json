@@ -1,0 +1,1 @@
+{"name":"focoforestal-datos","private":true,"type":"module","scripts":{"start":"node recolector.mjs"},"dependencies":{"playwright":"^1.49.0"}}
