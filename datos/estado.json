@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-24T18:21:18.862Z",
+ "generado": "2026-12-24T19:13:38.253Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T18:21:18.862Z",
+   "ultimo_ok": "2026-12-24T19:13:38.253Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T18:21:18.862Z",
+   "ultimo_ok": "2026-12-24T19:13:38.253Z",
    "error": null,
-   "lectura": "2026-12-24T18:17:33.139Z"
+   "lectura": "2026-12-24T19:03:59.072Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T18:21:18.862Z",
+   "ultimo_ok": "2026-12-24T19:13:38.253Z",
    "error": null
   }
  },
@@ -100,26 +100,26 @@
   {
    "id": "918341513",
    "nombre": "Victoria de Viluco",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Buin",
    "region": "Metropolitana",
    "superficie_ha": 16,
    "inicio": "2026-12-24",
    "lat": -33.8156,
    "lon": -70.7801,
-   "cambio": "2026-12-24T18:17:33.139Z"
+   "cambio": "2026-12-24T18:48:09.174Z"
   },
   {
-   "id": "918374625",
-   "nombre": "El  Bolsico 2",
-   "estado": "Controlado",
-   "comuna": "Río Claro",
-   "region": "Maule",
-   "superficie_ha": 1.3,
+   "id": "918447294",
+   "nombre": "Reina Norte",
+   "estado": "En combate",
+   "comuna": "Colina",
+   "region": "Metropolitana",
+   "superficie_ha": 2,
    "inicio": "2026-12-24",
-   "lat": -35.2527,
-   "lon": -71.2005,
-   "cambio": "2026-12-24T17:03:59.435Z"
+   "lat": -33.1784,
+   "lon": -70.6793,
+   "cambio": "2026-12-24T19:03:59.072Z"
   }
  ],
  "dudosos": [],
