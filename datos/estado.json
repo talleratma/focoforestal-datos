@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-24T19:57:13.986Z",
+ "generado": "2026-12-24T20:40:25.888Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T19:57:13.986Z",
+   "ultimo_ok": "2026-12-24T20:40:25.888Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T19:57:13.986Z",
+   "ultimo_ok": "2026-12-24T20:40:25.888Z",
    "error": null,
-   "lectura": "2026-12-24T19:48:22.382Z"
+   "lectura": "2026-12-24T20:33:22.228Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T19:57:13.986Z",
+   "ultimo_ok": "2026-12-24T20:40:25.888Z",
    "error": null
   }
  },
@@ -120,6 +120,30 @@
    "lat": -33.1784,
    "lon": -70.6793,
    "cambio": "2026-12-24T19:48:22.382Z"
+  },
+  {
+   "id": "918483024",
+   "nombre": "Camino Lo Echevers 2",
+   "estado": "En combate",
+   "comuna": "Lampa",
+   "region": "Metropolitana",
+   "superficie_ha": 1,
+   "inicio": "2026-12-24",
+   "lat": -33.3494,
+   "lon": -70.8156,
+   "cambio": "2026-12-24T20:18:11.537Z"
+  },
+  {
+   "id": "918486122",
+   "nombre": "Las Cabritas",
+   "estado": "Controlado",
+   "comuna": "Calera",
+   "region": "Valparaíso",
+   "superficie_ha": 0.01,
+   "inicio": "2026-12-24",
+   "lat": -32.8053,
+   "lon": -71.1769,
+   "cambio": "2026-12-24T20:33:22.228Z"
   }
  ],
  "dudosos": [],
