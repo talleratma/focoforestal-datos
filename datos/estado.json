@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-24T21:21:20.971Z",
+ "generado": "2026-12-24T21:58:04.460Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T21:21:20.971Z",
+   "ultimo_ok": "2026-12-24T21:58:04.460Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T21:21:20.971Z",
+   "ultimo_ok": "2026-12-24T21:58:04.460Z",
    "error": null,
-   "lectura": "2026-12-24T21:18:29.475Z"
+   "lectura": "2026-12-24T21:48:11.894Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T21:21:20.971Z",
+   "ultimo_ok": "2026-12-24T21:58:04.460Z",
    "error": null
   }
  },
@@ -100,38 +100,26 @@
   {
    "id": "918483024",
    "nombre": "Camino Lo Echevers 2",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Lampa",
    "region": "Metropolitana",
-   "superficie_ha": 1,
+   "superficie_ha": 0.5,
    "inicio": "2026-12-24",
    "lat": -33.3494,
    "lon": -70.8156,
-   "cambio": "2026-12-24T20:18:11.537Z"
+   "cambio": "2026-12-24T21:48:11.894Z"
   },
   {
-   "id": "918500508",
-   "nombre": "Malteria Baja",
-   "estado": "Controlado",
-   "comuna": "Calera",
-   "region": "Valparaíso",
-   "superficie_ha": 0.2,
+   "id": "918510135",
+   "nombre": "Los Turista 2",
+   "estado": "En combate",
+   "comuna": "Recoleta",
+   "region": "Metropolitana",
+   "superficie_ha": 0.1,
    "inicio": "2026-12-24",
-   "lat": -32.7757,
-   "lon": -71.2098,
-   "cambio": "2026-12-24T21:18:29.475Z"
-  },
-  {
-   "id": "918487316",
-   "nombre": "Pichirenaico",
-   "estado": "Controlado",
-   "comuna": "Negrete",
-   "region": "Biobío",
-   "superficie_ha": 0.4,
-   "inicio": "2026-12-24",
-   "lat": -37.6592,
-   "lon": -72.5856,
-   "cambio": "2026-12-24T21:18:29.475Z"
+   "lat": -33.3961,
+   "lon": -70.6221,
+   "cambio": "2026-12-24T21:48:11.894Z"
   }
  ],
  "dudosos": [],
