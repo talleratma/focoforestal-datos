@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-24T14:50:15.860Z",
+ "generado": "2026-12-24T15:32:18.863Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T14:50:15.860Z",
+   "ultimo_ok": "2026-12-24T15:32:18.863Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T14:50:15.860Z",
+   "ultimo_ok": "2026-12-24T15:32:18.863Z",
    "error": null,
-   "lectura": "2026-12-24T14:48:33.930Z"
+   "lectura": "2026-12-24T15:18:11.677Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T14:50:15.860Z",
+   "ultimo_ok": "2026-12-24T15:32:18.863Z",
    "error": null
   }
  },
@@ -98,16 +98,16 @@
    "cambio": "2026-12-22T19:17:22.476Z"
   },
   {
-   "id": "918331956",
-   "nombre": "km 20 Lluta",
-   "estado": "Controlado",
-   "comuna": "Arica",
-   "region": "Arica y Parinacota",
-   "superficie_ha": 0.6,
+   "id": "918341513",
+   "nombre": "Victoria de Viluco",
+   "estado": "En combate",
+   "comuna": "Buin",
+   "region": "Metropolitana",
+   "superficie_ha": 5,
    "inicio": "2026-12-24",
-   "lat": -18.4153,
-   "lon": -70.1085,
-   "cambio": "2026-12-24T14:48:33.930Z"
+   "lat": -33.8156,
+   "lon": -70.7801,
+   "cambio": "2026-12-24T15:04:22.149Z"
   }
  ],
  "dudosos": [],
