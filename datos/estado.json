@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-24T16:20:26.058Z",
+ "generado": "2026-12-24T17:07:15.626Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T16:20:26.058Z",
+   "ultimo_ok": "2026-12-24T17:07:15.626Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T16:20:26.058Z",
+   "ultimo_ok": "2026-12-24T17:07:15.626Z",
    "error": null,
-   "lectura": "2026-12-24T16:17:27.063Z"
+   "lectura": "2026-12-24T17:03:59.435Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T16:20:26.058Z",
+   "ultimo_ok": "2026-12-24T17:07:15.626Z",
    "error": null
   }
  },
@@ -112,14 +112,14 @@
   {
    "id": "918374625",
    "nombre": "El  Bolsico 2",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Río Claro",
    "region": "Maule",
-   "superficie_ha": 0.5,
+   "superficie_ha": 1.3,
    "inicio": "2026-12-24",
-   "lat": -35.2514,
-   "lon": -71.1994,
-   "cambio": "2026-12-24T16:17:27.063Z"
+   "lat": -35.2527,
+   "lon": -71.2005,
+   "cambio": "2026-12-24T17:03:59.435Z"
   }
  ],
  "dudosos": [],
