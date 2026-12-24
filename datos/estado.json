@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-24T17:46:12.223Z",
+ "generado": "2026-12-24T18:21:18.862Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T17:46:12.223Z",
+   "ultimo_ok": "2026-12-24T18:21:18.862Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T17:46:12.223Z",
+   "ultimo_ok": "2026-12-24T18:21:18.862Z",
    "error": null,
-   "lectura": "2026-12-24T17:33:45.896Z"
+   "lectura": "2026-12-24T18:17:33.139Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T17:46:12.223Z",
+   "ultimo_ok": "2026-12-24T18:21:18.862Z",
    "error": null
   }
  },
@@ -103,11 +103,11 @@
    "estado": "En combate",
    "comuna": "Buin",
    "region": "Metropolitana",
-   "superficie_ha": 14,
+   "superficie_ha": 16,
    "inicio": "2026-12-24",
    "lat": -33.8156,
    "lon": -70.7801,
-   "cambio": "2026-12-24T16:17:27.063Z"
+   "cambio": "2026-12-24T18:17:33.139Z"
   },
   {
    "id": "918374625",
