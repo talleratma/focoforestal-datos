@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-24T19:13:38.253Z",
+ "generado": "2026-12-24T19:57:13.986Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T19:13:38.253Z",
+   "ultimo_ok": "2026-12-24T19:57:13.986Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T19:13:38.253Z",
+   "ultimo_ok": "2026-12-24T19:57:13.986Z",
    "error": null,
-   "lectura": "2026-12-24T19:03:59.072Z"
+   "lectura": "2026-12-24T19:48:22.382Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T19:13:38.253Z",
+   "ultimo_ok": "2026-12-24T19:57:13.986Z",
    "error": null
   }
  },
@@ -115,11 +115,11 @@
    "estado": "En combate",
    "comuna": "Colina",
    "region": "Metropolitana",
-   "superficie_ha": 2,
+   "superficie_ha": 9,
    "inicio": "2026-12-24",
    "lat": -33.1784,
    "lon": -70.6793,
-   "cambio": "2026-12-24T19:03:59.072Z"
+   "cambio": "2026-12-24T19:48:22.382Z"
   }
  ],
  "dudosos": [],
