@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-24T20:40:25.888Z",
+ "generado": "2026-12-24T21:21:20.971Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T20:40:25.888Z",
+   "ultimo_ok": "2026-12-24T21:21:20.971Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T20:40:25.888Z",
+   "ultimo_ok": "2026-12-24T21:21:20.971Z",
    "error": null,
-   "lectura": "2026-12-24T20:33:22.228Z"
+   "lectura": "2026-12-24T21:18:29.475Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T20:40:25.888Z",
+   "ultimo_ok": "2026-12-24T21:21:20.971Z",
    "error": null
   }
  },
@@ -98,30 +98,6 @@
    "cambio": "2026-12-22T19:17:22.476Z"
   },
   {
-   "id": "918341513",
-   "nombre": "Victoria de Viluco",
-   "estado": "Controlado",
-   "comuna": "Buin",
-   "region": "Metropolitana",
-   "superficie_ha": 16,
-   "inicio": "2026-12-24",
-   "lat": -33.8156,
-   "lon": -70.7801,
-   "cambio": "2026-12-24T18:48:09.174Z"
-  },
-  {
-   "id": "918447294",
-   "nombre": "Reina Norte",
-   "estado": "En combate",
-   "comuna": "Colina",
-   "region": "Metropolitana",
-   "superficie_ha": 9,
-   "inicio": "2026-12-24",
-   "lat": -33.1784,
-   "lon": -70.6793,
-   "cambio": "2026-12-24T19:48:22.382Z"
-  },
-  {
    "id": "918483024",
    "nombre": "Camino Lo Echevers 2",
    "estado": "En combate",
@@ -134,16 +110,28 @@
    "cambio": "2026-12-24T20:18:11.537Z"
   },
   {
-   "id": "918486122",
-   "nombre": "Las Cabritas",
+   "id": "918500508",
+   "nombre": "Malteria Baja",
    "estado": "Controlado",
    "comuna": "Calera",
    "region": "Valparaíso",
-   "superficie_ha": 0.01,
+   "superficie_ha": 0.2,
    "inicio": "2026-12-24",
-   "lat": -32.8053,
-   "lon": -71.1769,
-   "cambio": "2026-12-24T20:33:22.228Z"
+   "lat": -32.7757,
+   "lon": -71.2098,
+   "cambio": "2026-12-24T21:18:29.475Z"
+  },
+  {
+   "id": "918487316",
+   "nombre": "Pichirenaico",
+   "estado": "Controlado",
+   "comuna": "Negrete",
+   "region": "Biobío",
+   "superficie_ha": 0.4,
+   "inicio": "2026-12-24",
+   "lat": -37.6592,
+   "lon": -72.5856,
+   "cambio": "2026-12-24T21:18:29.475Z"
   }
  ],
  "dudosos": [],
