@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-24T13:59:01.589Z",
+ "generado": "2026-12-24T14:50:15.860Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T13:59:01.589Z",
+   "ultimo_ok": "2026-12-24T14:50:15.860Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T13:59:01.589Z",
+   "ultimo_ok": "2026-12-24T14:50:15.860Z",
    "error": null,
-   "lectura": "2026-12-24T13:48:26.273Z"
+   "lectura": "2026-12-24T14:48:33.930Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T13:59:01.589Z",
+   "ultimo_ok": "2026-12-24T14:50:15.860Z",
    "error": null
   }
  },
@@ -96,6 +96,18 @@
    "lat": -38.5111,
    "lon": -72.7914,
    "cambio": "2026-12-22T19:17:22.476Z"
+  },
+  {
+   "id": "918331956",
+   "nombre": "km 20 Lluta",
+   "estado": "Controlado",
+   "comuna": "Arica",
+   "region": "Arica y Parinacota",
+   "superficie_ha": 0.6,
+   "inicio": "2026-12-24",
+   "lat": -18.4153,
+   "lon": -70.1085,
+   "cambio": "2026-12-24T14:48:33.930Z"
   }
  ],
  "dudosos": [],
