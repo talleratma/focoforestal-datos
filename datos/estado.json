@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-24T23:26:16.558Z",
+ "generado": "2026-12-25T00:07:24.948Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T23:26:16.558Z",
+   "ultimo_ok": "2026-12-25T00:07:24.948Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T23:26:16.558Z",
+   "ultimo_ok": "2026-12-25T00:07:24.948Z",
    "error": null,
-   "lectura": "2026-12-24T23:17:21.094Z"
+   "lectura": "2026-12-25T00:04:54.213Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-24T23:26:16.558Z",
+   "ultimo_ok": "2026-12-25T00:07:24.948Z",
    "error": null
   }
  },
@@ -100,14 +100,26 @@
   {
    "id": "918529742",
    "nombre": "Cerro la Virgen",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Los Andes",
    "region": "Valparaíso",
-   "superficie_ha": 1,
+   "superficie_ha": 0.4,
    "inicio": "2026-12-24",
    "lat": -32.838,
    "lon": -70.5941,
-   "cambio": "2026-12-24T23:04:11.379Z"
+   "cambio": "2026-12-24T23:48:57.857Z"
+  },
+  {
+   "id": "918544758",
+   "nombre": "Reina Norte 2",
+   "estado": "En combate",
+   "comuna": "Colina",
+   "region": "Metropolitana",
+   "superficie_ha": 4,
+   "inicio": "2026-12-24",
+   "lat": -33.1786,
+   "lon": -70.6769,
+   "cambio": "2026-12-24T23:48:57.857Z"
   }
  ],
  "dudosos": [],
