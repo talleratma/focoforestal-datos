@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-25T18:26:00.771Z",
+ "generado": "2026-12-25T19:21:27.857Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T18:26:00.771Z",
+   "ultimo_ok": "2026-12-25T19:21:27.857Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T18:26:00.771Z",
+   "ultimo_ok": "2026-12-25T19:21:27.857Z",
    "error": null,
-   "lectura": "2026-12-25T18:18:20.547Z"
+   "lectura": "2026-12-25T19:17:29.011Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T18:26:00.771Z",
+   "ultimo_ok": "2026-12-25T19:21:27.857Z",
    "error": null
   }
  },
@@ -98,28 +98,16 @@
    "cambio": "2026-12-22T19:17:22.476Z"
   },
   {
-   "id": "918735648",
-   "nombre": "Reina Norte 3",
-   "estado": "Controlado",
-   "comuna": "Colina",
-   "region": "Metropolitana",
-   "superficie_ha": 0.09,
-   "inicio": "2026-12-25",
-   "lat": -33.1998,
-   "lon": -70.6839,
-   "cambio": "2026-12-25T17:48:42.897Z"
-  },
-  {
    "id": "918737847",
    "nombre": "El Condor",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Teno",
    "region": "Maule",
-   "superficie_ha": 0.5,
+   "superficie_ha": 3.4,
    "inicio": "2026-12-25",
    "lat": -34.8927,
    "lon": -71.0051,
-   "cambio": "2026-12-25T18:18:20.547Z"
+   "cambio": "2026-12-25T19:17:29.011Z"
   }
  ],
  "dudosos": [],
