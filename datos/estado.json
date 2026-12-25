@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-25T21:20:56.230Z",
+ "generado": "2026-12-25T21:54:53.100Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T21:20:56.230Z",
+   "ultimo_ok": "2026-12-25T21:54:53.100Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T21:20:56.230Z",
+   "ultimo_ok": "2026-12-25T21:54:53.100Z",
    "error": null,
-   "lectura": "2026-12-25T21:18:26.245Z"
+   "lectura": "2026-12-25T21:48:23.784Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T21:20:56.230Z",
+   "ultimo_ok": "2026-12-25T21:54:53.100Z",
    "error": null
   }
  },
@@ -132,18 +132,6 @@
    "cambio": "2026-12-25T19:47:37.560Z"
   },
   {
-   "id": "918775817",
-   "nombre": "El Hinojal",
-   "estado": "Controlado",
-   "comuna": "La Serena",
-   "region": "Coquimbo",
-   "superficie_ha": 3.76,
-   "inicio": "2026-12-25",
-   "lat": -29.9982,
-   "lon": -71.0588,
-   "cambio": "2026-12-25T20:47:30.644Z"
-  },
-  {
    "id": "918794345",
    "nombre": "San Alfonso",
    "estado": "En combate",
@@ -154,6 +142,18 @@
    "lat": -34.9016,
    "lon": -71.1828,
    "cambio": "2026-12-25T21:18:26.245Z"
+  },
+  {
+   "id": "918795816",
+   "nombre": "Cerro Colorado",
+   "estado": "En combate",
+   "comuna": "Renca",
+   "region": "Metropolitana",
+   "superficie_ha": 3,
+   "inicio": "2026-12-25",
+   "lat": -33.3952,
+   "lon": -70.7291,
+   "cambio": "2026-12-25T21:33:27.778Z"
   }
  ],
  "dudosos": [],
