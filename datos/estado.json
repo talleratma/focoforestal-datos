@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-25T03:35:48.498Z",
+ "generado": "2026-12-25T04:31:29.928Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T03:35:48.498Z",
+   "ultimo_ok": "2026-12-25T04:31:29.928Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T03:35:48.498Z",
+   "ultimo_ok": "2026-12-25T04:31:29.928Z",
    "error": null,
-   "lectura": "2026-12-25T03:33:09.388Z"
+   "lectura": "2026-12-25T04:18:31.896Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T03:35:48.498Z",
+   "ultimo_ok": "2026-12-25T04:31:29.928Z",
    "error": null
   }
  },
@@ -120,6 +120,18 @@
    "lat": -33.7101,
    "lon": -71.016,
    "cambio": "2026-12-25T02:33:17.017Z"
+  },
+  {
+   "id": "918576732",
+   "nombre": "El Manzanar 2",
+   "estado": "En combate",
+   "comuna": "Quillota",
+   "region": "Valparaíso",
+   "superficie_ha": 0.02,
+   "inicio": "2026-12-24",
+   "lat": -32.8941,
+   "lon": -71.3088,
+   "cambio": "2026-12-25T04:18:31.896Z"
   }
  ],
  "dudosos": [],
