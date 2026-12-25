@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-25T17:52:16.636Z",
+ "generado": "2026-12-25T18:26:00.771Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T17:52:16.636Z",
+   "ultimo_ok": "2026-12-25T18:26:00.771Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T17:52:16.636Z",
+   "ultimo_ok": "2026-12-25T18:26:00.771Z",
    "error": null,
-   "lectura": "2026-12-25T17:48:42.897Z"
+   "lectura": "2026-12-25T18:18:20.547Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T17:52:16.636Z",
+   "ultimo_ok": "2026-12-25T18:26:00.771Z",
    "error": null
   }
  },
@@ -98,18 +98,6 @@
    "cambio": "2026-12-22T19:17:22.476Z"
   },
   {
-   "id": "918724750",
-   "nombre": "Avenida el Sol",
-   "estado": "En combate",
-   "comuna": "Rancagua",
-   "region": "O'Higgins",
-   "superficie_ha": 1,
-   "inicio": "2026-12-25",
-   "lat": -34.1565,
-   "lon": -70.7074,
-   "cambio": "2026-12-25T17:48:42.897Z"
-  },
-  {
    "id": "918735648",
    "nombre": "Reina Norte 3",
    "estado": "Controlado",
@@ -120,6 +108,18 @@
    "lat": -33.1998,
    "lon": -70.6839,
    "cambio": "2026-12-25T17:48:42.897Z"
+  },
+  {
+   "id": "918737847",
+   "nombre": "El Condor",
+   "estado": "En combate",
+   "comuna": "Teno",
+   "region": "Maule",
+   "superficie_ha": 0.5,
+   "inicio": "2026-12-25",
+   "lat": -34.8927,
+   "lon": -71.0051,
+   "cambio": "2026-12-25T18:18:20.547Z"
   }
  ],
  "dudosos": [],
