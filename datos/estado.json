@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-25T15:00:48.101Z",
+ "generado": "2026-12-25T15:42:10.841Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T15:00:48.101Z",
+   "ultimo_ok": "2026-12-25T15:42:10.841Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T15:00:48.101Z",
+   "ultimo_ok": "2026-12-25T15:42:10.841Z",
    "error": null,
-   "lectura": "2026-12-25T14:47:30.279Z"
+   "lectura": "2026-12-25T15:33:27.991Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T15:00:48.101Z",
+   "ultimo_ok": "2026-12-25T15:42:10.841Z",
    "error": null
   }
  },
@@ -108,6 +108,18 @@
    "lat": -33.1786,
    "lon": -70.6769,
    "cambio": "2026-12-25T14:33:23.146Z"
+  },
+  {
+   "id": "918704569",
+   "nombre": "Santa Ana de Huique",
+   "estado": "En combate",
+   "comuna": "Palmilla",
+   "region": "O'Higgins",
+   "superficie_ha": 0.01,
+   "inicio": "2026-12-25",
+   "lat": -34.4726,
+   "lon": -71.3629,
+   "cambio": "2026-12-25T15:33:27.991Z"
   }
  ],
  "dudosos": [],
