@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-25T02:00:52.268Z",
+ "generado": "2026-12-25T02:51:10.944Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T02:00:52.268Z",
+   "ultimo_ok": "2026-12-25T02:51:10.944Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T02:00:52.268Z",
+   "ultimo_ok": "2026-12-25T02:51:10.944Z",
    "error": null,
-   "lectura": "2026-12-25T01:48:28.222Z"
+   "lectura": "2026-12-25T02:48:28.520Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T02:00:52.268Z",
+   "ultimo_ok": "2026-12-25T02:51:10.944Z",
    "error": null
   }
  },
@@ -112,14 +112,14 @@
   {
    "id": "918551433",
    "nombre": "Manuel Rodriguez",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Talagante",
    "region": "Metropolitana",
-   "superficie_ha": 0.1,
+   "superficie_ha": 0.2,
    "inicio": "2026-12-24",
    "lat": -33.7101,
    "lon": -71.016,
-   "cambio": "2026-12-25T00:48:05.786Z"
+   "cambio": "2026-12-25T02:33:17.017Z"
   }
  ],
  "dudosos": [],
