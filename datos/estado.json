@@ -1,24 +1,46 @@
 {
- "generado": "2026-12-25T19:57:04.714Z",
+ "generado": "2026-12-25T20:38:55.529Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T19:57:04.714Z",
+   "ultimo_ok": "2026-12-25T20:38:55.529Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T19:57:04.714Z",
+   "ultimo_ok": "2026-12-25T20:38:55.529Z",
    "error": null,
-   "lectura": "2026-12-25T19:47:37.560Z"
+   "lectura": "2026-12-25T20:33:20.878Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T19:57:04.714Z",
+   "ultimo_ok": "2026-12-25T20:38:55.529Z",
    "error": null
   }
  },
  "alertas": [
+  {
+   "id": "eace3b7e-4469-4251-bc95-204187913456",
+   "nivel": "preventiva",
+   "titulo": "Se declara Alerta Temprana Preventiva para la Región Metropolitana por amenaza de incendios forestales",
+   "comunas": [],
+   "provincias": [],
+   "region": "Región Metropolitana de Santiago",
+   "cancelada": false,
+   "claves": {
+    "comunas": [],
+    "provincias": [],
+    "region": "metropolitana"
+   },
+   "fecha": "2026-12-25T17:33:10.1010-03:00",
+   "incendio": null,
+   "superficie_ha": null,
+   "estado": null,
+   "texto": "Según el análisis técnico de CONAF las condiciones atmosféricas previstas determinan zonas con alta probabilidad de generación y propagación de incendios forestales.\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, en coordinación con la Delegación Presidencial Regional de Metropolitana de Santiago, la Dirección Regional de SENAPRED declara Alerta Temprana Preventiva Regional, por amenaza de incendios forestales, vigente a contar de hoy y hasta que las condiciones así lo ameriten.\nLa declaración de dicha alerta se constituye como un estado de reforzamiento de la vigilancia, mediante el monitoreo preciso y riguroso de las condiciones de riesgo y las respectivas vulnerabilidades asociadas a la amenaza, coordinando y activando al Sistema Nacional de Prevención y Respuesta ante Desastres con el fin de actuar oportunamente frente a eventuales situaciones de emergencia.\nSENAPRED recomienda a la población mantener los alrededores de viviendas despejados de vegetación y desechos que se puedan quemar; evitar fumar en lugares con vegetación que pueda arder; no encender fogatas ni manipular fuentes de calor en zonas cercanas a vegetación; e informarse a través del Visor Chile Preparado sobre las áreas con mayor riesgo de incendios forestales (https://web.senapred.cl/visor-chile-preparado/). En caso de observar humo o fuego en zonas de vegetación avisar a: CONAF (130), Bomberos (132), Carabineros (133) o PDI (134).",
+   "enlace": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-metropolitana-por-amenaza-de-incendios-forestales-2026-12-25-17-34-52",
+   "cruce": "sin nombre de incendio",
+   "foco": null
+  },
   {
    "id": "7bbd5e50-43da-49e4-be91-c682d07982bb",
    "nivel": "preventiva",
@@ -98,18 +120,6 @@
    "cambio": "2026-12-22T19:17:22.476Z"
   },
   {
-   "id": "918737847",
-   "nombre": "El Condor",
-   "estado": "Controlado",
-   "comuna": "Teno",
-   "region": "Maule",
-   "superficie_ha": 3.4,
-   "inicio": "2026-12-25",
-   "lat": -34.8927,
-   "lon": -71.0051,
-   "cambio": "2026-12-25T19:17:29.011Z"
-  },
-  {
    "id": "918771201",
    "nombre": "Monte Blanco",
    "estado": "En combate",
@@ -120,6 +130,30 @@
    "lat": -33.6615,
    "lon": -70.9898,
    "cambio": "2026-12-25T19:47:37.560Z"
+  },
+  {
+   "id": "918775817",
+   "nombre": "El Hinojal",
+   "estado": "En combate",
+   "comuna": "La Serena",
+   "region": "Coquimbo",
+   "superficie_ha": 0.01,
+   "inicio": "2026-12-25",
+   "lat": -29.9982,
+   "lon": -71.0588,
+   "cambio": "2026-12-25T20:33:20.878Z"
+  },
+  {
+   "id": "918778623",
+   "nombre": "Ruta 5 Norte km 176",
+   "estado": "En combate",
+   "comuna": "La Ligua",
+   "region": "Valparaíso",
+   "superficie_ha": 0.01,
+   "inicio": "2026-12-25",
+   "lat": -32.3129,
+   "lon": -71.4616,
+   "cambio": "2026-12-25T20:33:20.878Z"
   }
  ],
  "dudosos": [],
