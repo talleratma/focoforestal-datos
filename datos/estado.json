@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-25T05:28:14.435Z",
+ "generado": "2026-12-25T06:23:36.790Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T05:28:14.435Z",
+   "ultimo_ok": "2026-12-25T06:23:36.790Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T05:28:14.435Z",
+   "ultimo_ok": "2026-12-25T06:23:36.790Z",
    "error": null,
-   "lectura": "2026-12-25T05:18:09.089Z"
+   "lectura": "2026-12-25T06:17:43.401Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T05:28:14.435Z",
+   "ultimo_ok": "2026-12-25T06:23:36.790Z",
    "error": null
   }
  },
