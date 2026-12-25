@@ -1,24 +1,50 @@
 {
- "generado": "2026-12-25T21:54:53.100Z",
+ "generado": "2026-12-25T22:39:36.651Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T21:54:53.100Z",
+   "ultimo_ok": "2026-12-25T22:39:36.651Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T21:54:53.100Z",
+   "ultimo_ok": "2026-12-25T22:39:36.651Z",
    "error": null,
-   "lectura": "2026-12-25T21:48:23.784Z"
+   "lectura": "2026-12-25T22:33:16.547Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T21:54:53.100Z",
+   "ultimo_ok": "2026-12-25T22:39:36.651Z",
    "error": null
   }
  },
  "alertas": [
+  {
+   "id": "573bd558-49d8-4033-bd3c-778ba264c517",
+   "nivel": "roja",
+   "titulo": "Se declara Alerta Roja para la comuna de Renca por incendio forestal",
+   "comunas": [
+    "Renca"
+   ],
+   "provincias": [],
+   "region": "Región Metropolitana de Santiago",
+   "cancelada": false,
+   "claves": {
+    "comunas": [
+     "renca"
+    ],
+    "provincias": [],
+    "region": null
+   },
+   "fecha": "2026-12-25T19:01:28.2828-03:00",
+   "incendio": "Cerro Colorado",
+   "superficie_ha": 3,
+   "estado": "En combate",
+   "texto": "De acuerdo con la información técnica proporcionada por Conaf,respecto al incendio forestal en la comuna de Renca se informa el siguiente detalle:\nNombre del incendio\nCerro Colorado\nSuperficie\n3 (ha)\nEstado\nEn combate\nRecursos\nBomberos de Santiago, Quinta Normal y Ñuñoa; 3 brigadas y 1 técnico de Conaf; 1 aeronave y 1 aljibe.\nObservaciones\nIncendio se encuentra cercano a sectores poblados.\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, en coordinación con la Delegación Presidencial Regional de Metropolitana de Santiago, la Dirección Regional de SENAPRED declara Alerta Roja para la comuna de Renca por incendio forestal, vigente desde hoy y hasta que las condiciones del incendio así lo ameriten.\nCon esta declaración de Alerta Roja, se movilizarán todos los recursos necesarios y disponibles, en apoyo adicional a lo ya desplegado por CONAF, Bomberos y el Sistema Nacional de Prevención y Respuesta ante Desastres (SINAPRED) de esta forma, se actuará para controlar la situación, dada la extensión y severidad del evento.",
+   "enlace": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-renca-por-incendio-forestal-2026-12-25-19-02-37",
+   "cruce": "ok",
+   "foco": "918795816"
+  },
   {
    "id": "eace3b7e-4469-4251-bc95-204187913456",
    "nivel": "preventiva",
@@ -132,28 +158,28 @@
    "cambio": "2026-12-25T19:47:37.560Z"
   },
   {
-   "id": "918794345",
-   "nombre": "San Alfonso",
-   "estado": "En combate",
-   "comuna": "Curicó",
-   "region": "Maule",
-   "superficie_ha": 0.5,
-   "inicio": "2026-12-25",
-   "lat": -34.9016,
-   "lon": -71.1828,
-   "cambio": "2026-12-25T21:18:26.245Z"
-  },
-  {
    "id": "918795816",
    "nombre": "Cerro Colorado",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Renca",
    "region": "Metropolitana",
-   "superficie_ha": 3,
+   "superficie_ha": 4.7,
    "inicio": "2026-12-25",
    "lat": -33.3952,
    "lon": -70.7291,
-   "cambio": "2026-12-25T21:33:27.778Z"
+   "cambio": "2026-12-25T22:33:16.547Z"
+  },
+  {
+   "id": "918804620",
+   "nombre": "Teatro Casablanca",
+   "estado": "Controlado",
+   "comuna": "Casablanca",
+   "region": "Valparaíso",
+   "superficie_ha": 0.02,
+   "inicio": "2026-12-25",
+   "lat": -33.32,
+   "lon": -71.4136,
+   "cambio": "2026-12-25T22:18:17.054Z"
   }
  ],
  "dudosos": [],
