@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-25T20:38:55.529Z",
+ "generado": "2026-12-25T21:20:56.230Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T20:38:55.529Z",
+   "ultimo_ok": "2026-12-25T21:20:56.230Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T20:38:55.529Z",
+   "ultimo_ok": "2026-12-25T21:20:56.230Z",
    "error": null,
-   "lectura": "2026-12-25T20:33:20.878Z"
+   "lectura": "2026-12-25T21:18:26.245Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T20:38:55.529Z",
+   "ultimo_ok": "2026-12-25T21:20:56.230Z",
    "error": null
   }
  },
@@ -134,26 +134,26 @@
   {
    "id": "918775817",
    "nombre": "El Hinojal",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "La Serena",
    "region": "Coquimbo",
-   "superficie_ha": 0.01,
+   "superficie_ha": 3.76,
    "inicio": "2026-12-25",
    "lat": -29.9982,
    "lon": -71.0588,
-   "cambio": "2026-12-25T20:33:20.878Z"
+   "cambio": "2026-12-25T20:47:30.644Z"
   },
   {
-   "id": "918778623",
-   "nombre": "Ruta 5 Norte km 176",
+   "id": "918794345",
+   "nombre": "San Alfonso",
    "estado": "En combate",
-   "comuna": "La Ligua",
-   "region": "Valparaíso",
-   "superficie_ha": 0.01,
+   "comuna": "Curicó",
+   "region": "Maule",
+   "superficie_ha": 0.5,
    "inicio": "2026-12-25",
-   "lat": -32.3129,
-   "lon": -71.4616,
-   "cambio": "2026-12-25T20:33:20.878Z"
+   "lat": -34.9016,
+   "lon": -71.1828,
+   "cambio": "2026-12-25T21:18:26.245Z"
   }
  ],
  "dudosos": [],
