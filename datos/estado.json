@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-25T17:14:20.326Z",
+ "generado": "2026-12-25T17:52:16.636Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T17:14:20.326Z",
+   "ultimo_ok": "2026-12-25T17:52:16.636Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T17:14:20.326Z",
+   "ultimo_ok": "2026-12-25T17:52:16.636Z",
    "error": null,
-   "lectura": "2026-12-25T17:04:40.868Z"
+   "lectura": "2026-12-25T17:48:42.897Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T17:14:20.326Z",
+   "ultimo_ok": "2026-12-25T17:52:16.636Z",
    "error": null
   }
  },
@@ -98,16 +98,28 @@
    "cambio": "2026-12-22T19:17:22.476Z"
   },
   {
-   "id": "918714303",
-   "nombre": "Carlota Guzman",
+   "id": "918724750",
+   "nombre": "Avenida el Sol",
    "estado": "En combate",
-   "comuna": "Renca",
-   "region": "Metropolitana",
-   "superficie_ha": 0.4,
+   "comuna": "Rancagua",
+   "region": "O'Higgins",
+   "superficie_ha": 1,
    "inicio": "2026-12-25",
-   "lat": -33.411,
-   "lon": -70.7495,
-   "cambio": "2026-12-25T16:48:10.368Z"
+   "lat": -34.1565,
+   "lon": -70.7074,
+   "cambio": "2026-12-25T17:48:42.897Z"
+  },
+  {
+   "id": "918735648",
+   "nombre": "Reina Norte 3",
+   "estado": "Controlado",
+   "comuna": "Colina",
+   "region": "Metropolitana",
+   "superficie_ha": 0.09,
+   "inicio": "2026-12-25",
+   "lat": -33.1998,
+   "lon": -70.6839,
+   "cambio": "2026-12-25T17:48:42.897Z"
   }
  ],
  "dudosos": [],
