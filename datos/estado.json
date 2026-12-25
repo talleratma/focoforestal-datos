@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-25T14:20:14.595Z",
+ "generado": "2026-12-25T15:00:48.101Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T14:20:14.595Z",
+   "ultimo_ok": "2026-12-25T15:00:48.101Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T14:20:14.595Z",
+   "ultimo_ok": "2026-12-25T15:00:48.101Z",
    "error": null,
-   "lectura": "2026-12-25T14:18:16.573Z"
+   "lectura": "2026-12-25T14:47:30.279Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T14:20:14.595Z",
+   "ultimo_ok": "2026-12-25T15:00:48.101Z",
    "error": null
   }
  },
@@ -100,26 +100,14 @@
   {
    "id": "918544758",
    "nombre": "Reina Norte 2",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Colina",
    "region": "Metropolitana",
    "superficie_ha": 4,
    "inicio": "2026-12-24",
    "lat": -33.1786,
    "lon": -70.6769,
-   "cambio": "2026-12-24T23:48:57.857Z"
-  },
-  {
-   "id": "918551433",
-   "nombre": "Manuel Rodriguez",
-   "estado": "Controlado",
-   "comuna": "Talagante",
-   "region": "Metropolitana",
-   "superficie_ha": 0.2,
-   "inicio": "2026-12-24",
-   "lat": -33.7101,
-   "lon": -71.016,
-   "cambio": "2026-12-25T02:33:17.017Z"
+   "cambio": "2026-12-25T14:33:23.146Z"
   }
  ],
  "dudosos": [],
