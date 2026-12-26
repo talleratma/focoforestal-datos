@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-26T23:15:23.318Z",
+ "generado": "2026-12-26T23:48:33.810Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T23:15:23.318Z",
+   "ultimo_ok": "2026-12-26T23:48:33.810Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T23:15:23.318Z",
+   "ultimo_ok": "2026-12-26T23:48:33.810Z",
    "error": null,
    "lectura": "2026-12-26T22:18:56.996Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T23:15:23.318Z",
+   "ultimo_ok": "2026-12-26T23:48:33.810Z",
    "error": null
   }
  },
@@ -92,32 +92,6 @@
    "enlace": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-amenaza-de-incendios-forestales-2026-12-26-14-58-18",
    "cruce": "sin nombre de incendio",
    "foco": null
-  },
-  {
-   "id": "7156f372-8a84-4c2d-9e58-f6d5a43eb98b",
-   "nivel": "roja",
-   "titulo": "Se declara Alerta Roja para la comuna de Marchigüe por incendio forestal",
-   "comunas": [
-    "Marchigüe"
-   ],
-   "provincias": [],
-   "region": "Región del Libertador Gral. Bernardo O'Higgins",
-   "cancelada": false,
-   "claves": {
-    "comunas": [
-     "marchigue"
-    ],
-    "provincias": [],
-    "region": null
-   },
-   "fecha": "2026-12-26T14:44:19.1919-03:00",
-   "incendio": "Cancha Los Olivos",
-   "superficie_ha": 0.01,
-   "estado": "En combate",
-   "texto": "De acuerdo con la información técnica proporcionada por Conaf, respecto al incendio forestal en la comuna de Marchigüe se informa el siguiente detalle:\nNombre del incendio\nCancha Los Olivos\nSuperficie\n0.01 (ha)\nEstado\nEn combate\nRecursos\nBomberos de Marchigüe; 2 brigadas y 1 técnico de Conaf; 1 helicóptero de Conaf, 1 aljibes y 1 skidder de Conaf.\nObservaciones\nIncendio se encuentra cercano a sectores poblados.\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED declara Alerta Roja para la Comuna de Marchigüe por incendio forestal, vigente desde hoy y hasta que las condiciones del incendio así lo ameriten.\nCon esta declaración de Alerta Roja, se movilizarán todos los recursos necesarios y disponibles, en apoyo adicional a lo ya desplegado por CONAF, Bomberos y el Sistema Nacional de Prevención y Respuesta ante Desastres (SINAPRED) de esta forma, se actuará para controlar la situación, dada la extensión y severidad del evento.",
-   "enlace": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-marchige-por-incendio-forestal-2026-12-26-14-45-20",
-   "cruce": "ok",
-   "foco": "918993835"
   },
   {
    "id": "e9bd97cc-7e66-4a4a-a79b-ac649378d0f1",
