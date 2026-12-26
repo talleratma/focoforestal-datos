@@ -1,24 +1,50 @@
 {
- "generado": "2026-12-26T18:40:25.851Z",
+ "generado": "2026-12-26T19:24:54.678Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T18:40:25.851Z",
+   "ultimo_ok": "2026-12-26T19:24:54.678Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T18:40:25.851Z",
+   "ultimo_ok": "2026-12-26T19:24:54.678Z",
    "error": null,
-   "lectura": "2026-12-26T18:33:44.058Z"
+   "lectura": "2026-12-26T19:03:49.456Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T18:40:25.851Z",
+   "ultimo_ok": "2026-12-26T19:24:54.678Z",
    "error": null
   }
  },
  "alertas": [
+  {
+   "id": "33a533c3-ad19-45e4-a587-d10e477d4e46",
+   "nivel": "amarilla",
+   "titulo": "Se declara Alerta Amarilla para la comuna de Litueche por incendio forestal",
+   "comunas": [
+    "Litueche"
+   ],
+   "provincias": [],
+   "region": "Región del Libertador Gral. Bernardo O'Higgins",
+   "cancelada": false,
+   "claves": {
+    "comunas": [
+     "litueche"
+    ],
+    "provincias": [],
+    "region": null
+   },
+   "fecha": "2026-12-26T15:48:51.5151-03:00",
+   "incendio": "Carrizalillo (Antes Ranquilco)",
+   "superficie_ha": 0.01,
+   "estado": "En combate",
+   "texto": "De acuerdo con la información técnica proporcionada por Conaf, respecto al incendio forestal en la comuna de Litueche se informa el siguiente detalle:\nNombre del incendio\nCarrizalillo (Antes Ranquilco)\nSuperficie\n0.01 (ha)\nEstado\nEn combate\nRecursos\nBomberos de Litueche; 3 brigadas y 1 técnico de Conaf; 2 aeronaves de Conaf, 1 aljibe y 1 skidder.\nObservaciones\nIncendio se encuentra cercano a sectores poblados.\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED declara Alerta Amarilla para la comuna de Litueche por incendio forestal, vigente desde hoy y hasta que las condiciones del incendio así lo ameriten.\nCon la declaración de la Alerta Amarilla, se alistarán escalonadamente los recursos necesarios, en apoyo adicional a lo ya desplegado por CONAF, Bomberos y el Sistema Nacional de Prevención y Respuesta ante Desastres; para intervenir de acuerdo con la evolución del evento, con el objeto de evitar que éste crezca en extensión y severidad, minimizando los efectos negativos en las personas, sus bienes y el medio ambiente.",
+   "enlace": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-litueche-por-incendio-forestal-2026-12-26-15-51-12",
+   "cruce": "sin coincidencia",
+   "foco": null
+  },
   {
    "id": "1ce6be39-1ebd-44e6-aff3-6616ce93c40a",
    "nivel": "preventiva",
@@ -242,30 +268,6 @@
    "cambio": "2026-12-22T19:17:22.476Z"
   },
   {
-   "id": "918941334",
-   "nombre": "Matancilla",
-   "estado": "Controlado",
-   "comuna": "Litueche",
-   "region": "O'Higgins",
-   "superficie_ha": 3.23,
-   "inicio": "2026-12-26",
-   "lat": -34.048,
-   "lon": -71.5888,
-   "cambio": "2026-12-26T16:48:33.272Z"
-  },
-  {
-   "id": "918964667",
-   "nombre": "Cruces de Pencahue",
-   "estado": "Controlado",
-   "comuna": "San Vicente",
-   "region": "O'Higgins",
-   "superficie_ha": 0.6,
-   "inicio": "2026-12-26",
-   "lat": -34.4208,
-   "lon": -71.1452,
-   "cambio": "2026-12-26T17:04:10.787Z"
-  },
-  {
    "id": "918988209",
    "nombre": "Queseria",
    "estado": "Controlado",
@@ -304,14 +306,14 @@
   {
    "id": "918990037",
    "nombre": "El Rulo",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Coinco",
    "region": "O'Higgins",
-   "superficie_ha": 0.5,
+   "superficie_ha": 2.9,
    "inicio": "2026-12-26",
    "lat": -34.3095,
    "lon": -71.0397,
-   "cambio": "2026-12-26T17:18:28.602Z"
+   "cambio": "2026-12-26T18:47:28.943Z"
   },
   {
    "id": "918997909",
@@ -319,11 +321,11 @@
    "estado": "En combate",
    "comuna": "Lolol",
    "region": "O'Higgins",
-   "superficie_ha": 3,
+   "superficie_ha": 3.5,
    "inicio": "2026-12-26",
    "lat": -34.8466,
    "lon": -71.7467,
-   "cambio": "2026-12-26T18:17:57.741Z"
+   "cambio": "2026-12-26T18:47:28.943Z"
   },
   {
    "id": "919018504",
@@ -336,6 +338,18 @@
    "lat": -34.0858,
    "lon": -71.7384,
    "cambio": "2026-12-26T18:17:57.741Z"
+  },
+  {
+   "id": "919028082",
+   "nombre": "Estero Montenegro",
+   "estado": "En combate",
+   "comuna": "Tiltil",
+   "region": "Metropolitana",
+   "superficie_ha": 0.5,
+   "inicio": "2026-12-26",
+   "lat": -32.9446,
+   "lon": -70.821,
+   "cambio": "2026-12-26T18:47:28.943Z"
   }
  ],
  "dudosos": [],
