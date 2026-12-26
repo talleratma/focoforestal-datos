@@ -1,24 +1,50 @@
 {
- "generado": "2026-12-26T22:09:13.578Z",
+ "generado": "2026-12-26T22:51:29.706Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T22:09:13.578Z",
+   "ultimo_ok": "2026-12-26T22:51:29.706Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T22:09:13.578Z",
+   "ultimo_ok": "2026-12-26T22:51:29.706Z",
    "error": null,
-   "lectura": "2026-12-26T22:04:22.550Z"
+   "lectura": "2026-12-26T22:18:56.996Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T22:09:13.578Z",
+   "ultimo_ok": "2026-12-26T22:51:29.706Z",
    "error": null
   }
  },
  "alertas": [
+  {
+   "id": "2d26357b-0378-4684-8050-62d931c36e0e",
+   "nivel": "roja",
+   "titulo": "Se declara Alerta Roja para la comuna de Navidad por incendio forestal",
+   "comunas": [
+    "Navidad"
+   ],
+   "provincias": [],
+   "region": "Región del Libertador Gral. Bernardo O'Higgins",
+   "cancelada": false,
+   "claves": {
+    "comunas": [
+     "navidad"
+    ],
+    "provincias": [],
+    "region": null
+   },
+   "fecha": "2026-12-26T19:09:30.3030-03:00",
+   "incendio": "Matanzas",
+   "superficie_ha": 0.01,
+   "estado": "En combate",
+   "texto": "De acuerdo con la información técnica proporcionada por Conaf, respecto al incendio forestal en la comuna de Navidad se informa el siguiente detalle:\nNombre del incendio\nMatanzas\nSuperficie\n0.01 (ha)\nEstado\nEn combate\nRecursos\n1 brigada de Conaf; 4 aeronaves.\nObservaciones\nIncendio se encuentra cercano a sectores poblados.\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED declara Alerta Roja para la comuna de Navidad por incendio forestal, vigente desde hoy y hasta que las condiciones del incendio así lo ameriten.\nCon esta declaración de Alerta Roja, se movilizarán todos los recursos necesarios y disponibles, en apoyo adicional a lo ya desplegado por CONAF, Bomberos y el Sistema Nacional de Prevención y Respuesta ante Desastres (SINAPRED) de esta forma, se actuará para controlar la situación, dada la extensión y severidad del evento.",
+   "enlace": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-navidad-por-incendio-forestal-2026-12-26-19-10-41",
+   "cruce": "ok",
+   "foco": "919091109"
+  },
   {
    "id": "33a533c3-ad19-45e4-a587-d10e477d4e46",
    "nivel": "amarilla",
