@@ -1,24 +1,72 @@
 {
- "generado": "2026-12-26T13:56:50.134Z",
+ "generado": "2026-12-26T14:34:30.156Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T13:56:50.134Z",
+   "ultimo_ok": "2026-12-26T14:34:30.156Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T13:56:50.134Z",
+   "ultimo_ok": "2026-12-26T14:34:30.156Z",
    "error": null,
-   "lectura": "2026-12-26T13:48:17.115Z"
+   "lectura": "2026-12-26T14:33:51.246Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T13:56:50.134Z",
+   "ultimo_ok": "2026-12-26T14:34:30.156Z",
    "error": null
   }
  },
  "alertas": [
+  {
+   "id": "0aeb487e-0c12-44a8-83cb-d0787feca539",
+   "nivel": "roja",
+   "titulo": "Se declara Alerta Roja para la comuna de Litueche por incendio forestal",
+   "comunas": [
+    "Litueche"
+   ],
+   "provincias": [],
+   "region": "Región del Libertador Gral. Bernardo O'Higgins",
+   "cancelada": false,
+   "claves": {
+    "comunas": [
+     "litueche"
+    ],
+    "provincias": [],
+    "region": null
+   },
+   "fecha": "2026-12-26T11:18:16.1616-03:00",
+   "incendio": "Matancilla",
+   "superficie_ha": 0.01,
+   "estado": "En combate",
+   "texto": "De acuerdo con la información técnica proporcionada por Conaf, respecto al incendio forestal en la comuna de Litueche se informa el siguiente detalle:\nNombre del incendio\nMatancilla\nSuperficie\n0.01 (ha)\nEstado\nEn combate\nRecursos\nBomberos de Litueche; 1 brigada y 1 técnico de Conaf; 3 aeronaves de Conaf, 2 aljibes de Conaf y 1 skidder.\nObservaciones\nIncendio se encuentra cercano a sectores poblados.\nSe registran velocidades de viento superiores a 15 km/h, dirección suroeste (so), proyectando aumento gradual hasta alcanzar máximos en torno a 30 km/h entre las 14.00 y 18.00 horas; humedad del combustible fino muerto: 6 a 8%; se prevé temperatura máxima de 25°c y humedad relativa mínima de 30%.\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED declara Alerta Roja para la comuna de Litueche por incendio forestal, vigente desde hoy y hasta que las condiciones del incendio así lo ameriten.\nCon esta declaración de Alerta Roja, se movilizarán todos los recursos necesarios y disponibles, en apoyo adicional a lo ya desplegado por CONAF, Bomberos y el Sistema Nacional de Prevención y Respuesta ante Desastres (SINAPRED) de esta forma, se actuará para controlar la situación, dada la extensión y severidad del evento.",
+   "enlace": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-litueche-por-incendio-forestal-2026-12-26-11-19-29",
+   "cruce": "ok",
+   "foco": "918941334"
+  },
+  {
+   "id": "490696e6-e5ed-424f-959d-e603d49c3db5",
+   "nivel": "preventiva",
+   "titulo": "Se declara Alerta Temprana Preventiva para la región de O'Higgins por amenaza de incendios forestales",
+   "comunas": [],
+   "provincias": [],
+   "region": "Región del Libertador Gral. Bernardo O'Higgins",
+   "cancelada": false,
+   "claves": {
+    "comunas": [],
+    "provincias": [],
+    "region": "ohiggins"
+   },
+   "fecha": "2026-12-26T11:03:46.4646-03:00",
+   "incendio": null,
+   "superficie_ha": null,
+   "estado": null,
+   "texto": "En relación con los avisos meteorológicos A721/2026 y A715-1/2026, emitidos por la Dirección Meteorológica de Chile, que advierten sobre condiciones de viento de intensidad normal a moderada en zona costera y temperaturas elevadas en la Región de O’Higgins, y considerando los antecedentes técnicos proporcionados por CONAF, se identifican condiciones favorables para la rápida propagación lineal de eventuales incendios forestales.\nEn este contexto, las condiciones de la vegetación presentan una humedad del combustible fino muerto de entre un 2 % y un 4 %, junto con una probabilidad de ignición que oscila entre un 30 % y un 90 %, factores que incrementan significativamente el potencial de ocurrencia y propagación de incendios forestales.\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED declara Alerta Temprana Preventiva Regional, por amenaza de incendios forestales, vigente a contar de hoy y hasta que las condiciones así lo ameriten.\nLa declaración de dicha alerta se constituye como un estado de reforzamiento de la vigilancia, mediante el monitoreo preciso y riguroso de las condiciones de riesgo y las respectivas vulnerabilidades asociadas a la amenaza, coordinando y activando al Sistema Nacional de Prevención y Respuesta ante Desastres con el fin de actuar oportunamente frente a eventuales situaciones de emergencia.",
+   "enlace": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-ohiggins-por-amenaza-de-incendios-forestales-2026-12-26-11-05-54",
+   "cruce": "sin nombre de incendio",
+   "foco": null
+  },
   {
    "id": "eace3b7e-4469-4251-bc95-204187913456",
    "nivel": "preventiva",
@@ -130,6 +178,30 @@
    "lat": -33.6615,
    "lon": -70.9898,
    "cambio": "2026-12-26T00:04:34.317Z"
+  },
+  {
+   "id": "918941334",
+   "nombre": "Matancilla",
+   "estado": "En combate",
+   "comuna": "Litueche",
+   "region": "O'Higgins",
+   "superficie_ha": 5,
+   "inicio": "2026-12-26",
+   "lat": -34.048,
+   "lon": -71.5888,
+   "cambio": "2026-12-26T14:18:44.396Z"
+  },
+  {
+   "id": "918929812",
+   "nombre": "La Calera",
+   "estado": "En combate",
+   "comuna": "La Serena",
+   "region": "Coquimbo",
+   "superficie_ha": 0.01,
+   "inicio": "2026-12-26",
+   "lat": -29.9875,
+   "lon": -70.9849,
+   "cambio": "2026-12-26T14:18:44.396Z"
   }
  ],
  "dudosos": [],
