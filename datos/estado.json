@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-25T23:52:23.390Z",
+ "generado": "2026-12-26T00:22:14.421Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T23:52:23.390Z",
+   "ultimo_ok": "2026-12-26T00:22:14.421Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T23:52:23.390Z",
+   "ultimo_ok": "2026-12-26T00:22:14.421Z",
    "error": null,
-   "lectura": "2026-12-25T23:47:49.051Z"
+   "lectura": "2026-12-26T00:18:24.858Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-25T23:52:23.390Z",
+   "ultimo_ok": "2026-12-26T00:22:14.421Z",
    "error": null
   }
  },
@@ -151,11 +151,11 @@
    "estado": "En combate",
    "comuna": "El Monte",
    "region": "Metropolitana",
-   "superficie_ha": 0.5,
+   "superficie_ha": 3.2,
    "inicio": "2026-12-25",
    "lat": -33.6615,
    "lon": -70.9898,
-   "cambio": "2026-12-25T19:47:37.560Z"
+   "cambio": "2026-12-26T00:04:34.317Z"
   },
   {
    "id": "918795816",
