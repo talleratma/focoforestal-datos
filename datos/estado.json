@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-26T19:24:54.678Z",
+ "generado": "2026-12-26T20:02:09.330Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T19:24:54.678Z",
+   "ultimo_ok": "2026-12-26T20:02:09.330Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T19:24:54.678Z",
+   "ultimo_ok": "2026-12-26T20:02:09.330Z",
    "error": null,
    "lectura": "2026-12-26T19:03:49.456Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T19:24:54.678Z",
+   "ultimo_ok": "2026-12-26T20:02:09.330Z",
    "error": null
   }
  },
@@ -94,7 +94,7 @@
    "foco": "918993835"
   },
   {
-   "id": "659d84e9-22cf-484c-9c16-fe69a480c39d",
+   "id": "e9bd97cc-7e66-4a4a-a79b-ac649378d0f1",
    "nivel": "preventiva",
    "titulo": "Se declara Alerta Temprana Preventiva para la región de Ñuble por amenaza de incendios forestales",
    "comunas": [],
@@ -106,11 +106,11 @@
     "provincias": [],
     "region": "nuble"
    },
-   "fecha": "2026-12-26T14:25:12.1212-03:00",
+   "fecha": "2026-12-26T14:26:00.000-03:00",
    "incendio": null,
    "superficie_ha": null,
    "estado": null,
-   "texto": "La Corporación Nacional Forestal (CONAF), mediante su Declaración de Alerta Técnica N.º 5/2027, señala que las condiciones presentes en la Región de Ñuble determinan la existencia de zonas con alta probabilidad de generación y propagación de incendios forestales.\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED declara Alerta Temprana Preventiva Regional por amenaza de incendios forestales, vigente a contar de hoy y hasta que las condiciones así lo ameriten.\nLa declaración de dicha alerta se constituye como un estado de reforzamiento de la vigilancia, mediante el monitoreo preciso y riguroso de las condiciones de riesgo y las respectivas vulnerabilidades asociadas a la amenaza, coordinando y activando al Sistema Nacional de Prevención y Respuesta ante Desastres con el fin de actuar oportunamente frente a eventuales situaciones de emergencia.\nSENAPRED recomienda a la población mantener los alrededores de viviendas despejados de vegetación y desechos que se puedan quemar; evitar fumar en lugares con vegetación que pueda arder; no encender fogatas ni manipular fuentes de calor en zonas cercanas a vegetación; e informarse a través del Visor Chile Preparado sobre las áreas con mayor riesgo de incendios forestales (https://web.senapred.cl/visor-chile-preparado/). En caso de observar humo o fuego en zonas de vegetación avisar a: CONAF (130), Bomberos (132), Carabineros (133) o PDI (134).",
+   "texto": "La Corporación Nacional Forestal (CONAF), mediante su Declaración de Alerta Técnica, señala que las condiciones presentes en la Región de Ñuble determinan la existencia de zonas con alta probabilidad de generación y propagación de incendios forestales.\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED declara Alerta Temprana Preventiva Regional por amenaza de incendios forestales, vigente a contar de hoy y hasta que las condiciones así lo ameriten.\nLa declaración de dicha alerta se constituye como un estado de reforzamiento de la vigilancia, mediante el monitoreo preciso y riguroso de las condiciones de riesgo y las respectivas vulnerabilidades asociadas a la amenaza, coordinando y activando al Sistema Nacional de Prevención y Respuesta ante Desastres con el fin de actuar oportunamente frente a eventuales situaciones de emergencia.\nSENAPRED recomienda a la población mantener los alrededores de viviendas despejados de vegetación y desechos que se puedan quemar; evitar fumar en lugares con vegetación que pueda arder; no encender fogatas ni manipular fuentes de calor en zonas cercanas a vegetación; e informarse a través del Visor Chile Preparado sobre las áreas con mayor riesgo de incendios forestales (https://web.senapred.cl/visor-chile-preparado/). En caso de observar humo o fuego en zonas de vegetación avisar a: CONAF (130), Bomberos (132), Carabineros (133) o PDI (134).",
    "enlace": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-uble-por-amenaza-de-incendios-forestales-2026-12-26-14-26-19",
    "cruce": "sin nombre de incendio",
    "foco": null
