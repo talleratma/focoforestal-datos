@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-26T15:05:59.542Z",
+ "generado": "2026-12-26T15:37:31.260Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T15:05:59.542Z",
+   "ultimo_ok": "2026-12-26T15:37:31.260Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T15:05:59.542Z",
+   "ultimo_ok": "2026-12-26T15:37:31.260Z",
    "error": null,
-   "lectura": "2026-12-26T15:04:31.641Z"
+   "lectura": "2026-12-26T15:33:46.029Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T15:05:59.542Z",
+   "ultimo_ok": "2026-12-26T15:37:31.260Z",
    "error": null
   }
  },
@@ -199,9 +199,21 @@
    "region": "Coquimbo",
    "superficie_ha": 0.01,
    "inicio": "2026-12-26",
-   "lat": -29.9875,
-   "lon": -70.9849,
-   "cambio": "2026-12-26T14:18:44.396Z"
+   "lat": -29.987,
+   "lon": -70.9846,
+   "cambio": "2026-12-26T15:18:22.121Z"
+  },
+  {
+   "id": "918964667",
+   "nombre": "Pencahue",
+   "estado": "En combate",
+   "comuna": "San Vicente",
+   "region": "O'Higgins",
+   "superficie_ha": 0.01,
+   "inicio": "2026-12-26",
+   "lat": -34.4208,
+   "lon": -71.1452,
+   "cambio": "2026-12-26T15:33:46.029Z"
   }
  ],
  "dudosos": [],
