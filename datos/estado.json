@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-26T16:17:46.861Z",
+ "generado": "2026-12-26T16:55:18.981Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T16:17:46.861Z",
+   "ultimo_ok": "2026-12-26T16:55:18.981Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T16:17:46.861Z",
+   "ultimo_ok": "2026-12-26T16:55:18.981Z",
    "error": null,
-   "lectura": "2026-12-26T16:04:42.384Z"
+   "lectura": "2026-12-26T16:48:33.272Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T16:17:46.861Z",
+   "ultimo_ok": "2026-12-26T16:55:18.981Z",
    "error": null
   }
  },
@@ -168,28 +168,16 @@
    "cambio": "2026-12-22T19:17:22.476Z"
   },
   {
-   "id": "918771201",
-   "nombre": "Monte Blanco",
-   "estado": "En combate",
-   "comuna": "El Monte",
-   "region": "Metropolitana",
-   "superficie_ha": 3.2,
-   "inicio": "2026-12-25",
-   "lat": -33.6615,
-   "lon": -70.9898,
-   "cambio": "2026-12-26T00:04:34.317Z"
-  },
-  {
    "id": "918941334",
    "nombre": "Matancilla",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Litueche",
    "region": "O'Higgins",
-   "superficie_ha": 5,
+   "superficie_ha": 3.23,
    "inicio": "2026-12-26",
    "lat": -34.048,
    "lon": -71.5888,
-   "cambio": "2026-12-26T14:18:44.396Z"
+   "cambio": "2026-12-26T16:48:33.272Z"
   },
   {
    "id": "918929812",
@@ -209,11 +197,35 @@
    "estado": "En combate",
    "comuna": "San Vicente",
    "region": "O'Higgins",
-   "superficie_ha": 0.01,
+   "superficie_ha": 0.6,
    "inicio": "2026-12-26",
    "lat": -34.4208,
    "lon": -71.1452,
-   "cambio": "2026-12-26T16:04:42.384Z"
+   "cambio": "2026-12-26T16:48:33.272Z"
+  },
+  {
+   "id": "918988209",
+   "nombre": "Queseria",
+   "estado": "En combate",
+   "comuna": "Pelarco",
+   "region": "Maule",
+   "superficie_ha": 0.5,
+   "inicio": "2026-12-26",
+   "lat": -35.3818,
+   "lon": -71.4225,
+   "cambio": "2026-12-26T16:33:54.983Z"
+  },
+  {
+   "id": "918989688",
+   "nombre": "El Retiro",
+   "estado": "En combate",
+   "comuna": null,
+   "region": "Valparaíso",
+   "superficie_ha": 0.5,
+   "inicio": "2026-12-26",
+   "lat": -33.0307,
+   "lon": -71.4487,
+   "cambio": "2026-12-26T16:33:54.983Z"
   }
  ],
  "dudosos": [],
