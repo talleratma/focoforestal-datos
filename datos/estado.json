@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-26T21:06:35.902Z",
+ "generado": "2026-12-26T21:37:07.202Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T21:06:35.902Z",
+   "ultimo_ok": "2026-12-26T21:37:07.202Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T21:06:35.902Z",
+   "ultimo_ok": "2026-12-26T21:37:07.202Z",
    "error": null,
-   "lectura": "2026-12-26T21:04:37.877Z"
+   "lectura": "2026-12-26T21:34:23.172Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T21:06:35.902Z",
+   "ultimo_ok": "2026-12-26T21:37:07.202Z",
    "error": null
   }
  },
@@ -268,28 +268,16 @@
    "cambio": "2026-12-22T19:17:22.476Z"
   },
   {
-   "id": "918988209",
-   "nombre": "Queseria",
-   "estado": "Controlado",
-   "comuna": "Pelarco",
-   "region": "Maule",
-   "superficie_ha": 4.3,
-   "inicio": "2026-12-26",
-   "lat": -35.3818,
-   "lon": -71.4225,
-   "cambio": "2026-12-26T17:48:27.932Z"
-  },
-  {
    "id": "918989688",
    "nombre": "El Retiro",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Quilpué",
    "region": "Valparaíso",
    "superficie_ha": 3,
    "inicio": "2026-12-26",
    "lat": -33.0349,
    "lon": -71.4508,
-   "cambio": "2026-12-26T18:33:44.058Z"
+   "cambio": "2026-12-26T21:18:12.145Z"
   },
   {
    "id": "918993835",
@@ -328,18 +316,6 @@
    "cambio": "2026-12-26T20:18:33.286Z"
   },
   {
-   "id": "919068265",
-   "nombre": "Fundo Atalaya",
-   "estado": "En combate",
-   "comuna": "Casablanca",
-   "region": "Valparaíso",
-   "superficie_ha": 0.3,
-   "inicio": "2026-12-26",
-   "lat": -33.3594,
-   "lon": -71.3902,
-   "cambio": "2026-12-26T20:33:51.536Z"
-  },
-  {
    "id": "919083003",
    "nombre": "Cruce San Roberto",
    "estado": "En combate",
@@ -354,14 +330,26 @@
   {
    "id": "919087907",
    "nombre": "Santa Julia",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Graneros",
    "region": "O'Higgins",
-   "superficie_ha": 0.01,
+   "superficie_ha": 0.1,
    "inicio": "2026-12-26",
    "lat": -34.0584,
    "lon": -70.7531,
-   "cambio": "2026-12-26T21:04:37.877Z"
+   "cambio": "2026-12-26T21:34:23.172Z"
+  },
+  {
+   "id": "919091109",
+   "nombre": "Matanzas",
+   "estado": "En combate",
+   "comuna": "Navidad",
+   "region": "O'Higgins",
+   "superficie_ha": 0.01,
+   "inicio": "2026-12-26",
+   "lat": -33.9637,
+   "lon": -71.8683,
+   "cambio": "2026-12-26T21:34:23.172Z"
   }
  ],
  "dudosos": [],
