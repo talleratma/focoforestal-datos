@@ -1,24 +1,72 @@
 {
- "generado": "2026-12-26T17:31:17.136Z",
+ "generado": "2026-12-26T18:00:14.941Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T17:31:17.136Z",
+   "ultimo_ok": "2026-12-26T18:00:14.941Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T17:31:17.136Z",
+   "ultimo_ok": "2026-12-26T18:00:14.941Z",
    "error": null,
-   "lectura": "2026-12-26T17:18:28.602Z"
+   "lectura": "2026-12-26T17:48:27.932Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T17:31:17.136Z",
+   "ultimo_ok": "2026-12-26T18:00:14.941Z",
    "error": null
   }
  },
  "alertas": [
+  {
+   "id": "1ce6be39-1ebd-44e6-aff3-6616ce93c40a",
+   "nivel": "preventiva",
+   "titulo": "Se declara Alerta Temprana Preventiva para la región del Maule por amenaza de incendios forestales",
+   "comunas": [],
+   "provincias": [],
+   "region": "Región del Maule",
+   "cancelada": false,
+   "claves": {
+    "comunas": [],
+    "provincias": [],
+    "region": "maule"
+   },
+   "fecha": "2026-12-26T14:56:20.2020-03:00",
+   "incendio": null,
+   "superficie_ha": null,
+   "estado": null,
+   "texto": "La Corporación Nacional Forestal (CONAF), mediante su declaración de Alerta Técnica, señala que las condiciones presentes en la Región del Maule determinan la existencia de zonas con alta probabilidad de generación y propagación de incendios forestales.\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, en coordinación con la Delegación Presidencial Regional de Maule, la Dirección Regional de SENAPRED declara Alerta Temprana Preventiva regional, por amenaza de incendios forestales, vigente a contar de hoy y hasta que las condiciones así lo ameriten.\nLa declaración de dicha alerta se constituye como un estado de reforzamiento de la vigilancia, mediante el monitoreo preciso y riguroso de las condiciones de riesgo y las respectivas vulnerabilidades asociadas a la amenaza, coordinando y activando al Sistema Nacional de Prevención y Respuesta ante Desastres con el fin de actuar oportunamente frente a eventuales situaciones de emergencia.\nSENAPRED recomienda a la población mantener los alrededores de viviendas despejados de vegetación y desechos que se puedan quemar; evitar fumar en lugares con vegetación que pueda arder; no encender fogatas ni manipular fuentes de calor en zonas cercanas a vegetación; e informarse a través del Visor Chile Preparado sobre las áreas con mayor riesgo de incendios forestales (https://web.senapred.cl/visor-chile-preparado/). En caso de observar humo o fuego en zonas de vegetación avisar a: CONAF (130), Bomberos (132), Carabineros (133) o PDI (134).",
+   "enlace": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-maule-por-amenaza-de-incendios-forestales-2026-12-26-14-58-18",
+   "cruce": "sin nombre de incendio",
+   "foco": null
+  },
+  {
+   "id": "7156f372-8a84-4c2d-9e58-f6d5a43eb98b",
+   "nivel": "roja",
+   "titulo": "Se declara Alerta Roja para la comuna de Marchigüe por incendio forestal",
+   "comunas": [
+    "Marchigüe"
+   ],
+   "provincias": [],
+   "region": "Región del Libertador Gral. Bernardo O'Higgins",
+   "cancelada": false,
+   "claves": {
+    "comunas": [
+     "marchigue"
+    ],
+    "provincias": [],
+    "region": null
+   },
+   "fecha": "2026-12-26T14:44:19.1919-03:00",
+   "incendio": "Cancha Los Olivos",
+   "superficie_ha": 0.01,
+   "estado": "En combate",
+   "texto": "De acuerdo con la información técnica proporcionada por Conaf, respecto al incendio forestal en la comuna de Marchigüe se informa el siguiente detalle:\nNombre del incendio\nCancha Los Olivos\nSuperficie\n0.01 (ha)\nEstado\nEn combate\nRecursos\nBomberos de Marchigüe; 2 brigadas y 1 técnico de Conaf; 1 helicóptero de Conaf, 1 aljibes y 1 skidder de Conaf.\nObservaciones\nIncendio se encuentra cercano a sectores poblados.\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED declara Alerta Roja para la Comuna de Marchigüe por incendio forestal, vigente desde hoy y hasta que las condiciones del incendio así lo ameriten.\nCon esta declaración de Alerta Roja, se movilizarán todos los recursos necesarios y disponibles, en apoyo adicional a lo ya desplegado por CONAF, Bomberos y el Sistema Nacional de Prevención y Respuesta ante Desastres (SINAPRED) de esta forma, se actuará para controlar la situación, dada la extensión y severidad del evento.",
+   "enlace": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-marchige-por-incendio-forestal-2026-12-26-14-45-20",
+   "cruce": "ok",
+   "foco": "918993835"
+  },
   {
    "id": "659d84e9-22cf-484c-9c16-fe69a480c39d",
    "nivel": "preventiva",
@@ -232,14 +280,14 @@
   {
    "id": "918988209",
    "nombre": "Queseria",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Pelarco",
    "region": "Maule",
-   "superficie_ha": 0.5,
+   "superficie_ha": 4.3,
    "inicio": "2026-12-26",
    "lat": -35.3818,
    "lon": -71.4225,
-   "cambio": "2026-12-26T16:33:54.983Z"
+   "cambio": "2026-12-26T17:48:27.932Z"
   },
   {
    "id": "918989688",
@@ -247,11 +295,11 @@
    "estado": "En combate",
    "comuna": "Quilpué",
    "region": "Valparaíso",
-   "superficie_ha": 0.7,
+   "superficie_ha": 2.5,
    "inicio": "2026-12-26",
    "lat": -33.0349,
    "lon": -71.4508,
-   "cambio": "2026-12-26T17:18:28.602Z"
+   "cambio": "2026-12-26T17:33:50.454Z"
   },
   {
    "id": "918993835",
@@ -259,11 +307,11 @@
    "estado": "En combate",
    "comuna": "Marchigue",
    "region": "O'Higgins",
-   "superficie_ha": 0.01,
+   "superficie_ha": 6,
    "inicio": "2026-12-26",
    "lat": -34.3689,
    "lon": -71.7105,
-   "cambio": "2026-12-26T17:04:10.787Z"
+   "cambio": "2026-12-26T17:33:50.454Z"
   },
   {
    "id": "918990037",
@@ -276,6 +324,18 @@
    "lat": -34.3095,
    "lon": -71.0397,
    "cambio": "2026-12-26T17:18:28.602Z"
+  },
+  {
+   "id": "918997909",
+   "nombre": "Ranguili",
+   "estado": "En trayecto",
+   "comuna": "Lolol",
+   "region": "O'Higgins",
+   "superficie_ha": 0.01,
+   "inicio": "2026-12-26",
+   "lat": -34.8466,
+   "lon": -71.7467,
+   "cambio": "2026-12-26T17:48:27.932Z"
   }
  ],
  "dudosos": [],
