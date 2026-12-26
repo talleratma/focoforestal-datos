@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-26T21:37:07.202Z",
+ "generado": "2026-12-26T22:09:13.578Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T21:37:07.202Z",
+   "ultimo_ok": "2026-12-26T22:09:13.578Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T21:37:07.202Z",
+   "ultimo_ok": "2026-12-26T22:09:13.578Z",
    "error": null,
-   "lectura": "2026-12-26T21:34:23.172Z"
+   "lectura": "2026-12-26T22:04:22.550Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-26T21:37:07.202Z",
+   "ultimo_ok": "2026-12-26T22:09:13.578Z",
    "error": null
   }
  },
@@ -318,26 +318,14 @@
   {
    "id": "919083003",
    "nombre": "Cruce San Roberto",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Pichidegua",
    "region": "O'Higgins",
-   "superficie_ha": 0.01,
+   "superficie_ha": 0.2,
    "inicio": "2026-12-26",
    "lat": -34.404,
    "lon": -71.3705,
-   "cambio": "2026-12-26T21:04:37.877Z"
-  },
-  {
-   "id": "919087907",
-   "nombre": "Santa Julia",
-   "estado": "Controlado",
-   "comuna": "Graneros",
-   "region": "O'Higgins",
-   "superficie_ha": 0.1,
-   "inicio": "2026-12-26",
-   "lat": -34.0584,
-   "lon": -70.7531,
-   "cambio": "2026-12-26T21:34:23.172Z"
+   "cambio": "2026-12-26T21:48:48.211Z"
   },
   {
    "id": "919091109",
@@ -345,11 +333,11 @@
    "estado": "En combate",
    "comuna": "Navidad",
    "region": "O'Higgins",
-   "superficie_ha": 0.01,
+   "superficie_ha": 3,
    "inicio": "2026-12-26",
    "lat": -33.9637,
    "lon": -71.8683,
-   "cambio": "2026-12-26T21:34:23.172Z"
+   "cambio": "2026-12-26T22:04:22.550Z"
   }
  ],
  "dudosos": [],
