@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-27T03:06:45.226Z",
+ "generado": "2026-12-27T03:52:41.750Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T03:06:45.226Z",
+   "ultimo_ok": "2026-12-27T03:52:41.750Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T03:06:45.226Z",
+   "ultimo_ok": "2026-12-27T03:52:41.750Z",
    "error": null,
-   "lectura": "2026-12-26T22:18:56.996Z"
+   "lectura": "2026-12-27T03:48:16.560Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T03:06:45.226Z",
+   "ultimo_ok": "2026-12-27T03:52:41.750Z",
    "error": null
   }
  },
@@ -247,11 +247,11 @@
    "estado": "Controlado",
    "comuna": "Quilpué",
    "region": "Valparaíso",
-   "superficie_ha": 3,
+   "superficie_ha": 7,
    "inicio": "2026-12-26",
    "lat": -33.0349,
    "lon": -71.4508,
-   "cambio": "2026-12-26T21:18:12.145Z"
+   "cambio": "2026-12-27T03:21:28.731Z"
   },
   {
    "id": "918993835",
@@ -271,35 +271,11 @@
    "estado": "En combate",
    "comuna": "Litueche",
    "region": "O'Higgins",
-   "superficie_ha": 49,
+   "superficie_ha": 50,
    "inicio": "2026-12-26",
    "lat": -34.0858,
    "lon": -71.7384,
-   "cambio": "2026-12-26T20:48:25.074Z"
-  },
-  {
-   "id": "919028082",
-   "nombre": "Estero Montenegro",
-   "estado": "Controlado",
-   "comuna": "Tiltil",
-   "region": "Metropolitana",
-   "superficie_ha": 12.1,
-   "inicio": "2026-12-26",
-   "lat": -32.9446,
-   "lon": -70.821,
-   "cambio": "2026-12-26T20:18:33.286Z"
-  },
-  {
-   "id": "919083003",
-   "nombre": "Cruce San Roberto",
-   "estado": "Controlado",
-   "comuna": "Pichidegua",
-   "region": "O'Higgins",
-   "superficie_ha": 0.2,
-   "inicio": "2026-12-26",
-   "lat": -34.404,
-   "lon": -71.3705,
-   "cambio": "2026-12-26T21:48:48.211Z"
+   "cambio": "2026-12-27T03:21:28.731Z"
   },
   {
    "id": "919091109",
@@ -307,11 +283,11 @@
    "estado": "En combate",
    "comuna": "Navidad",
    "region": "O'Higgins",
-   "superficie_ha": 3,
+   "superficie_ha": 5.5,
    "inicio": "2026-12-26",
    "lat": -33.9637,
    "lon": -71.8683,
-   "cambio": "2026-12-26T22:04:22.550Z"
+   "cambio": "2026-12-27T03:21:28.731Z"
   }
  ],
  "dudosos": [],
