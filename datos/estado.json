@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-27T20:03:59.864Z",
+ "generado": "2026-12-27T20:36:46.301Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T20:03:59.864Z",
+   "ultimo_ok": "2026-12-27T20:36:46.301Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T20:03:59.864Z",
+   "ultimo_ok": "2026-12-27T20:36:46.301Z",
    "error": null,
-   "lectura": "2026-12-27T19:48:17.432Z"
+   "lectura": "2026-12-27T20:33:36.972Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T20:03:59.864Z",
+   "ultimo_ok": "2026-12-27T20:36:46.301Z",
    "error": null
   }
  },
@@ -221,11 +221,11 @@
    "estado": "Controlado",
    "comuna": "Litueche",
    "region": "O'Higgins",
-   "superficie_ha": 65,
+   "superficie_ha": 94,
    "inicio": "2026-12-26",
    "lat": -34.0858,
    "lon": -71.7384,
-   "cambio": "2026-12-27T17:47:40.703Z"
+   "cambio": "2026-12-27T20:18:23.699Z"
   },
   {
    "id": "919091109",
@@ -245,23 +245,47 @@
    "estado": "En combate",
    "comuna": "Mostazal",
    "region": "O'Higgins",
-   "superficie_ha": 5,
+   "superficie_ha": 8,
    "inicio": "2026-12-27",
    "lat": -33.9585,
    "lon": -70.715,
-   "cambio": "2026-12-27T19:34:11.115Z"
+   "cambio": "2026-12-27T20:04:20.530Z"
   },
   {
    "id": "919402801",
    "nombre": "Fundo el Cardonal",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Santo Domingo",
    "region": "Valparaíso",
-   "superficie_ha": 0.3,
+   "superficie_ha": 0.4,
    "inicio": "2026-12-27",
    "lat": -33.6878,
    "lon": -71.6397,
-   "cambio": "2026-12-27T19:34:11.115Z"
+   "cambio": "2026-12-27T20:33:36.972Z"
+  },
+  {
+   "id": "919422975",
+   "nombre": "El Noviciado",
+   "estado": "Controlado",
+   "comuna": "Pudahuel",
+   "region": "Metropolitana",
+   "superficie_ha": 0.3,
+   "inicio": "2026-12-27",
+   "lat": -33.3864,
+   "lon": -70.8775,
+   "cambio": "2026-12-27T20:18:23.699Z"
+  },
+  {
+   "id": "919418845",
+   "nombre": "Parcelacion San Gabriel",
+   "estado": "En combate",
+   "comuna": "La Estrella",
+   "region": "O'Higgins",
+   "superficie_ha": 4,
+   "inicio": "2026-12-27",
+   "lat": -34.2185,
+   "lon": -71.6145,
+   "cambio": "2026-12-27T20:33:36.972Z"
   }
  ],
  "dudosos": [],
