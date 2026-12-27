@@ -1,50 +1,24 @@
 {
- "generado": "2026-12-27T14:39:04.658Z",
+ "generado": "2026-12-27T15:07:55.570Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T14:39:04.658Z",
+   "ultimo_ok": "2026-12-27T15:07:55.570Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T14:39:04.658Z",
+   "ultimo_ok": "2026-12-27T15:07:55.570Z",
    "error": null,
-   "lectura": "2026-12-27T14:33:36.569Z"
+   "lectura": "2026-12-27T15:04:14.696Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T14:39:04.658Z",
+   "ultimo_ok": "2026-12-27T15:07:55.570Z",
    "error": null
   }
  },
  "alertas": [
-  {
-   "id": "33a533c3-ad19-45e4-a587-d10e477d4e46",
-   "nivel": "amarilla",
-   "titulo": "Se declara Alerta Amarilla para la comuna de Litueche por incendio forestal",
-   "comunas": [
-    "Litueche"
-   ],
-   "provincias": [],
-   "region": "Región del Libertador Gral. Bernardo O'Higgins",
-   "cancelada": false,
-   "claves": {
-    "comunas": [
-     "litueche"
-    ],
-    "provincias": [],
-    "region": null
-   },
-   "fecha": "2026-12-26T15:48:51.5151-03:00",
-   "incendio": "Carrizalillo (Antes Ranquilco)",
-   "superficie_ha": 0.01,
-   "estado": "En combate",
-   "texto": "De acuerdo con la información técnica proporcionada por Conaf, respecto al incendio forestal en la comuna de Litueche se informa el siguiente detalle:\nNombre del incendio\nCarrizalillo (Antes Ranquilco)\nSuperficie\n0.01 (ha)\nEstado\nEn combate\nRecursos\nBomberos de Litueche; 3 brigadas y 1 técnico de Conaf; 2 aeronaves de Conaf, 1 aljibe y 1 skidder.\nObservaciones\nIncendio se encuentra cercano a sectores poblados.\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED declara Alerta Amarilla para la comuna de Litueche por incendio forestal, vigente desde hoy y hasta que las condiciones del incendio así lo ameriten.\nCon la declaración de la Alerta Amarilla, se alistarán escalonadamente los recursos necesarios, en apoyo adicional a lo ya desplegado por CONAF, Bomberos y el Sistema Nacional de Prevención y Respuesta ante Desastres; para intervenir de acuerdo con la evolución del evento, con el objeto de evitar que éste crezca en extensión y severidad, minimizando los efectos negativos en las personas, sus bienes y el medio ambiente.",
-   "enlace": "https://senapred.cl/alerta/se-declara-alerta-amarilla-para-la-comuna-de-litueche-por-incendio-forestal-2026-12-26-15-51-12",
-   "cruce": "sin coincidencia",
-   "foco": null
-  },
   {
    "id": "1ce6be39-1ebd-44e6-aff3-6616ce93c40a",
    "nivel": "preventiva",
@@ -247,11 +221,11 @@
    "estado": "Controlado",
    "comuna": "Quilpué",
    "region": "Valparaíso",
-   "superficie_ha": 7,
+   "superficie_ha": 3,
    "inicio": "2026-12-26",
    "lat": -33.0349,
    "lon": -71.4508,
-   "cambio": "2026-12-27T03:21:28.731Z"
+   "cambio": "2026-12-27T14:48:20.935Z"
   },
   {
    "id": "918993835",
@@ -283,23 +257,11 @@
    "estado": "En combate",
    "comuna": "Navidad",
    "region": "O'Higgins",
-   "superficie_ha": 5.5,
+   "superficie_ha": 6,
    "inicio": "2026-12-26",
    "lat": -33.9637,
    "lon": -71.8683,
-   "cambio": "2026-12-27T03:21:28.731Z"
-  },
-  {
-   "id": "919303009",
-   "nombre": "Cerro Mayaca",
-   "estado": "En combate",
-   "comuna": "Quillota",
-   "region": "Valparaíso",
-   "superficie_ha": 0.1,
-   "inicio": "2026-12-27",
-   "lat": -32.8761,
-   "lon": -71.2485,
-   "cambio": "2026-12-27T14:33:36.569Z"
+   "cambio": "2026-12-27T14:48:20.935Z"
   }
  ],
  "dudosos": [],
