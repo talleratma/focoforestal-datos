@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-27T20:36:46.301Z",
+ "generado": "2026-12-27T21:10:38.889Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T20:36:46.301Z",
+   "ultimo_ok": "2026-12-27T21:10:38.889Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T20:36:46.301Z",
+   "ultimo_ok": "2026-12-27T21:10:38.889Z",
    "error": null,
-   "lectura": "2026-12-27T20:33:36.972Z"
+   "lectura": "2026-12-27T21:04:29.898Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T20:36:46.301Z",
+   "ultimo_ok": "2026-12-27T21:10:38.889Z",
    "error": null
   }
  },
@@ -241,7 +241,7 @@
   },
   {
    "id": "919339701",
-   "nombre": "Fundo las Torcas",
+   "nombre": "Fundo las Torcazas",
    "estado": "En combate",
    "comuna": "Mostazal",
    "region": "O'Higgins",
@@ -249,7 +249,7 @@
    "inicio": "2026-12-27",
    "lat": -33.9585,
    "lon": -70.715,
-   "cambio": "2026-12-27T20:04:20.530Z"
+   "cambio": "2026-12-27T20:48:28.132Z"
   },
   {
    "id": "919402801",
@@ -262,18 +262,6 @@
    "lat": -33.6878,
    "lon": -71.6397,
    "cambio": "2026-12-27T20:33:36.972Z"
-  },
-  {
-   "id": "919422975",
-   "nombre": "El Noviciado",
-   "estado": "Controlado",
-   "comuna": "Pudahuel",
-   "region": "Metropolitana",
-   "superficie_ha": 0.3,
-   "inicio": "2026-12-27",
-   "lat": -33.3864,
-   "lon": -70.8775,
-   "cambio": "2026-12-27T20:18:23.699Z"
   },
   {
    "id": "919418845",
