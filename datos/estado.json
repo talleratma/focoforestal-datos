@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-27T13:58:24.245Z",
+ "generado": "2026-12-27T14:39:04.658Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T13:58:24.245Z",
+   "ultimo_ok": "2026-12-27T14:39:04.658Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T13:58:24.245Z",
+   "ultimo_ok": "2026-12-27T14:39:04.658Z",
    "error": null,
-   "lectura": "2026-12-27T13:48:21.025Z"
+   "lectura": "2026-12-27T14:33:36.569Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T13:58:24.245Z",
+   "ultimo_ok": "2026-12-27T14:39:04.658Z",
    "error": null
   }
  },
@@ -288,6 +288,18 @@
    "lat": -33.9637,
    "lon": -71.8683,
    "cambio": "2026-12-27T03:21:28.731Z"
+  },
+  {
+   "id": "919303009",
+   "nombre": "Cerro Mayaca",
+   "estado": "En combate",
+   "comuna": "Quillota",
+   "region": "Valparaíso",
+   "superficie_ha": 0.1,
+   "inicio": "2026-12-27",
+   "lat": -32.8761,
+   "lon": -71.2485,
+   "cambio": "2026-12-27T14:33:36.569Z"
   }
  ],
  "dudosos": [],
