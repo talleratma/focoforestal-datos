@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-27T16:20:55.207Z",
+ "generado": "2026-12-27T16:57:06.857Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T16:20:55.207Z",
+   "ultimo_ok": "2026-12-27T16:57:06.857Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T16:20:55.207Z",
+   "ultimo_ok": "2026-12-27T16:57:06.857Z",
    "error": null,
-   "lectura": "2026-12-27T16:17:57.580Z"
+   "lectura": "2026-12-27T16:48:28.226Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T16:20:55.207Z",
+   "ultimo_ok": "2026-12-27T16:57:06.857Z",
    "error": null
   }
  },
@@ -254,14 +254,38 @@
   {
    "id": "919091109",
    "nombre": "Matanzas",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Navidad",
    "region": "O'Higgins",
    "superficie_ha": 6,
    "inicio": "2026-12-26",
    "lat": -33.9637,
    "lon": -71.8683,
-   "cambio": "2026-12-27T14:48:20.935Z"
+   "cambio": "2026-12-27T16:48:28.226Z"
+  },
+  {
+   "id": "919335857",
+   "nombre": "El Terron",
+   "estado": "En combate",
+   "comuna": "Algarrobo",
+   "region": "Valparaíso",
+   "superficie_ha": null,
+   "inicio": "2026-12-27",
+   "lat": -33.2988,
+   "lon": -71.5968,
+   "cambio": "2026-12-27T16:48:28.226Z"
+  },
+  {
+   "id": "919339701",
+   "nombre": "Fundo las Torcas",
+   "estado": "En combate",
+   "comuna": "Mostazal",
+   "region": "O'Higgins",
+   "superficie_ha": 2,
+   "inicio": "2026-12-27",
+   "lat": -33.9585,
+   "lon": -70.715,
+   "cambio": "2026-12-27T16:48:28.226Z"
   }
  ],
  "dudosos": [],
