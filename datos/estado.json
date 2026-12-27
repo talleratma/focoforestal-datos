@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-27T19:25:55.924Z",
+ "generado": "2026-12-27T20:03:59.864Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T19:25:55.924Z",
+   "ultimo_ok": "2026-12-27T20:03:59.864Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T19:25:55.924Z",
+   "ultimo_ok": "2026-12-27T20:03:59.864Z",
    "error": null,
-   "lectura": "2026-12-27T19:04:08.581Z"
+   "lectura": "2026-12-27T19:48:17.432Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T19:25:55.924Z",
+   "ultimo_ok": "2026-12-27T20:03:59.864Z",
    "error": null
   }
  },
@@ -233,11 +233,11 @@
    "estado": "Controlado",
    "comuna": "Navidad",
    "region": "O'Higgins",
-   "superficie_ha": 6,
+   "superficie_ha": 7.8,
    "inicio": "2026-12-26",
    "lat": -33.9637,
    "lon": -71.8683,
-   "cambio": "2026-12-27T16:48:28.226Z"
+   "cambio": "2026-12-27T19:34:11.115Z"
   },
   {
    "id": "919339701",
@@ -245,71 +245,23 @@
    "estado": "En combate",
    "comuna": "Mostazal",
    "region": "O'Higgins",
-   "superficie_ha": 3.5,
+   "superficie_ha": 5,
    "inicio": "2026-12-27",
    "lat": -33.9585,
    "lon": -70.715,
-   "cambio": "2026-12-27T18:04:40.630Z"
+   "cambio": "2026-12-27T19:34:11.115Z"
   },
   {
-   "id": "919379124",
-   "nombre": "Cerro Colorado",
-   "estado": "Controlado",
-   "comuna": "La Estrella",
-   "region": "O'Higgins",
-   "superficie_ha": 1.47,
-   "inicio": "2026-12-27",
-   "lat": -34.2742,
-   "lon": -71.624,
-   "cambio": "2026-12-27T18:48:33.192Z"
-  },
-  {
-   "id": "919378611",
-   "nombre": "Quiñipeumo",
-   "estado": "Controlado",
-   "comuna": "Maule",
-   "region": "Maule",
-   "superficie_ha": 0.1,
-   "inicio": "2026-12-27",
-   "lat": -35.551,
-   "lon": -71.6536,
-   "cambio": "2026-12-27T19:04:08.581Z"
-  },
-  {
-   "id": "919383453",
-   "nombre": "Fundo el Fiscal",
+   "id": "919402801",
+   "nombre": "Fundo el Cardonal",
    "estado": "En combate",
-   "comuna": "Collipulli",
-   "region": "La Araucanía",
-   "superficie_ha": 0.01,
+   "comuna": "Santo Domingo",
+   "region": "Valparaíso",
+   "superficie_ha": 0.3,
    "inicio": "2026-12-27",
-   "lat": -37.9456,
-   "lon": -72.4596,
-   "cambio": "2026-12-27T18:48:33.192Z"
-  },
-  {
-   "id": "919384515",
-   "nombre": "Pista el Trauco",
-   "estado": "Controlado",
-   "comuna": "Mulchén",
-   "region": "Biobío",
-   "superficie_ha": 0.5,
-   "inicio": "2026-12-27",
-   "lat": -37.7314,
-   "lon": -72.2322,
-   "cambio": "2026-12-27T19:04:08.581Z"
-  },
-  {
-   "id": "919389302",
-   "nombre": "Reina Norte 4",
-   "estado": "En combate",
-   "comuna": "Colina",
-   "region": "Metropolitana",
-   "superficie_ha": 0.05,
-   "inicio": "2026-12-27",
-   "lat": -33.1852,
-   "lon": -70.6783,
-   "cambio": "2026-12-27T18:48:33.192Z"
+   "lat": -33.6878,
+   "lon": -71.6397,
+   "cambio": "2026-12-27T19:34:11.115Z"
   }
  ],
  "dudosos": [],
