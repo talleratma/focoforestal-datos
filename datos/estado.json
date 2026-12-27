@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-27T22:54:44.571Z",
+ "generado": "2026-12-27T23:33:21.814Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T22:54:44.571Z",
+   "ultimo_ok": "2026-12-27T23:33:21.814Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T22:54:44.571Z",
+   "ultimo_ok": "2026-12-27T23:33:21.814Z",
    "error": null,
-   "lectura": "2026-12-27T22:48:22.482Z"
+   "lectura": "2026-12-27T23:18:26.620Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T22:54:44.571Z",
+   "ultimo_ok": "2026-12-27T23:33:21.814Z",
    "error": null
   }
  },
@@ -254,14 +254,14 @@
   {
    "id": "919441767",
    "nombre": "La Manreza",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Talagante",
    "region": "Metropolitana",
-   "superficie_ha": 1,
+   "superficie_ha": 1.2,
    "inicio": "2026-12-27",
    "lat": -33.7006,
    "lon": -70.99,
-   "cambio": "2026-12-27T21:18:24.103Z"
+   "cambio": "2026-12-27T23:18:26.620Z"
   }
  ],
  "dudosos": [],
