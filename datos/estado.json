@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-27T21:51:16.783Z",
+ "generado": "2026-12-27T22:19:41.318Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T21:51:16.783Z",
+   "ultimo_ok": "2026-12-27T22:19:41.318Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T21:51:16.783Z",
+   "ultimo_ok": "2026-12-27T22:19:41.318Z",
    "error": null,
-   "lectura": "2026-12-27T21:48:24.210Z"
+   "lectura": "2026-12-27T22:18:09.347Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T21:51:16.783Z",
+   "ultimo_ok": "2026-12-27T22:19:41.318Z",
    "error": null
   }
  },
@@ -252,18 +252,6 @@
    "cambio": "2026-12-27T21:18:24.103Z"
   },
   {
-   "id": "919402801",
-   "nombre": "Fundo el Cardonal",
-   "estado": "Controlado",
-   "comuna": "Santo Domingo",
-   "region": "Valparaíso",
-   "superficie_ha": 0.4,
-   "inicio": "2026-12-27",
-   "lat": -33.6878,
-   "lon": -71.6397,
-   "cambio": "2026-12-27T20:33:36.972Z"
-  },
-  {
    "id": "919418845",
    "nombre": "Parcelacion San Gabriel",
    "estado": "Controlado",
@@ -298,18 +286,6 @@
    "lat": -37.9483,
    "lon": -72.4357,
    "cambio": "2026-12-27T21:33:45.649Z"
-  },
-  {
-   "id": "919448049",
-   "nombre": "Cancha el Manzano",
-   "estado": "En combate",
-   "comuna": "Algarrobo",
-   "region": "Valparaíso",
-   "superficie_ha": 0.02,
-   "inicio": "2026-12-27",
-   "lat": -33.3782,
-   "lon": -71.6662,
-   "cambio": "2026-12-27T21:48:24.210Z"
   }
  ],
  "dudosos": [],
