@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-27T13:14:13.777Z",
+ "generado": "2026-12-27T13:58:24.245Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T13:14:13.777Z",
+   "ultimo_ok": "2026-12-27T13:58:24.245Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T13:14:13.777Z",
+   "ultimo_ok": "2026-12-27T13:58:24.245Z",
    "error": null,
-   "lectura": "2026-12-27T13:04:24.898Z"
+   "lectura": "2026-12-27T13:48:21.025Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T13:14:13.777Z",
+   "ultimo_ok": "2026-12-27T13:58:24.245Z",
    "error": null
   }
  },
@@ -268,14 +268,14 @@
   {
    "id": "919018504",
    "nombre": "Carrizalillo",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Litueche",
    "region": "O'Higgins",
    "superficie_ha": 50,
    "inicio": "2026-12-26",
    "lat": -34.0858,
    "lon": -71.7384,
-   "cambio": "2026-12-27T03:21:28.731Z"
+   "cambio": "2026-12-27T13:48:21.025Z"
   },
   {
    "id": "919091109",
