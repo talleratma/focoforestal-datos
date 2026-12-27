@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-27T17:31:01.618Z",
+ "generado": "2026-12-27T18:01:46.642Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T17:31:01.618Z",
+   "ultimo_ok": "2026-12-27T18:01:46.642Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T17:31:01.618Z",
+   "ultimo_ok": "2026-12-27T18:01:46.642Z",
    "error": null,
-   "lectura": "2026-12-27T17:18:28.927Z"
+   "lectura": "2026-12-27T17:47:40.703Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T17:31:01.618Z",
+   "ultimo_ok": "2026-12-27T18:01:46.642Z",
    "error": null
   }
  },
@@ -245,11 +245,11 @@
    "estado": "Controlado",
    "comuna": "Litueche",
    "region": "O'Higgins",
-   "superficie_ha": 50,
+   "superficie_ha": 65,
    "inicio": "2026-12-26",
    "lat": -34.0858,
    "lon": -71.7384,
-   "cambio": "2026-12-27T13:48:21.025Z"
+   "cambio": "2026-12-27T17:47:40.703Z"
   },
   {
    "id": "919091109",
@@ -276,28 +276,28 @@
    "cambio": "2026-12-27T17:18:28.927Z"
   },
   {
-   "id": "919344269",
-   "nombre": "Las Estrellas",
-   "estado": "Controlado",
-   "comuna": "Talagante",
-   "region": "Metropolitana",
-   "superficie_ha": 0.05,
-   "inicio": "2026-12-27",
-   "lat": -33.6422,
-   "lon": -70.8883,
-   "cambio": "2026-12-27T17:18:28.927Z"
-  },
-  {
    "id": "919346809",
    "nombre": "Fundo Llo Lleo",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "San Antonio",
    "region": "Valparaíso",
-   "superficie_ha": 0.3,
+   "superficie_ha": 0.24,
    "inicio": "2026-12-27",
    "lat": -33.6079,
    "lon": -71.597,
-   "cambio": "2026-12-27T17:03:26.016Z"
+   "cambio": "2026-12-27T17:34:07.947Z"
+  },
+  {
+   "id": "919354051",
+   "nombre": "Fundo las Melosillas",
+   "estado": "Controlado",
+   "comuna": "Puchuncavi",
+   "region": "Valparaíso",
+   "superficie_ha": 0.1,
+   "inicio": "2026-12-27",
+   "lat": -32.7801,
+   "lon": -71.4223,
+   "cambio": "2026-12-27T17:47:40.703Z"
   }
  ],
  "dudosos": [],
