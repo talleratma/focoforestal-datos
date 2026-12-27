@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-27T21:10:38.889Z",
+ "generado": "2026-12-27T21:51:16.783Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T21:10:38.889Z",
+   "ultimo_ok": "2026-12-27T21:51:16.783Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T21:10:38.889Z",
+   "ultimo_ok": "2026-12-27T21:51:16.783Z",
    "error": null,
-   "lectura": "2026-12-27T21:04:29.898Z"
+   "lectura": "2026-12-27T21:48:24.210Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T21:10:38.889Z",
+   "ultimo_ok": "2026-12-27T21:51:16.783Z",
    "error": null
   }
  },
@@ -242,14 +242,14 @@
   {
    "id": "919339701",
    "nombre": "Fundo las Torcazas",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Mostazal",
    "region": "O'Higgins",
-   "superficie_ha": 8,
+   "superficie_ha": 13,
    "inicio": "2026-12-27",
    "lat": -33.9585,
    "lon": -70.715,
-   "cambio": "2026-12-27T20:48:28.132Z"
+   "cambio": "2026-12-27T21:18:24.103Z"
   },
   {
    "id": "919402801",
@@ -266,14 +266,50 @@
   {
    "id": "919418845",
    "nombre": "Parcelacion San Gabriel",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "La Estrella",
    "region": "O'Higgins",
-   "superficie_ha": 4,
+   "superficie_ha": 20,
    "inicio": "2026-12-27",
    "lat": -34.2185,
    "lon": -71.6145,
-   "cambio": "2026-12-27T20:33:36.972Z"
+   "cambio": "2026-12-27T21:33:45.649Z"
+  },
+  {
+   "id": "919441767",
+   "nombre": "La Manreza",
+   "estado": "En combate",
+   "comuna": "Talagante",
+   "region": "Metropolitana",
+   "superficie_ha": 1,
+   "inicio": "2026-12-27",
+   "lat": -33.7006,
+   "lon": -70.99,
+   "cambio": "2026-12-27T21:18:24.103Z"
+  },
+  {
+   "id": "919455742",
+   "nombre": "Predio Santa Cruz",
+   "estado": "En combate",
+   "comuna": "Collipulli",
+   "region": "La Araucanía",
+   "superficie_ha": 0.01,
+   "inicio": "2026-12-27",
+   "lat": -37.9483,
+   "lon": -72.4357,
+   "cambio": "2026-12-27T21:33:45.649Z"
+  },
+  {
+   "id": "919448049",
+   "nombre": "Cancha el Manzano",
+   "estado": "En combate",
+   "comuna": "Algarrobo",
+   "region": "Valparaíso",
+   "superficie_ha": 0.02,
+   "inicio": "2026-12-27",
+   "lat": -33.3782,
+   "lon": -71.6662,
+   "cambio": "2026-12-27T21:48:24.210Z"
   }
  ],
  "dudosos": [],
