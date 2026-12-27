@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-27T18:01:46.642Z",
+ "generado": "2026-12-27T18:41:24.185Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T18:01:46.642Z",
+   "ultimo_ok": "2026-12-27T18:41:24.185Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T18:01:46.642Z",
+   "ultimo_ok": "2026-12-27T18:41:24.185Z",
    "error": null,
-   "lectura": "2026-12-27T17:47:40.703Z"
+   "lectura": "2026-12-27T18:18:05.280Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T18:01:46.642Z",
+   "ultimo_ok": "2026-12-27T18:41:24.185Z",
    "error": null
   }
  },
@@ -228,18 +228,6 @@
    "cambio": "2026-12-27T15:48:18.519Z"
   },
   {
-   "id": "918993835",
-   "nombre": "Cancha los Olivos",
-   "estado": "Controlado",
-   "comuna": "Marchigue",
-   "region": "O'Higgins",
-   "superficie_ha": 56,
-   "inicio": "2026-12-26",
-   "lat": -34.3689,
-   "lon": -71.7105,
-   "cambio": "2026-12-26T20:48:25.074Z"
-  },
-  {
    "id": "919018504",
    "nombre": "Carrizalillo",
    "estado": "Controlado",
@@ -269,11 +257,11 @@
    "estado": "En combate",
    "comuna": "Mostazal",
    "region": "O'Higgins",
-   "superficie_ha": 3,
+   "superficie_ha": 3.5,
    "inicio": "2026-12-27",
    "lat": -33.9585,
    "lon": -70.715,
-   "cambio": "2026-12-27T17:18:28.927Z"
+   "cambio": "2026-12-27T18:04:40.630Z"
   },
   {
    "id": "919346809",
@@ -288,16 +276,16 @@
    "cambio": "2026-12-27T17:34:07.947Z"
   },
   {
-   "id": "919354051",
-   "nombre": "Fundo las Melosillas",
-   "estado": "Controlado",
-   "comuna": "Puchuncavi",
-   "region": "Valparaíso",
-   "superficie_ha": 0.1,
+   "id": "919379124",
+   "nombre": "Cerro Colorado",
+   "estado": "En combate",
+   "comuna": "La Estrella",
+   "region": "O'Higgins",
+   "superficie_ha": 0.01,
    "inicio": "2026-12-27",
-   "lat": -32.7801,
-   "lon": -71.4223,
-   "cambio": "2026-12-27T17:47:40.703Z"
+   "lat": -34.2742,
+   "lon": -71.624,
+   "cambio": "2026-12-27T18:18:05.280Z"
   }
  ],
  "dudosos": [],
