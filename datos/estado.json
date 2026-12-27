@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-27T18:41:24.185Z",
+ "generado": "2026-12-27T19:25:55.924Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T18:41:24.185Z",
+   "ultimo_ok": "2026-12-27T19:25:55.924Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T18:41:24.185Z",
+   "ultimo_ok": "2026-12-27T19:25:55.924Z",
    "error": null,
-   "lectura": "2026-12-27T18:18:05.280Z"
+   "lectura": "2026-12-27T19:04:08.581Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T18:41:24.185Z",
+   "ultimo_ok": "2026-12-27T19:25:55.924Z",
    "error": null
   }
  },
@@ -216,18 +216,6 @@
    "cambio": "2026-12-22T19:17:22.476Z"
   },
   {
-   "id": "918989688",
-   "nombre": "El Retiro",
-   "estado": "Controlado",
-   "comuna": "Quilpué",
-   "region": "Valparaíso",
-   "superficie_ha": 7,
-   "inicio": "2026-12-26",
-   "lat": -33.0349,
-   "lon": -71.4508,
-   "cambio": "2026-12-27T15:48:18.519Z"
-  },
-  {
    "id": "919018504",
    "nombre": "Carrizalillo",
    "estado": "Controlado",
@@ -264,28 +252,64 @@
    "cambio": "2026-12-27T18:04:40.630Z"
   },
   {
-   "id": "919346809",
-   "nombre": "Fundo Llo Lleo",
-   "estado": "Controlado",
-   "comuna": "San Antonio",
-   "region": "Valparaíso",
-   "superficie_ha": 0.24,
-   "inicio": "2026-12-27",
-   "lat": -33.6079,
-   "lon": -71.597,
-   "cambio": "2026-12-27T17:34:07.947Z"
-  },
-  {
    "id": "919379124",
    "nombre": "Cerro Colorado",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "La Estrella",
    "region": "O'Higgins",
-   "superficie_ha": 0.01,
+   "superficie_ha": 1.47,
    "inicio": "2026-12-27",
    "lat": -34.2742,
    "lon": -71.624,
-   "cambio": "2026-12-27T18:18:05.280Z"
+   "cambio": "2026-12-27T18:48:33.192Z"
+  },
+  {
+   "id": "919378611",
+   "nombre": "Quiñipeumo",
+   "estado": "Controlado",
+   "comuna": "Maule",
+   "region": "Maule",
+   "superficie_ha": 0.1,
+   "inicio": "2026-12-27",
+   "lat": -35.551,
+   "lon": -71.6536,
+   "cambio": "2026-12-27T19:04:08.581Z"
+  },
+  {
+   "id": "919383453",
+   "nombre": "Fundo el Fiscal",
+   "estado": "En combate",
+   "comuna": "Collipulli",
+   "region": "La Araucanía",
+   "superficie_ha": 0.01,
+   "inicio": "2026-12-27",
+   "lat": -37.9456,
+   "lon": -72.4596,
+   "cambio": "2026-12-27T18:48:33.192Z"
+  },
+  {
+   "id": "919384515",
+   "nombre": "Pista el Trauco",
+   "estado": "Controlado",
+   "comuna": "Mulchén",
+   "region": "Biobío",
+   "superficie_ha": 0.5,
+   "inicio": "2026-12-27",
+   "lat": -37.7314,
+   "lon": -72.2322,
+   "cambio": "2026-12-27T19:04:08.581Z"
+  },
+  {
+   "id": "919389302",
+   "nombre": "Reina Norte 4",
+   "estado": "En combate",
+   "comuna": "Colina",
+   "region": "Metropolitana",
+   "superficie_ha": 0.05,
+   "inicio": "2026-12-27",
+   "lat": -33.1852,
+   "lon": -70.6783,
+   "cambio": "2026-12-27T18:48:33.192Z"
   }
  ],
  "dudosos": [],
