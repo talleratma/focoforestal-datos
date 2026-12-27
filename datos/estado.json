@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-27T16:57:06.857Z",
+ "generado": "2026-12-27T17:31:01.618Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T16:57:06.857Z",
+   "ultimo_ok": "2026-12-27T17:31:01.618Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T16:57:06.857Z",
+   "ultimo_ok": "2026-12-27T17:31:01.618Z",
    "error": null,
-   "lectura": "2026-12-27T16:48:28.226Z"
+   "lectura": "2026-12-27T17:18:28.927Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T16:57:06.857Z",
+   "ultimo_ok": "2026-12-27T17:31:01.618Z",
    "error": null
   }
  },
@@ -264,28 +264,40 @@
    "cambio": "2026-12-27T16:48:28.226Z"
   },
   {
-   "id": "919335857",
-   "nombre": "El Terron",
-   "estado": "En combate",
-   "comuna": "Algarrobo",
-   "region": "Valparaíso",
-   "superficie_ha": null,
-   "inicio": "2026-12-27",
-   "lat": -33.2988,
-   "lon": -71.5968,
-   "cambio": "2026-12-27T16:48:28.226Z"
-  },
-  {
    "id": "919339701",
    "nombre": "Fundo las Torcas",
    "estado": "En combate",
    "comuna": "Mostazal",
    "region": "O'Higgins",
-   "superficie_ha": 2,
+   "superficie_ha": 3,
    "inicio": "2026-12-27",
    "lat": -33.9585,
    "lon": -70.715,
-   "cambio": "2026-12-27T16:48:28.226Z"
+   "cambio": "2026-12-27T17:18:28.927Z"
+  },
+  {
+   "id": "919344269",
+   "nombre": "Las Estrellas",
+   "estado": "Controlado",
+   "comuna": "Talagante",
+   "region": "Metropolitana",
+   "superficie_ha": 0.05,
+   "inicio": "2026-12-27",
+   "lat": -33.6422,
+   "lon": -70.8883,
+   "cambio": "2026-12-27T17:18:28.927Z"
+  },
+  {
+   "id": "919346809",
+   "nombre": "Fundo Llo Lleo",
+   "estado": "En combate",
+   "comuna": "San Antonio",
+   "region": "Valparaíso",
+   "superficie_ha": 0.3,
+   "inicio": "2026-12-27",
+   "lat": -33.6079,
+   "lon": -71.597,
+   "cambio": "2026-12-27T17:03:26.016Z"
   }
  ],
  "dudosos": [],
