@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-27T23:33:21.814Z",
+ "generado": "2026-12-28T00:04:20.138Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T23:33:21.814Z",
+   "ultimo_ok": "2026-12-28T00:04:20.138Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T23:33:21.814Z",
+   "ultimo_ok": "2026-12-28T00:04:20.138Z",
    "error": null,
-   "lectura": "2026-12-27T23:18:26.620Z"
+   "lectura": "2026-12-27T23:48:32.153Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-27T23:33:21.814Z",
+   "ultimo_ok": "2026-12-28T00:04:20.138Z",
    "error": null
   }
  },
@@ -226,18 +226,6 @@
    "lat": -33.9637,
    "lon": -71.8683,
    "cambio": "2026-12-27T19:34:11.115Z"
-  },
-  {
-   "id": "919339701",
-   "nombre": "Fundo las Torcazas",
-   "estado": "Controlado",
-   "comuna": "Mostazal",
-   "region": "O'Higgins",
-   "superficie_ha": 13,
-   "inicio": "2026-12-27",
-   "lat": -33.9585,
-   "lon": -70.715,
-   "cambio": "2026-12-27T21:18:24.103Z"
   },
   {
    "id": "919418845",
