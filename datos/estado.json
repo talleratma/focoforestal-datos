@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-28T18:49:30.391Z",
+ "generado": "2026-12-28T19:33:47.845Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T18:49:30.391Z",
+   "ultimo_ok": "2026-12-28T19:33:47.845Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T18:49:30.391Z",
+   "ultimo_ok": "2026-12-28T19:33:47.845Z",
    "error": null,
-   "lectura": "2026-12-28T18:48:04.183Z"
+   "lectura": "2026-12-28T19:33:20.013Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T18:49:30.391Z",
+   "ultimo_ok": "2026-12-28T19:33:47.845Z",
    "error": null
   }
  },
@@ -192,40 +192,52 @@
    "cambio": "2026-12-22T19:17:22.476Z"
   },
   {
-   "id": "919716702",
-   "nombre": "Los Molles",
-   "estado": "Controlado",
-   "comuna": "Quilpué",
-   "region": "Valparaíso",
-   "superficie_ha": 0.05,
-   "inicio": "2026-12-28",
-   "lat": -33.097,
-   "lon": -71.3733,
-   "cambio": "2026-12-28T18:33:26.712Z"
-  },
-  {
-   "id": "919713545",
-   "nombre": "Pie Andino",
-   "estado": "En combate",
-   "comuna": "Lo Barnechea",
-   "region": "Metropolitana",
-   "superficie_ha": 0.2,
-   "inicio": "2026-12-28",
-   "lat": -33.3104,
-   "lon": -70.5848,
-   "cambio": "2026-12-28T18:48:04.183Z"
-  },
-  {
    "id": "919716756",
    "nombre": "Rinconada de Alcones",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Marchigue",
    "region": "O'Higgins",
    "superficie_ha": 0.2,
    "inicio": "2026-12-28",
    "lat": -34.3652,
    "lon": -71.7347,
-   "cambio": "2026-12-28T18:48:04.183Z"
+   "cambio": "2026-12-28T19:18:10.002Z"
+  },
+  {
+   "id": "919733491",
+   "nombre": "El Pellin",
+   "estado": "En combate",
+   "comuna": "Lampa",
+   "region": "Metropolitana",
+   "superficie_ha": 0.01,
+   "inicio": "2026-12-28",
+   "lat": -33.2933,
+   "lon": -70.8813,
+   "cambio": "2026-12-28T19:18:10.002Z"
+  },
+  {
+   "id": "919738179",
+   "nombre": "Los Maitenes",
+   "estado": "En combate",
+   "comuna": "Marchigue",
+   "region": "O'Higgins",
+   "superficie_ha": 1,
+   "inicio": "2026-12-28",
+   "lat": -34.335,
+   "lon": -71.5605,
+   "cambio": "2026-12-28T19:18:10.002Z"
+  },
+  {
+   "id": "919749774",
+   "nombre": "Las Margaritas",
+   "estado": "En combate",
+   "comuna": "Cauquenes",
+   "region": "Maule",
+   "superficie_ha": 0.01,
+   "inicio": "2026-12-28",
+   "lat": -35.9967,
+   "lon": -72.3156,
+   "cambio": "2026-12-28T19:33:20.013Z"
   }
  ],
  "dudosos": [],
