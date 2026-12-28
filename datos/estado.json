@@ -1,50 +1,24 @@
 {
- "generado": "2026-12-28T22:25:31.448Z",
+ "generado": "2026-12-28T23:17:01.917Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T22:25:31.448Z",
+   "ultimo_ok": "2026-12-28T23:17:01.917Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T22:25:31.448Z",
+   "ultimo_ok": "2026-12-28T23:17:01.917Z",
    "error": null,
-   "lectura": "2026-12-28T22:18:05.538Z"
+   "lectura": "2026-12-28T23:04:09.328Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T22:25:31.448Z",
+   "ultimo_ok": "2026-12-28T23:17:01.917Z",
    "error": null
   }
  },
  "alertas": [
-  {
-   "id": "4efecced-1a3b-41ed-85ae-7331c974be96",
-   "nivel": "roja",
-   "titulo": "Se declara Alerta Roja para la Comuna de Marchihue por incendio forestal",
-   "comunas": [
-    "Marchihue"
-   ],
-   "provincias": [],
-   "region": "Región del Libertador Gral. Bernardo O'Higgins",
-   "cancelada": false,
-   "claves": {
-    "comunas": [
-     "marchigue"
-    ],
-    "provincias": [],
-    "region": null
-   },
-   "fecha": "2026-12-28T17:00:00.000-03:00",
-   "incendio": "Los Maitenes",
-   "superficie_ha": 1,
-   "estado": "En combate",
-   "texto": "De acuerdo con la información técnica proporcionada por CONAF y el SINAPRED, respecto al incendio forestal en la comuna de Marchihue, se informa el siguiente detalle:\nNombre del incendio\nLos Maitenes\nEstado\nEn combate\nSuperficie\n1 (ha)\nRecursos\n3 brigadas de CONAF, 1 Helicóptero de CONAF y 1 Skidder de CONAF\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, en coordinación con la Delegación Presidencial Regional de Libertador General Bernardo O'Higgins, la Dirección Regional de SENAPRED declara Alerta Roja para la Comuna de Marchihue por incendio forestal, vigente desde hoy y hasta que las condiciones del incendio así lo ameriten.\nCon esta declaración de Alerta Roja, se movilizarán todos los recursos necesarios y disponibles, en apoyo adicional a lo ya desplegado por CONAF, Bomberos y el Sistema Nacional de Prevención y Respuesta ante Desastres (SINAPRED) de esta forma, se actuará para controlar la situación, dada la extensión y severidad del evento.",
-   "enlace": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-marchihue-por-incendio-forestal-2026-12-28-17-05-33",
-   "cruce": "ok",
-   "foco": "919738179"
-  },
   {
    "id": "1ce6be39-1ebd-44e6-aff3-6616ce93c40a",
    "nivel": "preventiva",
@@ -206,28 +180,16 @@
    "cambio": "2026-12-22T19:17:22.476Z"
   },
   {
-   "id": "919738179",
-   "nombre": "Los Maitenes",
-   "estado": "Extinguido",
-   "comuna": "Marchigue",
-   "region": "O'Higgins",
-   "superficie_ha": 3,
-   "inicio": "2026-12-28",
-   "lat": -34.335,
-   "lon": -71.5605,
-   "cambio": "2026-12-28T22:04:11.358Z"
-  },
-  {
    "id": "919786543",
    "nombre": "Tromen Bajo",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Temuco",
    "region": "La Araucanía",
    "superficie_ha": 0.5,
    "inicio": "2026-12-28",
    "lat": -38.6878,
    "lon": -72.7464,
-   "cambio": "2026-12-28T22:18:05.538Z"
+   "cambio": "2026-12-28T22:33:20.860Z"
   },
   {
    "id": "919798357",
@@ -239,18 +201,6 @@
    "inicio": "2026-12-28",
    "lat": -32.8403,
    "lon": -70.5367,
-   "cambio": "2026-12-28T22:18:05.538Z"
-  },
-  {
-   "id": "919799833",
-   "nombre": "Higueritas",
-   "estado": "En trayecto",
-   "comuna": "Ovalle",
-   "region": "Coquimbo",
-   "superficie_ha": 0.01,
-   "inicio": "2026-12-28",
-   "lat": -30.4266,
-   "lon": -71.1777,
    "cambio": "2026-12-28T22:18:05.538Z"
   }
  ],
