@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-28T23:17:01.917Z",
+ "generado": "2026-12-28T23:57:07.538Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T23:17:01.917Z",
+   "ultimo_ok": "2026-12-28T23:57:07.538Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T23:17:01.917Z",
+   "ultimo_ok": "2026-12-28T23:57:07.538Z",
    "error": null,
-   "lectura": "2026-12-28T23:04:09.328Z"
+   "lectura": "2026-12-28T23:48:12.577Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T23:17:01.917Z",
+   "ultimo_ok": "2026-12-28T23:57:07.538Z",
    "error": null
   }
  },
@@ -190,18 +190,6 @@
    "lat": -38.6878,
    "lon": -72.7464,
    "cambio": "2026-12-28T22:33:20.860Z"
-  },
-  {
-   "id": "919798357",
-   "nombre": "Cerro la Virgen 2",
-   "estado": "En combate",
-   "comuna": "Los Andes",
-   "region": "Valparaíso",
-   "superficie_ha": 0.02,
-   "inicio": "2026-12-28",
-   "lat": -32.8403,
-   "lon": -70.5367,
-   "cambio": "2026-12-28T22:18:05.538Z"
   }
  ],
  "dudosos": [],
