@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-28T20:14:07.371Z",
+ "generado": "2026-12-28T20:59:08.036Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T20:14:07.371Z",
+   "ultimo_ok": "2026-12-28T20:59:08.036Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T20:14:07.371Z",
+   "ultimo_ok": "2026-12-28T20:59:08.036Z",
    "error": null,
-   "lectura": "2026-12-28T20:09:37.797Z"
+   "lectura": "2026-12-28T20:48:11.556Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T20:14:07.371Z",
+   "ultimo_ok": "2026-12-28T20:59:08.036Z",
    "error": null
   }
  },
@@ -230,28 +230,16 @@
    "cambio": "2026-12-28T20:04:15.257Z"
   },
   {
-   "id": "919749774",
-   "nombre": "Las Margaritas",
-   "estado": "Controlado",
-   "comuna": "Cauquenes",
-   "region": "Maule",
-   "superficie_ha": 0.9,
-   "inicio": "2026-12-28",
-   "lat": -35.9928,
-   "lon": -72.3202,
-   "cambio": "2026-12-28T20:04:15.257Z"
-  },
-  {
-   "id": "919753215",
-   "nombre": "El Cobre",
+   "id": "919775592",
+   "nombre": "La Florida",
    "estado": "En combate",
-   "comuna": "San Esteban",
-   "region": "Valparaíso",
-   "superficie_ha": 0.2,
+   "comuna": "Vallenar",
+   "region": "Atacama",
+   "superficie_ha": 0.01,
    "inicio": "2026-12-28",
-   "lat": -32.7399,
-   "lon": -70.5672,
-   "cambio": "2026-12-28T20:04:15.257Z"
+   "lat": -28.5469,
+   "lon": -70.896,
+   "cambio": "2026-12-28T20:48:11.556Z"
   }
  ],
  "dudosos": [],
