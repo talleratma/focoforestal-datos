@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-28T16:09:51.879Z",
+ "generado": "2026-12-28T17:10:16.140Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T16:09:51.879Z",
+   "ultimo_ok": "2026-12-28T17:10:16.140Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T16:09:51.879Z",
+   "ultimo_ok": "2026-12-28T17:10:16.140Z",
    "error": null,
-   "lectura": "2026-12-28T16:04:11.421Z"
+   "lectura": "2026-12-28T17:03:55.628Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T16:09:51.879Z",
+   "ultimo_ok": "2026-12-28T17:10:16.140Z",
    "error": null
   }
  },
@@ -216,28 +216,16 @@
    "cambio": "2026-12-22T19:17:22.476Z"
   },
   {
-   "id": "919418845",
-   "nombre": "Parcelacion San Gabriel",
-   "estado": "Controlado",
-   "comuna": "La Estrella",
-   "region": "O'Higgins",
-   "superficie_ha": 20,
-   "inicio": "2026-12-27",
-   "lat": -34.2185,
-   "lon": -71.6145,
-   "cambio": "2026-12-27T21:33:45.649Z"
-  },
-  {
-   "id": "919659500",
-   "nombre": "Los Molles",
-   "estado": "Controlado",
-   "comuna": "San Felipe",
-   "region": "Valparaíso",
-   "superficie_ha": 1.74,
+   "id": "919679396",
+   "nombre": "Camino A Chicauma",
+   "estado": "En combate",
+   "comuna": "Lampa",
+   "region": "Metropolitana",
+   "superficie_ha": 0.01,
    "inicio": "2026-12-28",
-   "lat": -32.7281,
-   "lon": -70.6859,
-   "cambio": "2026-12-28T16:04:11.421Z"
+   "lat": -33.1843,
+   "lon": -70.8957,
+   "cambio": "2026-12-28T17:03:55.628Z"
   }
  ],
  "dudosos": [],
