@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-28T02:11:37.002Z",
+ "generado": "2026-12-28T02:54:23.164Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T02:11:37.002Z",
+   "ultimo_ok": "2026-12-28T02:54:23.164Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T02:11:37.002Z",
+   "ultimo_ok": "2026-12-28T02:54:23.164Z",
    "error": null,
-   "lectura": "2026-12-28T02:04:09.133Z"
+   "lectura": "2026-12-28T02:48:13.330Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T02:11:37.002Z",
+   "ultimo_ok": "2026-12-28T02:54:23.164Z",
    "error": null
   }
  },
@@ -238,6 +238,18 @@
    "lat": -34.2185,
    "lon": -71.6145,
    "cambio": "2026-12-27T21:33:45.649Z"
+  },
+  {
+   "id": "919506567",
+   "nombre": "Alcalde Guzman",
+   "estado": "Controlado",
+   "comuna": null,
+   "region": "Metropolitana",
+   "superficie_ha": 0.4,
+   "inicio": "2026-12-27",
+   "lat": -33.3745,
+   "lon": -70.7096,
+   "cambio": "2026-12-28T02:48:13.330Z"
   }
  ],
  "dudosos": [],
