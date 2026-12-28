@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-28T21:39:17.474Z",
+ "generado": "2026-12-28T22:25:31.448Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T21:39:17.474Z",
+   "ultimo_ok": "2026-12-28T22:25:31.448Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T21:39:17.474Z",
+   "ultimo_ok": "2026-12-28T22:25:31.448Z",
    "error": null,
-   "lectura": "2026-12-28T21:33:20.830Z"
+   "lectura": "2026-12-28T22:18:05.538Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T21:39:17.474Z",
+   "ultimo_ok": "2026-12-28T22:25:31.448Z",
    "error": null
   }
  },
@@ -208,14 +208,50 @@
   {
    "id": "919738179",
    "nombre": "Los Maitenes",
-   "estado": "Controlado",
+   "estado": "Extinguido",
    "comuna": "Marchigue",
    "region": "O'Higgins",
    "superficie_ha": 3,
    "inicio": "2026-12-28",
    "lat": -34.335,
    "lon": -71.5605,
-   "cambio": "2026-12-28T21:33:20.830Z"
+   "cambio": "2026-12-28T22:04:11.358Z"
+  },
+  {
+   "id": "919786543",
+   "nombre": "Tromen Bajo",
+   "estado": "En combate",
+   "comuna": "Temuco",
+   "region": "La Araucanía",
+   "superficie_ha": 0.5,
+   "inicio": "2026-12-28",
+   "lat": -38.6878,
+   "lon": -72.7464,
+   "cambio": "2026-12-28T22:18:05.538Z"
+  },
+  {
+   "id": "919798357",
+   "nombre": "Cerro la Virgen 2",
+   "estado": "En combate",
+   "comuna": "Los Andes",
+   "region": "Valparaíso",
+   "superficie_ha": 0.02,
+   "inicio": "2026-12-28",
+   "lat": -32.8403,
+   "lon": -70.5367,
+   "cambio": "2026-12-28T22:18:05.538Z"
+  },
+  {
+   "id": "919799833",
+   "nombre": "Higueritas",
+   "estado": "En trayecto",
+   "comuna": "Ovalle",
+   "region": "Coquimbo",
+   "superficie_ha": 0.01,
+   "inicio": "2026-12-28",
+   "lat": -30.4266,
+   "lon": -71.1777,
+   "cambio": "2026-12-28T22:18:05.538Z"
   }
  ],
  "dudosos": [],
