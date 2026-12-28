@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-28T11:32:35.939Z",
+ "generado": "2026-12-28T12:21:23.264Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T11:32:35.939Z",
+   "ultimo_ok": "2026-12-28T12:21:23.264Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T11:32:35.939Z",
+   "ultimo_ok": "2026-12-28T12:21:23.264Z",
    "error": null,
-   "lectura": "2026-12-28T11:18:27.084Z"
+   "lectura": "2026-12-28T12:18:39.335Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T11:32:35.939Z",
+   "ultimo_ok": "2026-12-28T12:21:23.264Z",
    "error": null
   }
  },
@@ -247,13 +247,11 @@
    "region": "Maule",
    "superficie_ha": 0.59,
    "inicio": "2026-12-28",
-   "lat": -36.0868,
-   "lon": -71.9266,
-   "cambio": "2026-12-28T07:04:01.597Z"
+   "lat": -35.6419,
+   "lon": -71.5544,
+   "cambio": "2026-12-28T11:47:56.271Z"
   }
  ],
- "dudosos": [
-  "919545748"
- ],
+ "dudosos": [],
  "evacuaciones": []
 }
