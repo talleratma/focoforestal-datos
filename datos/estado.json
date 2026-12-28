@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-28T13:33:53.946Z",
+ "generado": "2026-12-28T14:29:55.009Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T13:33:53.946Z",
+   "ultimo_ok": "2026-12-28T14:29:55.009Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T13:33:53.946Z",
+   "ultimo_ok": "2026-12-28T14:29:55.009Z",
    "error": null,
-   "lectura": "2026-12-28T13:33:10.112Z"
+   "lectura": "2026-12-28T14:18:26.880Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T13:33:53.946Z",
+   "ultimo_ok": "2026-12-28T14:29:55.009Z",
    "error": null
   }
  },
@@ -245,23 +245,23 @@
    "estado": "Controlado",
    "comuna": "Yerbas Buenas",
    "region": "Maule",
-   "superficie_ha": 0.59,
+   "superficie_ha": 0.7,
    "inicio": "2026-12-28",
    "lat": -35.6419,
    "lon": -71.5544,
-   "cambio": "2026-12-28T11:47:56.271Z"
+   "cambio": "2026-12-28T14:18:26.880Z"
   },
   {
    "id": "919595621",
    "nombre": "Cerro Chena 2",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "San Bernardo",
    "region": "Metropolitana",
    "superficie_ha": 0.03,
    "inicio": "2026-12-28",
    "lat": -33.5897,
    "lon": -70.7216,
-   "cambio": "2026-12-28T13:18:04.756Z"
+   "cambio": "2026-12-28T14:03:55.954Z"
   }
  ],
  "dudosos": [],
