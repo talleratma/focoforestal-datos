@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-28T17:59:08.467Z",
+ "generado": "2026-12-28T18:49:30.391Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T17:59:08.467Z",
+   "ultimo_ok": "2026-12-28T18:49:30.391Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T17:59:08.467Z",
+   "ultimo_ok": "2026-12-28T18:49:30.391Z",
    "error": null,
-   "lectura": "2026-12-28T17:49:27.154Z"
+   "lectura": "2026-12-28T18:48:04.183Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T17:59:08.467Z",
+   "ultimo_ok": "2026-12-28T18:49:30.391Z",
    "error": null
   }
  },
@@ -168,18 +168,6 @@
  ],
  "focos": [
   {
-   "id": "910658886",
-   "nombre": "El Cipres",
-   "estado": "Bajo observación",
-   "comuna": "Ancud",
-   "region": "Los Lagos",
-   "superficie_ha": 6.7,
-   "inicio": "2026-11-28",
-   "lat": -41.9741,
-   "lon": -73.622,
-   "cambio": "2026-12-18T16:48:18.420Z"
-  },
-  {
    "id": "911164799",
    "nombre": "Caracol 2",
    "estado": "En combate",
@@ -204,16 +192,40 @@
    "cambio": "2026-12-22T19:17:22.476Z"
   },
   {
-   "id": "919698781",
-   "nombre": "Santa Teresa",
+   "id": "919716702",
+   "nombre": "Los Molles",
    "estado": "Controlado",
-   "comuna": "Colina",
-   "region": "Metropolitana",
-   "superficie_ha": 0.4,
+   "comuna": "Quilpué",
+   "region": "Valparaíso",
+   "superficie_ha": 0.05,
    "inicio": "2026-12-28",
-   "lat": -33.0617,
-   "lon": -70.7258,
-   "cambio": "2026-12-28T17:49:27.154Z"
+   "lat": -33.097,
+   "lon": -71.3733,
+   "cambio": "2026-12-28T18:33:26.712Z"
+  },
+  {
+   "id": "919713545",
+   "nombre": "Pie Andino",
+   "estado": "En combate",
+   "comuna": "Lo Barnechea",
+   "region": "Metropolitana",
+   "superficie_ha": 0.2,
+   "inicio": "2026-12-28",
+   "lat": -33.3104,
+   "lon": -70.5848,
+   "cambio": "2026-12-28T18:48:04.183Z"
+  },
+  {
+   "id": "919716756",
+   "nombre": "Rinconada de Alcones",
+   "estado": "En combate",
+   "comuna": "Marchigue",
+   "region": "O'Higgins",
+   "superficie_ha": 0.2,
+   "inicio": "2026-12-28",
+   "lat": -34.3652,
+   "lon": -71.7347,
+   "cambio": "2026-12-28T18:48:04.183Z"
   }
  ],
  "dudosos": [],
