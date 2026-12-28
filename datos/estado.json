@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-28T06:03:37.902Z",
+ "generado": "2026-12-28T07:25:08.361Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T06:03:37.902Z",
+   "ultimo_ok": "2026-12-28T07:25:08.361Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T06:03:37.902Z",
+   "ultimo_ok": "2026-12-28T07:25:08.361Z",
    "error": null,
-   "lectura": "2026-12-28T05:47:27.900Z"
+   "lectura": "2026-12-28T07:17:55.903Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T06:03:37.902Z",
+   "ultimo_ok": "2026-12-28T07:25:08.361Z",
    "error": null
   }
  },
@@ -238,8 +238,22 @@
    "lat": -34.2185,
    "lon": -71.6145,
    "cambio": "2026-12-27T21:33:45.649Z"
+  },
+  {
+   "id": "919545748",
+   "nombre": "Maria Teresa",
+   "estado": "Controlado",
+   "comuna": "Yerbas Buenas",
+   "region": "Maule",
+   "superficie_ha": 0.59,
+   "inicio": "2026-12-28",
+   "lat": -36.0868,
+   "lon": -71.9266,
+   "cambio": "2026-12-28T07:04:01.597Z"
   }
  ],
- "dudosos": [],
+ "dudosos": [
+  "919545748"
+ ],
  "evacuaciones": []
 }
