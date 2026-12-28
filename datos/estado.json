@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-28T20:59:08.036Z",
+ "generado": "2026-12-28T21:39:17.474Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T20:59:08.036Z",
+   "ultimo_ok": "2026-12-28T21:39:17.474Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T20:59:08.036Z",
+   "ultimo_ok": "2026-12-28T21:39:17.474Z",
    "error": null,
-   "lectura": "2026-12-28T20:48:11.556Z"
+   "lectura": "2026-12-28T21:33:20.830Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-28T20:59:08.036Z",
+   "ultimo_ok": "2026-12-28T21:39:17.474Z",
    "error": null
   }
  },
@@ -194,18 +194,6 @@
  ],
  "focos": [
   {
-   "id": "911164799",
-   "nombre": "Caracol 2",
-   "estado": "En combate",
-   "comuna": "San Pablo",
-   "region": "Los Lagos",
-   "superficie_ha": 1.9,
-   "inicio": "2026-11-30",
-   "lat": -40.4334,
-   "lon": -73.1541,
-   "cambio": "2026-12-15T23:24:50.168Z"
-  },
-  {
    "id": "917573942",
    "nombre": "Pitraco HJ-496",
    "estado": "Controlado",
@@ -220,26 +208,14 @@
   {
    "id": "919738179",
    "nombre": "Los Maitenes",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Marchigue",
    "region": "O'Higgins",
    "superficie_ha": 3,
    "inicio": "2026-12-28",
    "lat": -34.335,
    "lon": -71.5605,
-   "cambio": "2026-12-28T20:04:15.257Z"
-  },
-  {
-   "id": "919775592",
-   "nombre": "La Florida",
-   "estado": "En combate",
-   "comuna": "Vallenar",
-   "region": "Atacama",
-   "superficie_ha": 0.01,
-   "inicio": "2026-12-28",
-   "lat": -28.5469,
-   "lon": -70.896,
-   "cambio": "2026-12-28T20:48:11.556Z"
+   "cambio": "2026-12-28T21:33:20.830Z"
   }
  ],
  "dudosos": [],
