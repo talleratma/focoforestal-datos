@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-29T15:10:49.276Z",
+ "generado": "2026-12-29T16:05:55.297Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T15:10:49.276Z",
+   "ultimo_ok": "2026-12-29T16:05:55.297Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T15:10:49.276Z",
+   "ultimo_ok": "2026-12-29T16:05:55.297Z",
    "error": null,
-   "lectura": "2026-12-29T15:04:11.733Z"
+   "lectura": "2026-12-29T16:04:25.555Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T15:10:49.276Z",
+   "ultimo_ok": "2026-12-29T16:05:55.297Z",
    "error": null
   }
  },
@@ -180,16 +180,28 @@
    "cambio": "2026-12-22T19:17:22.476Z"
   },
   {
-   "id": "919916144",
-   "nombre": "Los Jazmines 2",
-   "estado": "Controlado",
-   "comuna": "Melipilla",
+   "id": "920025336",
+   "nombre": "El Sotillo",
+   "estado": "En combate",
+   "comuna": "Peñaflor",
    "region": "Metropolitana",
-   "superficie_ha": 0.8,
+   "superficie_ha": 1,
    "inicio": "2026-12-29",
-   "lat": -33.6767,
-   "lon": -71.2442,
-   "cambio": "2026-12-29T13:04:26.753Z"
+   "lat": -33.5864,
+   "lon": -70.8422,
+   "cambio": "2026-12-29T15:18:30.570Z"
+  },
+  {
+   "id": "920058405",
+   "nombre": "Los Quillayes 3",
+   "estado": "En combate",
+   "comuna": "Quilpué",
+   "region": "Valparaíso",
+   "superficie_ha": 1,
+   "inicio": "2026-12-29",
+   "lat": -33.1747,
+   "lon": -71.3,
+   "cambio": "2026-12-29T16:04:25.555Z"
   }
  ],
  "dudosos": [],
