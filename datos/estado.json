@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-29T16:05:55.297Z",
+ "generado": "2026-12-29T16:52:15.152Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T16:05:55.297Z",
+   "ultimo_ok": "2026-12-29T16:52:15.152Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T16:05:55.297Z",
+   "ultimo_ok": "2026-12-29T16:52:15.152Z",
    "error": null,
-   "lectura": "2026-12-29T16:04:25.555Z"
+   "lectura": "2026-12-29T16:48:20.651Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T16:05:55.297Z",
+   "ultimo_ok": "2026-12-29T16:52:15.152Z",
    "error": null
   }
  },
@@ -197,11 +197,47 @@
    "estado": "En combate",
    "comuna": "Quilpué",
    "region": "Valparaíso",
-   "superficie_ha": 1,
+   "superficie_ha": 0.4,
    "inicio": "2026-12-29",
    "lat": -33.1747,
    "lon": -71.3,
-   "cambio": "2026-12-29T16:04:25.555Z"
+   "cambio": "2026-12-29T16:32:41.407Z"
+  },
+  {
+   "id": "920075158",
+   "nombre": "Barros Negros",
+   "estado": "En combate",
+   "comuna": "Machalí",
+   "region": "O'Higgins",
+   "superficie_ha": 0.01,
+   "inicio": "2026-12-29",
+   "lat": -34.1633,
+   "lon": -70.6459,
+   "cambio": "2026-12-29T16:17:31.191Z"
+  },
+  {
+   "id": "920069602",
+   "nombre": "Rio Loco",
+   "estado": "En combate",
+   "comuna": "Rancagua",
+   "region": "O'Higgins",
+   "superficie_ha": 0.01,
+   "inicio": "2026-12-29",
+   "lat": -34.1923,
+   "lon": -70.7518,
+   "cambio": "2026-12-29T16:48:20.651Z"
+  },
+  {
+   "id": "920103041",
+   "nombre": "Calquinhue 2",
+   "estado": "Controlado",
+   "comuna": "Hualqui",
+   "region": "Biobío",
+   "superficie_ha": 0.12,
+   "inicio": "2026-12-29",
+   "lat": -37.0872,
+   "lon": -72.8786,
+   "cambio": "2026-12-29T16:48:20.651Z"
   }
  ],
  "dudosos": [],
