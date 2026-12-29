@@ -1,24 +1,46 @@
 {
- "generado": "2026-12-29T22:53:11.637Z",
+ "generado": "2026-12-29T23:36:38.279Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T22:53:11.637Z",
+   "ultimo_ok": "2026-12-29T23:36:38.279Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T22:53:11.637Z",
+   "ultimo_ok": "2026-12-29T23:36:38.279Z",
    "error": null,
-   "lectura": "2026-12-29T22:48:15.911Z"
+   "lectura": "2026-12-29T23:33:09.645Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T22:53:11.637Z",
+   "ultimo_ok": "2026-12-29T23:36:38.279Z",
    "error": null
   }
  },
  "alertas": [
+  {
+   "id": "0b7f4b97-388f-4683-a5b2-0b2af9311d1b",
+   "nivel": "preventiva",
+   "titulo": "Se declara Alerta Temprana Preventiva para la Región de Coquimbo por amenaza de incendios forestales",
+   "comunas": [],
+   "provincias": [],
+   "region": "Región de Coquimbo",
+   "cancelada": false,
+   "claves": {
+    "comunas": [],
+    "provincias": [],
+    "region": "coquimbo"
+   },
+   "fecha": "2026-12-29T19:02:00.000-03:00",
+   "incendio": null,
+   "superficie_ha": null,
+   "estado": null,
+   "texto": "De acuerdo con el análisis técnico proporcionada por la Corporación Nacional Forestal (CONAF), se prevé un aumento de las condiciones de generación y propagación de incendios forestales en la región.\nEn consideración a estos antecedentes, la Dirección Regional de SENAPRED Coquimbo declara Alerta Temprana Preventiva Regional, por amenaza de incendios forestales, vigente a contar de hoy y hasta que las condiciones así lo ameriten.\nA partir de la declaración de Alerta Temprana Preventiva por amenaza de incendios forestales, se refuerza el llamado a las personas que eviten el uso del fuego al aire libre, no realicen actividades que puedan ocasionar chispas en zonas de vegetación -como utilización de maquinaria- e informen de inmediato la presencia de humo o focos de incendio a los organismos de respuesta. Por otra parte, el SINAPRED refuerza la vigilancia permanente del territorio generando el alistamiento de capacidades operativas para responder oportunamente.\nSENAPRED recomienda a la población mantener los alrededores de viviendas despejados de vegetación y desechos que se puedan quemar; evitar fumar en lugares con vegetación que pueda arder; no encender fogatas ni manipular fuentes de calor en zonas cercanas a vegetación; e informarse a través del Visor Chile Preparado sobre las áreas con mayor riesgo de incendios forestales (https://web.senapred.cl/visor-chile-preparado/). En caso de observar humo o fuego en zonas de vegetación avisar a: CONAF (130), Bomberos (132), Carabineros (133) o PDI (134).",
+   "enlace": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-coquimbo-por-amenaza-de-incendios-forestales-2026-12-29-20-04-50",
+   "cruce": "sin nombre de incendio",
+   "foco": null
+  },
   {
    "id": "1ce6be39-1ebd-44e6-aff3-6616ce93c40a",
    "nivel": "preventiva",
@@ -192,18 +214,6 @@
    "cambio": "2026-12-29T16:48:20.651Z"
   },
   {
-   "id": "920178147",
-   "nombre": "Paraguay",
-   "estado": "Controlado",
-   "comuna": "Los Angeles",
-   "region": "Biobío",
-   "superficie_ha": 1.8,
-   "inicio": "2026-12-29",
-   "lat": -37.2142,
-   "lon": -72.2022,
-   "cambio": "2026-12-29T22:18:02.203Z"
-  },
-  {
    "id": "920240417",
    "nombre": "Purgatorio Grande R.",
    "estado": "Controlado",
@@ -211,9 +221,9 @@
    "region": "Biobío",
    "superficie_ha": 0.06,
    "inicio": "2026-12-29",
-   "lat": -37.4656,
-   "lon": -73.0122,
-   "cambio": "2026-12-29T22:04:34.464Z"
+   "lat": -37.3489,
+   "lon": -73.0128,
+   "cambio": "2026-12-29T23:04:58.293Z"
   },
   {
    "id": "920247564",
@@ -226,6 +236,18 @@
    "lat": -38.0669,
    "lon": -72.3381,
    "cambio": "2026-12-29T22:04:34.464Z"
+  },
+  {
+   "id": "920311987",
+   "nombre": "Cuesta la Laguna",
+   "estado": "En combate",
+   "comuna": "San Vicente",
+   "region": "O'Higgins",
+   "superficie_ha": 0.3,
+   "inicio": "2026-12-29",
+   "lat": -34.4659,
+   "lon": -71.1627,
+   "cambio": "2026-12-29T23:33:09.645Z"
   }
  ],
  "dudosos": [],
