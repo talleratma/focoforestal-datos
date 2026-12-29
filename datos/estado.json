@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-29T19:24:01.954Z",
+ "generado": "2026-12-29T20:04:27.174Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T19:24:01.954Z",
+   "ultimo_ok": "2026-12-29T20:04:27.174Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T19:24:01.954Z",
+   "ultimo_ok": "2026-12-29T20:04:27.174Z",
    "error": null,
-   "lectura": "2026-12-29T19:18:28.925Z"
+   "lectura": "2026-12-29T19:33:32.940Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T19:24:01.954Z",
+   "ultimo_ok": "2026-12-29T20:04:27.174Z",
    "error": null
   }
  },
@@ -180,18 +180,6 @@
    "cambio": "2026-12-22T19:17:22.476Z"
   },
   {
-   "id": "920058405",
-   "nombre": "Los Quillayes 3",
-   "estado": "Controlado",
-   "comuna": "Quilpué",
-   "region": "Valparaíso",
-   "superficie_ha": 1.13,
-   "inicio": "2026-12-29",
-   "lat": -33.1747,
-   "lon": -71.3,
-   "cambio": "2026-12-29T17:33:31.127Z"
-  },
-  {
    "id": "920103041",
    "nombre": "Calquinhue 2",
    "estado": "Controlado",
@@ -214,6 +202,18 @@
    "lat": -35.5783,
    "lon": -72.1433,
    "cambio": "2026-12-29T19:04:13.895Z"
+  },
+  {
+   "id": "920178147",
+   "nombre": "Paraguay",
+   "estado": "En combate",
+   "comuna": "Los Angeles",
+   "region": "Biobío",
+   "superficie_ha": 1.3,
+   "inicio": "2026-12-29",
+   "lat": -37.2144,
+   "lon": -72.1983,
+   "cambio": "2026-12-29T19:33:32.940Z"
   }
  ],
  "dudosos": [],
