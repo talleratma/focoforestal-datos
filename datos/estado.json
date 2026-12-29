@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-29T03:29:10.332Z",
+ "generado": "2026-12-29T05:30:24.199Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T03:29:10.332Z",
+   "ultimo_ok": "2026-12-29T05:30:24.199Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T03:29:10.332Z",
+   "ultimo_ok": "2026-12-29T05:30:24.199Z",
    "error": null,
-   "lectura": "2026-12-29T03:18:08.008Z"
+   "lectura": "2026-12-29T05:17:54.081Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T03:29:10.332Z",
+   "ultimo_ok": "2026-12-29T05:30:24.199Z",
    "error": null
   }
  },
@@ -178,6 +178,18 @@
    "lat": -38.5111,
    "lon": -72.7914,
    "cambio": "2026-12-22T19:17:22.476Z"
+  },
+  {
+   "id": "919881390",
+   "nombre": "Caleta Chica Cocholgue",
+   "estado": "En combate",
+   "comuna": "Tomé",
+   "region": "Biobío",
+   "superficie_ha": 0.04,
+   "inicio": "2026-12-29",
+   "lat": -36.5992,
+   "lon": -72.9769,
+   "cambio": "2026-12-29T04:18:06.257Z"
   }
  ],
  "dudosos": [],
