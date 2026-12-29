@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-29T17:30:51.307Z",
+ "generado": "2026-12-29T18:13:57.248Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T17:30:51.307Z",
+   "ultimo_ok": "2026-12-29T18:13:57.248Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T17:30:51.307Z",
+   "ultimo_ok": "2026-12-29T18:13:57.248Z",
    "error": null,
-   "lectura": "2026-12-29T17:18:14.546Z"
+   "lectura": "2026-12-29T17:48:21.452Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T17:30:51.307Z",
+   "ultimo_ok": "2026-12-29T18:13:57.248Z",
    "error": null
   }
  },
@@ -197,35 +197,35 @@
    "estado": "Controlado",
    "comuna": "Quilpué",
    "region": "Valparaíso",
-   "superficie_ha": 0.4,
+   "superficie_ha": 1.13,
    "inicio": "2026-12-29",
    "lat": -33.1747,
    "lon": -71.3,
-   "cambio": "2026-12-29T17:18:14.546Z"
+   "cambio": "2026-12-29T17:33:31.127Z"
   },
   {
    "id": "920075158",
    "nombre": "Barros Negros",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Machalí",
    "region": "O'Higgins",
    "superficie_ha": 0.8,
    "inicio": "2026-12-29",
    "lat": -34.1633,
    "lon": -70.6452,
-   "cambio": "2026-12-29T17:03:58.490Z"
+   "cambio": "2026-12-29T17:48:21.452Z"
   },
   {
    "id": "920069602",
    "nombre": "Rio Loco",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Rancagua",
    "region": "O'Higgins",
-   "superficie_ha": 1.5,
+   "superficie_ha": 1.42,
    "inicio": "2026-12-29",
    "lat": -34.1923,
    "lon": -70.7518,
-   "cambio": "2026-12-29T17:03:58.490Z"
+   "cambio": "2026-12-29T17:33:31.127Z"
   },
   {
    "id": "920103041",
@@ -238,6 +238,18 @@
    "lat": -37.0872,
    "lon": -72.8786,
    "cambio": "2026-12-29T16:48:20.651Z"
+  },
+  {
+   "id": "920069232",
+   "nombre": "Bellavista Cholguan",
+   "estado": "Controlado",
+   "comuna": null,
+   "region": "Ñuble",
+   "superficie_ha": 0.7,
+   "inicio": "2026-12-29",
+   "lat": -36.5344,
+   "lon": -72.5486,
+   "cambio": "2026-12-29T17:33:31.127Z"
   }
  ],
  "dudosos": [],
