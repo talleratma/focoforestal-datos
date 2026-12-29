@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-29T01:45:26.921Z",
+ "generado": "2026-12-29T03:29:10.332Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T01:45:26.921Z",
+   "ultimo_ok": "2026-12-29T03:29:10.332Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T01:45:26.921Z",
+   "ultimo_ok": "2026-12-29T03:29:10.332Z",
    "error": null,
-   "lectura": "2026-12-29T01:33:18.835Z"
+   "lectura": "2026-12-29T03:18:08.008Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T01:45:26.921Z",
+   "ultimo_ok": "2026-12-29T03:29:10.332Z",
    "error": null
   }
  },
@@ -178,18 +178,6 @@
    "lat": -38.5111,
    "lon": -72.7914,
    "cambio": "2026-12-22T19:17:22.476Z"
-  },
-  {
-   "id": "919786543",
-   "nombre": "Tromen Bajo",
-   "estado": "Controlado",
-   "comuna": "Temuco",
-   "region": "La Araucanía",
-   "superficie_ha": 0.5,
-   "inicio": "2026-12-28",
-   "lat": -38.6878,
-   "lon": -72.7464,
-   "cambio": "2026-12-28T22:33:20.860Z"
   }
  ],
  "dudosos": [],
