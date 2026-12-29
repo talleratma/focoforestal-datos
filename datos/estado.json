@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-29T22:11:34.967Z",
+ "generado": "2026-12-29T22:53:11.637Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T22:11:34.967Z",
+   "ultimo_ok": "2026-12-29T22:53:11.637Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T22:11:34.967Z",
+   "ultimo_ok": "2026-12-29T22:53:11.637Z",
    "error": null,
-   "lectura": "2026-12-29T22:04:34.464Z"
+   "lectura": "2026-12-29T22:48:15.911Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T22:11:34.967Z",
+   "ultimo_ok": "2026-12-29T22:53:11.637Z",
    "error": null
   }
  },
@@ -194,26 +194,14 @@
   {
    "id": "920178147",
    "nombre": "Paraguay",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Los Angeles",
    "region": "Biobío",
    "superficie_ha": 1.8,
    "inicio": "2026-12-29",
-   "lat": -37.2144,
-   "lon": -72.1983,
-   "cambio": "2026-12-29T22:04:34.464Z"
-  },
-  {
-   "id": "920239235",
-   "nombre": "San Luis",
-   "estado": "Controlado",
-   "comuna": "Quilicura",
-   "region": "Metropolitana",
-   "superficie_ha": 0.3,
-   "inicio": "2026-12-29",
-   "lat": -33.3575,
-   "lon": -70.7621,
-   "cambio": "2026-12-29T22:04:34.464Z"
+   "lat": -37.2142,
+   "lon": -72.2022,
+   "cambio": "2026-12-29T22:18:02.203Z"
   },
   {
    "id": "920240417",
