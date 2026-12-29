@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-29T18:13:57.248Z",
+ "generado": "2026-12-29T19:24:01.954Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T18:13:57.248Z",
+   "ultimo_ok": "2026-12-29T19:24:01.954Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T18:13:57.248Z",
+   "ultimo_ok": "2026-12-29T19:24:01.954Z",
    "error": null,
-   "lectura": "2026-12-29T17:48:21.452Z"
+   "lectura": "2026-12-29T19:18:28.925Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T18:13:57.248Z",
+   "ultimo_ok": "2026-12-29T19:24:01.954Z",
    "error": null
   }
  },
@@ -180,18 +180,6 @@
    "cambio": "2026-12-22T19:17:22.476Z"
   },
   {
-   "id": "920025336",
-   "nombre": "El Sotillo",
-   "estado": "En combate",
-   "comuna": "Peñaflor",
-   "region": "Metropolitana",
-   "superficie_ha": 1,
-   "inicio": "2026-12-29",
-   "lat": -33.5864,
-   "lon": -70.8422,
-   "cambio": "2026-12-29T15:18:30.570Z"
-  },
-  {
    "id": "920058405",
    "nombre": "Los Quillayes 3",
    "estado": "Controlado",
@@ -201,30 +189,6 @@
    "inicio": "2026-12-29",
    "lat": -33.1747,
    "lon": -71.3,
-   "cambio": "2026-12-29T17:33:31.127Z"
-  },
-  {
-   "id": "920075158",
-   "nombre": "Barros Negros",
-   "estado": "Controlado",
-   "comuna": "Machalí",
-   "region": "O'Higgins",
-   "superficie_ha": 0.8,
-   "inicio": "2026-12-29",
-   "lat": -34.1633,
-   "lon": -70.6452,
-   "cambio": "2026-12-29T17:48:21.452Z"
-  },
-  {
-   "id": "920069602",
-   "nombre": "Rio Loco",
-   "estado": "Controlado",
-   "comuna": "Rancagua",
-   "region": "O'Higgins",
-   "superficie_ha": 1.42,
-   "inicio": "2026-12-29",
-   "lat": -34.1923,
-   "lon": -70.7518,
    "cambio": "2026-12-29T17:33:31.127Z"
   },
   {
@@ -240,16 +204,16 @@
    "cambio": "2026-12-29T16:48:20.651Z"
   },
   {
-   "id": "920069232",
-   "nombre": "Bellavista Cholguan",
-   "estado": "Controlado",
-   "comuna": null,
-   "region": "Ñuble",
-   "superficie_ha": 0.7,
+   "id": "920149900",
+   "nombre": "Mesuela",
+   "estado": "En combate",
+   "comuna": "San Javier",
+   "region": "Maule",
+   "superficie_ha": 0.3,
    "inicio": "2026-12-29",
-   "lat": -36.5344,
-   "lon": -72.5486,
-   "cambio": "2026-12-29T17:33:31.127Z"
+   "lat": -35.5783,
+   "lon": -72.1433,
+   "cambio": "2026-12-29T19:04:13.895Z"
   }
  ],
  "dudosos": [],
