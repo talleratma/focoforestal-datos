@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-29T20:45:47.140Z",
+ "generado": "2026-12-29T21:26:05.124Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T20:45:47.140Z",
+   "ultimo_ok": "2026-12-29T21:26:05.124Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T20:45:47.140Z",
+   "ultimo_ok": "2026-12-29T21:26:05.124Z",
    "error": null,
-   "lectura": "2026-12-29T20:32:58.522Z"
+   "lectura": "2026-12-29T21:18:16.634Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T20:45:47.140Z",
+   "ultimo_ok": "2026-12-29T21:26:05.124Z",
    "error": null
   }
  },
@@ -194,38 +194,38 @@
   {
    "id": "920178147",
    "nombre": "Paraguay",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Los Angeles",
    "region": "Biobío",
-   "superficie_ha": 1.8,
+   "superficie_ha": 1.9,
    "inicio": "2026-12-29",
    "lat": -37.2144,
    "lon": -72.1983,
-   "cambio": "2026-12-29T20:18:11.733Z"
+   "cambio": "2026-12-29T20:48:07.545Z"
   },
   {
-   "id": "920203012",
-   "nombre": "Buena Vista",
-   "estado": "Controlado",
-   "comuna": "Talca",
-   "region": "Maule",
-   "superficie_ha": 0.16,
+   "id": "920239235",
+   "nombre": "San Luis",
+   "estado": "En combate",
+   "comuna": "Quilicura",
+   "region": "Metropolitana",
+   "superficie_ha": 0.05,
    "inicio": "2026-12-29",
-   "lat": -35.3968,
-   "lon": -71.6662,
-   "cambio": "2026-12-29T20:32:58.522Z"
+   "lat": -33.3575,
+   "lon": -70.7621,
+   "cambio": "2026-12-29T20:48:07.545Z"
   },
   {
-   "id": "920205895",
-   "nombre": "Callejón Santa Catalina",
-   "estado": "Controlado",
-   "comuna": "Romeral",
-   "region": "Maule",
-   "superficie_ha": 0.75,
+   "id": "920240417",
+   "nombre": "Purgatorio Grande R.",
+   "estado": "En combate",
+   "comuna": "Santa Juana",
+   "region": "Biobío",
+   "superficie_ha": 0.05,
    "inicio": "2026-12-29",
-   "lat": -34.9572,
-   "lon": -71.0922,
-   "cambio": "2026-12-29T20:32:58.522Z"
+   "lat": -37.3489,
+   "lon": -73.0128,
+   "cambio": "2026-12-29T21:18:16.634Z"
   }
  ],
  "dudosos": [],
