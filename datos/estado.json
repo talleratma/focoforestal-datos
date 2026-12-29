@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-29T20:04:27.174Z",
+ "generado": "2026-12-29T20:45:47.140Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T20:04:27.174Z",
+   "ultimo_ok": "2026-12-29T20:45:47.140Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T20:04:27.174Z",
+   "ultimo_ok": "2026-12-29T20:45:47.140Z",
    "error": null,
-   "lectura": "2026-12-29T19:33:32.940Z"
+   "lectura": "2026-12-29T20:32:58.522Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T20:04:27.174Z",
+   "ultimo_ok": "2026-12-29T20:45:47.140Z",
    "error": null
   }
  },
@@ -192,28 +192,40 @@
    "cambio": "2026-12-29T16:48:20.651Z"
   },
   {
-   "id": "920149900",
-   "nombre": "Mesuela",
-   "estado": "En combate",
-   "comuna": "San Javier",
-   "region": "Maule",
-   "superficie_ha": 0.3,
-   "inicio": "2026-12-29",
-   "lat": -35.5783,
-   "lon": -72.1433,
-   "cambio": "2026-12-29T19:04:13.895Z"
-  },
-  {
    "id": "920178147",
    "nombre": "Paraguay",
    "estado": "En combate",
    "comuna": "Los Angeles",
    "region": "Biobío",
-   "superficie_ha": 1.3,
+   "superficie_ha": 1.8,
    "inicio": "2026-12-29",
    "lat": -37.2144,
    "lon": -72.1983,
-   "cambio": "2026-12-29T19:33:32.940Z"
+   "cambio": "2026-12-29T20:18:11.733Z"
+  },
+  {
+   "id": "920203012",
+   "nombre": "Buena Vista",
+   "estado": "Controlado",
+   "comuna": "Talca",
+   "region": "Maule",
+   "superficie_ha": 0.16,
+   "inicio": "2026-12-29",
+   "lat": -35.3968,
+   "lon": -71.6662,
+   "cambio": "2026-12-29T20:32:58.522Z"
+  },
+  {
+   "id": "920205895",
+   "nombre": "Callejón Santa Catalina",
+   "estado": "Controlado",
+   "comuna": "Romeral",
+   "region": "Maule",
+   "superficie_ha": 0.75,
+   "inicio": "2026-12-29",
+   "lat": -34.9572,
+   "lon": -71.0922,
+   "cambio": "2026-12-29T20:32:58.522Z"
   }
  ],
  "dudosos": [],
