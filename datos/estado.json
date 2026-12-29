@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-29T21:26:05.124Z",
+ "generado": "2026-12-29T22:11:34.967Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T21:26:05.124Z",
+   "ultimo_ok": "2026-12-29T22:11:34.967Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T21:26:05.124Z",
+   "ultimo_ok": "2026-12-29T22:11:34.967Z",
    "error": null,
-   "lectura": "2026-12-29T21:18:16.634Z"
+   "lectura": "2026-12-29T22:04:34.464Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T21:26:05.124Z",
+   "ultimo_ok": "2026-12-29T22:11:34.967Z",
    "error": null
   }
  },
@@ -194,38 +194,50 @@
   {
    "id": "920178147",
    "nombre": "Paraguay",
-   "estado": "Controlado",
+   "estado": "En combate",
    "comuna": "Los Angeles",
    "region": "Biobío",
-   "superficie_ha": 1.9,
+   "superficie_ha": 1.8,
    "inicio": "2026-12-29",
    "lat": -37.2144,
    "lon": -72.1983,
-   "cambio": "2026-12-29T20:48:07.545Z"
+   "cambio": "2026-12-29T22:04:34.464Z"
   },
   {
    "id": "920239235",
    "nombre": "San Luis",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Quilicura",
    "region": "Metropolitana",
-   "superficie_ha": 0.05,
+   "superficie_ha": 0.3,
    "inicio": "2026-12-29",
    "lat": -33.3575,
    "lon": -70.7621,
-   "cambio": "2026-12-29T20:48:07.545Z"
+   "cambio": "2026-12-29T22:04:34.464Z"
   },
   {
    "id": "920240417",
    "nombre": "Purgatorio Grande R.",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Santa Juana",
    "region": "Biobío",
-   "superficie_ha": 0.05,
+   "superficie_ha": 0.06,
    "inicio": "2026-12-29",
-   "lat": -37.3489,
-   "lon": -73.0128,
-   "cambio": "2026-12-29T21:18:16.634Z"
+   "lat": -37.4656,
+   "lon": -73.0122,
+   "cambio": "2026-12-29T22:04:34.464Z"
+  },
+  {
+   "id": "920247564",
+   "nombre": "Pitriqueo",
+   "estado": "Controlado",
+   "comuna": "Ercilla",
+   "region": "La Araucanía",
+   "superficie_ha": 0.5,
+   "inicio": "2026-12-29",
+   "lat": -38.0669,
+   "lon": -72.3381,
+   "cambio": "2026-12-29T22:04:34.464Z"
   }
  ],
  "dudosos": [],
