@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-30T22:26:14.255Z",
+ "generado": "2026-12-30T23:10:36.500Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T22:26:14.255Z",
+   "ultimo_ok": "2026-12-30T23:10:36.500Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T22:26:14.255Z",
+   "ultimo_ok": "2026-12-30T23:10:36.500Z",
    "error": null,
    "lectura": "2026-12-30T18:04:41.691Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T22:26:14.255Z",
+   "ultimo_ok": "2026-12-30T23:10:36.500Z",
    "error": null
   }
  },
@@ -43,6 +43,28 @@
    "texto": "De acuerdo con la información técnica proporcionada por Conaf respecto al incendio forestal en la comuna de Lampa, se informa el siguiente detalle:\nNombre del incendio\nLamparaíso\nSuperficie\n150 hectáreas\nEstado\nEn combate\nRecursos\nCuerpo de Bomberos de Colina-Lampa\n6 brigadas, 7 técnicos,, 5 aeronaves, 1 camión, 1 maquinaria pesada y 1 puesto de mando CONAF\nEn consideración a este antecedente y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED mantiene la Alerta Roja para la comuna de Lampa por incendio forestal, que se encuentra vigente desde el 30 de diciembre de 2026.",
    "enlace": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20",
    "cruce": "sin coincidencia",
+   "foco": null
+  },
+  {
+   "id": "42a4a456-4b6e-4c62-80e2-f4d3bcab49df",
+   "nivel": "preventiva",
+   "titulo": "Se declara Alerta Temprana Preventiva para la Región de La Araucanía por amenaza de incendios forestales",
+   "comunas": [],
+   "provincias": [],
+   "region": "Región de la Araucanía",
+   "cancelada": false,
+   "claves": {
+    "comunas": [],
+    "provincias": [],
+    "region": "araucania"
+   },
+   "fecha": "2026-12-30T16:40:00.000-03:00",
+   "incendio": null,
+   "superficie_ha": null,
+   "estado": null,
+   "texto": "De acuerdo a la información proporcionada por CONAF, se ha determinado que la Región de La Araucanía, presentará condiciones favorables para la generación y/o propagación de incendios forestales, aumentando el nivel de riesgo asociado a esta amenaza.\nCabe señalar que se mantienen vigentes los siguientes alertamientos meteorológicos por parte de la Dirección Meteorológica de Chile: Alerta Meteorológica AA218/2026 por altas temperaturas extremas en valle y precordillera, entre la madrugada y noche del 01 de enero de 2027; y Aviso Meteorológico A726 por altas temperaturas en valle, entre la madrugada del 02 y la noche del 03 de enero de 2027.\nDurante el viernes 01 de diciembre se prevén temperaturas entre 35 y 37 °C en valle, entre 32 y 34 °C en precordillera; y el sábado 02 de diciembre entre 31 y 33 °C en valle. Por otra parte entre el 30 y 31 de diciembre se esperan vientos entre 25 y 40 con rachas de 50 km/h en el litoral y valle, y entre el 31 de diciembre y 01 de enero entre 25 y 40 km/h.\nFinalmente, se indica que se encuentra vigente la resolución N°695/2026 que suspende el uso del fuego como método de quema controlada para la eliminación de desechos forestales y agrícolas en la Región de La Araucanía, a partir del 29 de diciembre de 2026, hasta que las condiciones climáticas sean favorables para el uso del fuego.\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED La Araucanía declara Alerta Temprana Preventiva Regional por amenaza de incendios forestales, vigente a contar de hoy y hasta que las condiciones así lo ameriten.\nA partir de la declaración de Alerta Temprana Preventiva por amenaza de incendios forestales, se refuerza el llamado a las personas que eviten el uso del fuego al aire libre, no realicen actividades que puedan ocasionar chispas en zonas de vegetación -como utilización de maquinaria- e informen de inmediato la presencia de humo o focos de incendio a los organismos de respuesta. Por otra parte, el SINAPRED refuerza la vigilancia permanente del territorio generando el alistamiento de capacidades operativas para responder oportunamente.",
+   "enlace": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-de-la-araucania-por-amenaza-de-incendios-forestales-2026-12-30-20-02-25",
+   "cruce": "sin nombre de incendio",
    "foco": null
   },
   {
