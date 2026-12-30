@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-30T02:25:00.999Z",
+ "generado": "2026-12-30T03:24:47.879Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T02:25:00.999Z",
+   "ultimo_ok": "2026-12-30T03:24:47.879Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T02:25:00.999Z",
+   "ultimo_ok": "2026-12-30T03:24:47.879Z",
    "error": null,
-   "lectura": "2026-12-30T02:18:09.020Z"
+   "lectura": "2026-12-30T03:17:59.234Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T02:25:00.999Z",
+   "ultimo_ok": "2026-12-30T03:24:47.879Z",
    "error": null
   }
  },
@@ -212,18 +212,6 @@
    "lat": -37.0872,
    "lon": -72.8786,
    "cambio": "2026-12-29T16:48:20.651Z"
-  },
-  {
-   "id": "920247564",
-   "nombre": "Pitriqueo",
-   "estado": "Controlado",
-   "comuna": "Ercilla",
-   "region": "La Araucanía",
-   "superficie_ha": 0.5,
-   "inicio": "2026-12-29",
-   "lat": -38.0669,
-   "lon": -72.3381,
-   "cambio": "2026-12-29T22:04:34.464Z"
   }
  ],
  "dudosos": [],
