@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-30T16:10:16.392Z",
+ "generado": "2026-12-30T17:03:24.563Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T16:10:16.392Z",
+   "ultimo_ok": "2026-12-30T17:03:24.563Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T16:10:16.392Z",
+   "ultimo_ok": "2026-12-30T17:03:24.563Z",
    "error": null,
-   "lectura": "2026-12-30T16:04:15.023Z"
+   "lectura": "2026-12-30T16:48:04.366Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T16:10:16.392Z",
+   "ultimo_ok": "2026-12-30T17:03:24.563Z",
    "error": null
   }
  },
@@ -241,11 +241,23 @@
    "estado": "En combate",
    "comuna": "Vilcún",
    "region": "La Araucanía",
-   "superficie_ha": 0.01,
+   "superficie_ha": 0.5,
    "inicio": "2026-12-30",
-   "lat": -38.7472,
-   "lon": -72.2856,
-   "cambio": "2026-12-30T15:33:34.214Z"
+   "lat": -38.7467,
+   "lon": -72.2847,
+   "cambio": "2026-12-30T16:17:30.582Z"
+  },
+  {
+   "id": "920631150",
+   "nombre": "El Paiquito",
+   "estado": "En combate",
+   "comuna": "El Monte",
+   "region": "Metropolitana",
+   "superficie_ha": 0.5,
+   "inicio": "2026-12-30",
+   "lat": -33.6893,
+   "lon": -71.0389,
+   "cambio": "2026-12-30T16:17:30.582Z"
   }
  ],
  "dudosos": [],
