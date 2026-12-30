@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-30T05:28:18.520Z",
+ "generado": "2026-12-30T06:22:22.682Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T05:28:18.520Z",
+   "ultimo_ok": "2026-12-30T06:22:22.682Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T05:28:18.520Z",
+   "ultimo_ok": "2026-12-30T06:22:22.682Z",
    "error": null,
-   "lectura": "2026-12-30T05:18:37.681Z"
+   "lectura": "2026-12-30T06:17:48.310Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T05:28:18.520Z",
+   "ultimo_ok": "2026-12-30T06:22:22.682Z",
    "error": null
   }
  },
@@ -212,18 +212,6 @@
    "lat": -37.0872,
    "lon": -72.8786,
    "cambio": "2026-12-29T16:48:20.651Z"
-  },
-  {
-   "id": "920382576",
-   "nombre": "Gualleco Alto",
-   "estado": "Controlado",
-   "comuna": "Curepto",
-   "region": "Maule",
-   "superficie_ha": 0.25,
-   "inicio": "2026-12-29",
-   "lat": -35.2778,
-   "lon": -71.9789,
-   "cambio": "2026-12-30T05:04:16.467Z"
   }
  ],
  "dudosos": [],
