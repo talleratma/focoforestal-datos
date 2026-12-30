@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-30T17:03:24.563Z",
+ "generado": "2026-12-30T17:44:41.084Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T17:03:24.563Z",
+   "ultimo_ok": "2026-12-30T17:44:41.084Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T17:03:24.563Z",
+   "ultimo_ok": "2026-12-30T17:44:41.084Z",
    "error": null,
-   "lectura": "2026-12-30T16:48:04.366Z"
+   "lectura": "2026-12-30T17:32:39.452Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T17:03:24.563Z",
+   "ultimo_ok": "2026-12-30T17:44:41.084Z",
    "error": null
   }
  },
@@ -238,28 +238,59 @@
   {
    "id": "920585111",
    "nombre": "Codinhue",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Vilcún",
    "region": "La Araucanía",
-   "superficie_ha": 0.5,
+   "superficie_ha": 0.3,
    "inicio": "2026-12-30",
    "lat": -38.7467,
    "lon": -72.2847,
-   "cambio": "2026-12-30T16:17:30.582Z"
+   "cambio": "2026-12-30T17:18:12.480Z"
   },
   {
    "id": "920631150",
    "nombre": "El Paiquito",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "El Monte",
    "region": "Metropolitana",
-   "superficie_ha": 0.5,
+   "superficie_ha": 0.3,
    "inicio": "2026-12-30",
    "lat": -33.6893,
    "lon": -71.0389,
-   "cambio": "2026-12-30T16:17:30.582Z"
+   "cambio": "2026-12-30T17:18:12.480Z"
+  },
+  {
+   "id": "920659109",
+   "nombre": "El Soltillo 2",
+   "estado": "En combate",
+   "comuna": "Peñaflor",
+   "region": "Metropolitana",
+   "superficie_ha": 1,
+   "inicio": "2026-12-30",
+   "lat": -33.5854,
+   "lon": -70.8411,
+   "cambio": "2026-12-30T17:32:39.452Z"
+  },
+  {
+   "id": "920670102",
+   "nombre": "Las Cabras",
+   "estado": "En combate",
+   "comuna": "Villa Alemana",
+   "region": "Valparaíso",
+   "superficie_ha": 0.5,
+   "inicio": "2026-12-30",
+   "lat": -33.0197,
+   "lon": -71.3894,
+   "cambio": "2026-12-30T17:32:39.452Z"
   }
  ],
  "dudosos": [],
- "evacuaciones": []
+ "evacuaciones": [
+  {
+   "id": "SenapredChile/1722",
+   "fecha": "2026-12-30T17:43:03+00:00",
+   "texto": "#SENAPREDInforma\n¡ATENCIÓN&#33; Por incendio forestal SENAPRED solicita evacuar Fundo Viña del Bosque ex sector Las Cabras, comuna de #VillaAlemana, Región de Valparaíso.\nPara reforzar la evacuación en terreno por parte de los organismos técnicos #SENAPRED activó mensajería SAE 📲. Actúa con calma y acata las indicaciones de la autoridad y de los equipos de respuesta. Durante la evacuación, no olvides considerar a tu mascota y sus necesidades.\nMás información en: https://senapred.cl/dimension-animal/",
+   "clave": "villaalemana"
+  }
+ ]
 }
