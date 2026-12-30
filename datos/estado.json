@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-29T23:36:38.279Z",
+ "generado": "2026-12-30T00:10:22.412Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T23:36:38.279Z",
+   "ultimo_ok": "2026-12-30T00:10:22.412Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T23:36:38.279Z",
+   "ultimo_ok": "2026-12-30T00:10:22.412Z",
    "error": null,
-   "lectura": "2026-12-29T23:33:09.645Z"
+   "lectura": "2026-12-30T00:04:11.201Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-29T23:36:38.279Z",
+   "ultimo_ok": "2026-12-30T00:10:22.412Z",
    "error": null
   }
  },
@@ -236,18 +236,6 @@
    "lat": -38.0669,
    "lon": -72.3381,
    "cambio": "2026-12-29T22:04:34.464Z"
-  },
-  {
-   "id": "920311987",
-   "nombre": "Cuesta la Laguna",
-   "estado": "En combate",
-   "comuna": "San Vicente",
-   "region": "O'Higgins",
-   "superficie_ha": 0.3,
-   "inicio": "2026-12-29",
-   "lat": -34.4659,
-   "lon": -71.1627,
-   "cambio": "2026-12-29T23:33:09.645Z"
   }
  ],
  "dudosos": [],
