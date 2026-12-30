@@ -1,26 +1,26 @@
 {
- "generado": "2026-12-30T18:23:52.743Z",
+ "generado": "2026-12-30T19:28:03.608Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T18:23:52.743Z",
+   "ultimo_ok": "2026-12-30T19:28:03.608Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T18:23:52.743Z",
+   "ultimo_ok": "2026-12-30T19:28:03.608Z",
    "error": null,
    "lectura": "2026-12-30T18:04:41.691Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T18:23:52.743Z",
+   "ultimo_ok": "2026-12-30T19:28:03.608Z",
    "error": null
   }
  },
  "alertas": [
   {
-   "id": "77d6ad07-8133-4554-843f-1786c9060724",
+   "id": "45ee3384-2812-43c1-a991-72270130bc87",
    "nivel": "roja",
    "titulo": "Se declara Alerta Roja para la comuna de Villa Alemana por incendio forestal",
    "comunas": [
@@ -36,12 +36,12 @@
     "provincias": [],
     "region": null
    },
-   "fecha": "2026-12-30T15:08:32.3232-03:00",
+   "fecha": "2026-12-30T14:33:00.000-03:00",
    "incendio": "Las Cabras",
    "superficie_ha": 0.5,
    "estado": "En combate",
-   "texto": "De acuerdo con la información técnica proporcionada por Conaf respecto al incendio forestal en la comuna de Villa Alemanda, se informa el siguiente detalle:\nNombre del incendio\nLas Cabras\nSuperficie\n0.5 hectáreas\nEstado\nEn combate\nRecursos\nCuerpo de Villa Alemana\n2 brigadas, 1 técnico y 5 aeronaves CONAF\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, en coordinación con la Dirección Regional de SENAPRED declara Alerta Roja para la comuna de Villa Alemana por incendio forestal, vigente desde hoy y hasta que las condiciones del incendio así lo ameriten.\nCon esta declaración de Alerta Roja, se movilizarán todos los recursos necesarios y disponibles, en apoyo adicional a lo ya desplegado por CONAF, Bomberos y el Sistema Nacional de Prevención y Respuesta ante Desastres (SINAPRED) de esta forma, se actuará para controlar la situación, dada la extensión y severidad del evento.",
-   "enlace": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-villa-alemana-por-incendio-forestal-2026-12-30-15-11-35",
+   "texto": "De acuerdo con la información técnica proporcionada por Conaf respecto al incendio forestal en la comuna de Villa Alemana, se informa el siguiente detalle:\nNombre del incendio\nLas Cabras\nSuperficie\n0.5 hectáreas\nEstado\nEn combate\nRecursos\nCuerpo de Villa Alemana\n2 brigadas, 1 técnico y 5 aeronaves CONAF\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, en coordinación con la Dirección Regional de SENAPRED declara Alerta Roja para la comuna de Villa Alemana por incendio forestal, vigente desde hoy y hasta que las condiciones del incendio así lo ameriten.\nCon esta declaración de Alerta Roja, se movilizarán todos los recursos necesarios y disponibles, en apoyo adicional a lo ya desplegado por CONAF, Bomberos y el Sistema Nacional de Prevención y Respuesta ante Desastres (SINAPRED) de esta forma, se actuará para controlar la situación, dada la extensión y severidad del evento.",
+   "enlace": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-villa-alemana-por-incendio-forestal-2026-12-30-15-33-56",
    "cruce": "ok",
    "foco": "920670102"
   },
