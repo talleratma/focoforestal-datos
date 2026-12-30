@@ -1,28 +1,28 @@
 {
- "generado": "2026-12-30T23:10:36.500Z",
+ "generado": "2026-12-30T23:52:09.571Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T23:10:36.500Z",
+   "ultimo_ok": "2026-12-30T23:52:09.571Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T23:10:36.500Z",
+   "ultimo_ok": "2026-12-30T23:52:09.571Z",
    "error": null,
-   "lectura": "2026-12-30T18:04:41.691Z"
+   "lectura": "2026-12-30T23:48:34.376Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T23:10:36.500Z",
+   "ultimo_ok": "2026-12-30T23:52:09.571Z",
    "error": null
   }
  },
  "alertas": [
   {
-   "id": "662796e0-52ec-468d-8902-09ab3f6eb590",
+   "id": "6d70f993-459d-4c9d-b977-3dcebd79de05",
    "nivel": "roja",
-   "titulo": "Monitoreo Alerta Roja para la comuna de Lampa por incendio forestal",
+   "titulo": "Monitoreo Alerta Roja para la Comuna de Lampa por incendio forestal",
    "comunas": [
     "Lampa"
    ],
@@ -36,14 +36,14 @@
     "provincias": [],
     "region": null
    },
-   "fecha": "2026-12-30T18:43:13.1313-03:00",
-   "incendio": "Lamparaíso",
-   "superficie_ha": 150,
+   "fecha": "2026-12-30T20:28:00.000-03:00",
+   "incendio": "Lamparaiso",
+   "superficie_ha": 220,
    "estado": "En combate",
-   "texto": "De acuerdo con la información técnica proporcionada por Conaf respecto al incendio forestal en la comuna de Lampa, se informa el siguiente detalle:\nNombre del incendio\nLamparaíso\nSuperficie\n150 hectáreas\nEstado\nEn combate\nRecursos\nCuerpo de Bomberos de Colina-Lampa\n6 brigadas, 7 técnicos,, 5 aeronaves, 1 camión, 1 maquinaria pesada y 1 puesto de mando CONAF\nEn consideración a este antecedente y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED mantiene la Alerta Roja para la comuna de Lampa por incendio forestal, que se encuentra vigente desde el 30 de diciembre de 2026.",
+   "texto": "De acuerdo con la información técnica proporcionada por CONAF y el SINAPRED, respecto al incendio forestal en la comuna de Lampa, se informa el siguiente detalle:\nNombre del incendio\nLamparaiso\nEstado\nEn combate\nSuperficie\n220 (ha)\nRecursos\nbomberos de Colina-Lampa y Tiltil, 6 brigadas, 7 técnicos, 4 Helicóptero, 1 Avión cisterna, 1 Camión, 1 Maquinaria pesada, 1 Puesto de mando y 1 UAD.13B-27.\nEn consideración a este antecedente y en base a la información técnica proporcionada por CONAF, en coordinación con la Delegación Presidencial Regional de Metropolitana de Santiago, la Dirección Regional de SENAPRED mantiene la Alerta Roja para la Comuna de Lampa, por incendio forestal, que se encuentra vigente desde el 30 de diciembre de 2026.",
    "enlace": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20",
-   "cruce": "sin coincidencia",
-   "foco": null
+   "cruce": "ok",
+   "foco": "920745185"
   },
   {
    "id": "42a4a456-4b6e-4c62-80e2-f4d3bcab49df",
@@ -306,64 +306,64 @@
    "cambio": "2026-12-29T16:48:20.651Z"
   },
   {
-   "id": "920585111",
-   "nombre": "Codinhue",
+   "id": "920745185",
+   "nombre": "Lamparaiso",
+   "estado": "En combate",
+   "comuna": "Lampa",
+   "region": "Metropolitana",
+   "superficie_ha": 220,
+   "inicio": "2026-12-30",
+   "lat": -33.279,
+   "lon": -70.8972,
+   "cambio": "2026-12-30T23:39:12.910Z"
+  },
+  {
+   "id": "920789314",
+   "nombre": "Colpanao",
    "estado": "Controlado",
-   "comuna": "Vilcún",
+   "comuna": "Padre Las Casas",
    "region": "La Araucanía",
-   "superficie_ha": 0.3,
+   "superficie_ha": 0.13,
    "inicio": "2026-12-30",
-   "lat": -38.7467,
-   "lon": -72.2847,
-   "cambio": "2026-12-30T17:18:12.480Z"
+   "lat": -38.8089,
+   "lon": -72.7492,
+   "cambio": "2026-12-30T23:39:12.910Z"
   },
   {
-   "id": "920631150",
-   "nombre": "El Paiquito",
+   "id": "920850383",
+   "nombre": "Tranaquepe",
    "estado": "Controlado",
-   "comuna": "El Monte",
-   "region": "Metropolitana",
-   "superficie_ha": 0.3,
-   "inicio": "2026-12-30",
-   "lat": -33.6893,
-   "lon": -71.0389,
-   "cambio": "2026-12-30T17:18:12.480Z"
-  },
-  {
-   "id": "920659109",
-   "nombre": "El Sotillo 2",
-   "estado": "En combate",
-   "comuna": "Peñaflor",
-   "region": "Metropolitana",
-   "superficie_ha": 1,
-   "inicio": "2026-12-30",
-   "lat": -33.5854,
-   "lon": -70.8411,
-   "cambio": "2026-12-30T17:48:03.990Z"
-  },
-  {
-   "id": "920670102",
-   "nombre": "Las Cabras",
-   "estado": "En combate",
-   "comuna": "Villa Alemana",
-   "region": "Valparaíso",
-   "superficie_ha": 0.5,
-   "inicio": "2026-12-30",
-   "lat": -33.0197,
-   "lon": -71.3894,
-   "cambio": "2026-12-30T17:32:39.452Z"
-  },
-  {
-   "id": "920681350",
-   "nombre": "Alhuelemu III",
-   "estado": "En combate",
-   "comuna": "Mulchén",
+   "comuna": "Tirúa",
    "region": "Biobío",
+   "superficie_ha": 0.08,
+   "inicio": "2026-12-30",
+   "lat": -38.1842,
+   "lon": -73.4167,
+   "cambio": "2026-12-30T23:39:12.910Z"
+  },
+  {
+   "id": "920866036",
+   "nombre": "Hacienda Labbe",
+   "estado": "En combate",
+   "comuna": "Machalí",
+   "region": "O'Higgins",
+   "superficie_ha": 1.4,
+   "inicio": "2026-12-30",
+   "lat": -34.2052,
+   "lon": -70.6703,
+   "cambio": "2026-12-30T23:41:20.348Z"
+  },
+  {
+   "id": "920903486",
+   "nombre": "Vicuña Mackenna 3",
+   "estado": "En combate",
+   "comuna": "Melipilla",
+   "region": "Metropolitana",
    "superficie_ha": 0.1,
    "inicio": "2026-12-30",
-   "lat": -37.8172,
-   "lon": -72.4092,
-   "cambio": "2026-12-30T18:04:41.691Z"
+   "lat": -33.6753,
+   "lon": -71.2279,
+   "cambio": "2026-12-30T23:39:12.910Z"
   }
  ],
  "dudosos": [],
