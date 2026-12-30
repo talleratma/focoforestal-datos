@@ -1,24 +1,50 @@
 {
- "generado": "2026-12-30T17:44:41.084Z",
+ "generado": "2026-12-30T18:23:52.743Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T17:44:41.084Z",
+   "ultimo_ok": "2026-12-30T18:23:52.743Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T17:44:41.084Z",
+   "ultimo_ok": "2026-12-30T18:23:52.743Z",
    "error": null,
-   "lectura": "2026-12-30T17:32:39.452Z"
+   "lectura": "2026-12-30T18:04:41.691Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T17:44:41.084Z",
+   "ultimo_ok": "2026-12-30T18:23:52.743Z",
    "error": null
   }
  },
  "alertas": [
+  {
+   "id": "77d6ad07-8133-4554-843f-1786c9060724",
+   "nivel": "roja",
+   "titulo": "Se declara Alerta Roja para la comuna de Villa Alemana por incendio forestal",
+   "comunas": [
+    "Villa Alemana"
+   ],
+   "provincias": [],
+   "region": "Región de Valparaíso",
+   "cancelada": false,
+   "claves": {
+    "comunas": [
+     "villaalemana"
+    ],
+    "provincias": [],
+    "region": null
+   },
+   "fecha": "2026-12-30T15:08:32.3232-03:00",
+   "incendio": "Las Cabras",
+   "superficie_ha": 0.5,
+   "estado": "En combate",
+   "texto": "De acuerdo con la información técnica proporcionada por Conaf respecto al incendio forestal en la comuna de Villa Alemanda, se informa el siguiente detalle:\nNombre del incendio\nLas Cabras\nSuperficie\n0.5 hectáreas\nEstado\nEn combate\nRecursos\nCuerpo de Villa Alemana\n2 brigadas, 1 técnico y 5 aeronaves CONAF\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, en coordinación con la Dirección Regional de SENAPRED declara Alerta Roja para la comuna de Villa Alemana por incendio forestal, vigente desde hoy y hasta que las condiciones del incendio así lo ameriten.\nCon esta declaración de Alerta Roja, se movilizarán todos los recursos necesarios y disponibles, en apoyo adicional a lo ya desplegado por CONAF, Bomberos y el Sistema Nacional de Prevención y Respuesta ante Desastres (SINAPRED) de esta forma, se actuará para controlar la situación, dada la extensión y severidad del evento.",
+   "enlace": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-villa-alemana-por-incendio-forestal-2026-12-30-15-11-35",
+   "cruce": "ok",
+   "foco": "920670102"
+  },
   {
    "id": "65387a2e-493b-45ec-a88b-5df7c70bf16b",
    "nivel": "preventiva",
@@ -261,7 +287,7 @@
   },
   {
    "id": "920659109",
-   "nombre": "El Soltillo 2",
+   "nombre": "El Sotillo 2",
    "estado": "En combate",
    "comuna": "Peñaflor",
    "region": "Metropolitana",
@@ -269,7 +295,7 @@
    "inicio": "2026-12-30",
    "lat": -33.5854,
    "lon": -70.8411,
-   "cambio": "2026-12-30T17:32:39.452Z"
+   "cambio": "2026-12-30T17:48:03.990Z"
   },
   {
    "id": "920670102",
@@ -282,6 +308,18 @@
    "lat": -33.0197,
    "lon": -71.3894,
    "cambio": "2026-12-30T17:32:39.452Z"
+  },
+  {
+   "id": "920681350",
+   "nombre": "Alhuelemu III",
+   "estado": "En combate",
+   "comuna": "Mulchén",
+   "region": "Biobío",
+   "superficie_ha": 0.1,
+   "inicio": "2026-12-30",
+   "lat": -37.8172,
+   "lon": -72.4092,
+   "cambio": "2026-12-30T18:04:41.691Z"
   }
  ],
  "dudosos": [],
