@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-30T13:34:06.966Z",
+ "generado": "2026-12-30T14:27:07.590Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T13:34:06.966Z",
+   "ultimo_ok": "2026-12-30T14:27:07.590Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T13:34:06.966Z",
+   "ultimo_ok": "2026-12-30T14:27:07.590Z",
    "error": null,
-   "lectura": "2026-12-30T13:33:20.289Z"
+   "lectura": "2026-12-30T14:18:26.377Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T13:34:06.966Z",
+   "ultimo_ok": "2026-12-30T14:27:07.590Z",
    "error": null
   }
  },
@@ -212,6 +212,30 @@
    "lat": -37.0872,
    "lon": -72.8786,
    "cambio": "2026-12-29T16:48:20.651Z"
+  },
+  {
+   "id": "920541586",
+   "nombre": "Camino Lo Echevers 3",
+   "estado": "En combate",
+   "comuna": "Lampa",
+   "region": "Metropolitana",
+   "superficie_ha": 0.9,
+   "inicio": "2026-12-30",
+   "lat": -33.3526,
+   "lon": -70.8002,
+   "cambio": "2026-12-30T14:04:07.646Z"
+  },
+  {
+   "id": "920567974",
+   "nombre": "San Miguel de Viluco",
+   "estado": "En combate",
+   "comuna": "Marchigue",
+   "region": "O'Higgins",
+   "superficie_ha": 0.01,
+   "inicio": "2026-12-30",
+   "lat": -34.2845,
+   "lon": -71.6262,
+   "cambio": "2026-12-30T14:18:26.377Z"
   }
  ],
  "dudosos": [],
