@@ -1,24 +1,46 @@
 {
- "generado": "2026-12-30T15:21:48.732Z",
+ "generado": "2026-12-30T16:10:16.392Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T15:21:48.732Z",
+   "ultimo_ok": "2026-12-30T16:10:16.392Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T15:21:48.732Z",
+   "ultimo_ok": "2026-12-30T16:10:16.392Z",
    "error": null,
-   "lectura": "2026-12-30T15:17:25.059Z"
+   "lectura": "2026-12-30T16:04:15.023Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T15:21:48.732Z",
+   "ultimo_ok": "2026-12-30T16:10:16.392Z",
    "error": null
   }
  },
  "alertas": [
+  {
+   "id": "65387a2e-493b-45ec-a88b-5df7c70bf16b",
+   "nivel": "preventiva",
+   "titulo": "Se declara Alerta Temprana Preventiva para la Región del Biobío por amenaza de incendios forestales",
+   "comunas": [],
+   "provincias": [],
+   "region": "Región del Biobío",
+   "cancelada": false,
+   "claves": {
+    "comunas": [],
+    "provincias": [],
+    "region": "biobio"
+   },
+   "fecha": "2026-12-30T12:28:13.1313-03:00",
+   "incendio": null,
+   "superficie_ha": null,
+   "estado": null,
+   "texto": "De acuerdo a lo informado por la Dirección Regional de CONAF, a través de su Alerta Técnica emitida a las 11:08 hrs de hoy, el cual indica que la región del Biobío se mantendrá con alta probabilidad de generación y propagación de incendios forestales.\nA su vez con el aviso meteorológico A715-7/2026 emitido por la DMC, se pronostica un evento de altas temperaturas que afectará a la Región del Biobío entre el jueves 31 de diciembre y el viernes 1 de enero, en las zonas del valle y cordillera, con temperaturas de hasta 36 °C. El aviso meteorológico A725/2026 pronostica un evento de vientos de intensidad normal a moderada para el miércoles 30 de diciembre, que afectará el litoral, la cordillera de la Costa y el valle, con vientos de 25 a 40 km/h y rachas de hasta 60 km/h.\nAdemás, hacia el 31 de diciembre y el 1 de enero se proyecta una disminución progresiva de la humedad de los combustibles finos muertos, con valores mínimos entre 2 % y 6 % en gran parte de la Región. Paralelamente, se espera un aumento de la probabilidad de ignición, con valores entre 70 % y 80 % en amplios sectores de las provincias de Concepción y Biobío, lo que configura condiciones favorables para la propagación inicial del fuego.\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED declara Alerta Temprana Preventiva Regional por amenaza de incendios forestales, vigente a contar de hoy y hasta que las condiciones así lo ameriten.\nLa declaración de dicha alerta se constituye como un estado de reforzamiento de la vigilancia, mediante el monitoreo preciso y riguroso de las condiciones de riesgo y las respectivas vulnerabilidades asociadas a la amenaza, coordinando y activando al Sistema Nacional de Prevención y Respuesta ante Desastres con el fin de actuar oportunamente frente a eventuales situaciones de emergencia.",
+   "enlace": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-la-region-del-biobio-por-amenaza-de-incendios-forestales-2026-12-30-12-30-08",
+   "cruce": "sin nombre de incendio",
+   "foco": null
+  },
   {
    "id": "0b7f4b97-388f-4683-a5b2-0b2af9311d1b",
    "nivel": "preventiva",
@@ -214,28 +236,16 @@
    "cambio": "2026-12-29T16:48:20.651Z"
   },
   {
-   "id": "920567974",
-   "nombre": "San Miguel de Viluco",
-   "estado": "Controlado",
-   "comuna": "Marchigue",
-   "region": "O'Higgins",
-   "superficie_ha": 0.35,
-   "inicio": "2026-12-30",
-   "lat": -34.2846,
-   "lon": -71.6262,
-   "cambio": "2026-12-30T15:04:07.579Z"
-  },
-  {
-   "id": "920599299",
-   "nombre": "Llamaico",
+   "id": "920585111",
+   "nombre": "Codinhue",
    "estado": "En combate",
-   "comuna": "Padre Las Casas",
+   "comuna": "Vilcún",
    "region": "La Araucanía",
    "superficie_ha": 0.01,
    "inicio": "2026-12-30",
-   "lat": -38.8161,
-   "lon": -72.5486,
-   "cambio": "2026-12-30T15:17:25.059Z"
+   "lat": -38.7472,
+   "lon": -72.2856,
+   "cambio": "2026-12-30T15:33:34.214Z"
   }
  ],
  "dudosos": [],
