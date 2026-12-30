@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-30T04:29:34.959Z",
+ "generado": "2026-12-30T05:28:18.520Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T04:29:34.959Z",
+   "ultimo_ok": "2026-12-30T05:28:18.520Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T04:29:34.959Z",
+   "ultimo_ok": "2026-12-30T05:28:18.520Z",
    "error": null,
-   "lectura": "2026-12-30T04:17:57.529Z"
+   "lectura": "2026-12-30T05:18:37.681Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T04:29:34.959Z",
+   "ultimo_ok": "2026-12-30T05:28:18.520Z",
    "error": null
   }
  },
@@ -216,26 +216,14 @@
   {
    "id": "920382576",
    "nombre": "Gualleco Alto",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Curepto",
    "region": "Maule",
-   "superficie_ha": 0.01,
+   "superficie_ha": 0.25,
    "inicio": "2026-12-29",
    "lat": -35.2778,
-   "lon": -71.9786,
-   "cambio": "2026-12-30T04:17:57.529Z"
-  },
-  {
-   "id": "920387033",
-   "nombre": "Pancul 2",
-   "estado": "En combate",
-   "comuna": "Carahue",
-   "region": "La Araucanía",
-   "superficie_ha": 0.01,
-   "inicio": "2026-12-29",
-   "lat": -38.7551,
-   "lon": -73.079,
-   "cambio": "2026-12-30T04:17:57.529Z"
+   "lon": -71.9789,
+   "cambio": "2026-12-30T05:04:16.467Z"
   }
  ],
  "dudosos": [],
