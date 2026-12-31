@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-31T05:29:38.312Z",
+ "generado": "2026-12-31T06:25:56.882Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T05:29:38.312Z",
+   "ultimo_ok": "2026-12-31T06:25:56.882Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T05:29:38.312Z",
+   "ultimo_ok": "2026-12-31T06:25:56.882Z",
    "error": null,
-   "lectura": "2026-12-31T05:18:26.402Z"
+   "lectura": "2026-12-31T06:18:09.813Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T05:29:38.312Z",
+   "ultimo_ok": "2026-12-31T06:25:56.882Z",
    "error": null
   }
  },
@@ -335,11 +335,11 @@
    "estado": "Controlado",
    "comuna": "Ránquil",
    "region": "Ñuble",
-   "superficie_ha": 1.6,
+   "superficie_ha": 2.06,
    "inicio": "2026-12-30",
    "lat": -36.6486,
    "lon": -72.4667,
-   "cambio": "2026-12-31T04:47:11.870Z"
+   "cambio": "2026-12-31T06:04:45.533Z"
   },
   {
    "id": "921006665",
@@ -352,6 +352,18 @@
    "lat": -36.5153,
    "lon": -71.735,
    "cambio": "2026-12-31T04:47:11.870Z"
+  },
+  {
+   "id": "920985931",
+   "nombre": "Pupunahue 2",
+   "estado": "Bajo observación",
+   "comuna": "Máfil",
+   "region": "Los Ríos",
+   "superficie_ha": 0.01,
+   "inicio": "2026-12-30",
+   "lat": -39.8081,
+   "lon": -72.9255,
+   "cambio": "2026-12-31T05:34:32.013Z"
   }
  ],
  "dudosos": [],
