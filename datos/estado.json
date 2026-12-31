@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-31T12:52:37.311Z",
+ "generado": "2026-12-31T13:58:30.589Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T12:52:37.311Z",
+   "ultimo_ok": "2026-12-31T13:58:30.589Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T12:52:37.311Z",
+   "ultimo_ok": "2026-12-31T13:58:30.589Z",
    "error": null,
-   "lectura": "2026-12-31T12:47:59.972Z"
+   "lectura": "2026-12-31T13:48:11.884Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T12:52:37.311Z",
+   "ultimo_ok": "2026-12-31T13:58:30.589Z",
    "error": null
   }
  },
@@ -311,11 +311,11 @@
    "estado": "En combate",
    "comuna": "Lampa",
    "region": "Metropolitana",
-   "superficie_ha": 220,
+   "superficie_ha": 250,
    "inicio": "2026-12-30",
    "lat": -33.279,
    "lon": -70.8972,
-   "cambio": "2026-12-30T23:39:12.910Z"
+   "cambio": "2026-12-31T13:04:24.272Z"
   },
   {
    "id": "920866036",
@@ -342,28 +342,40 @@
    "cambio": "2026-12-31T11:04:17.015Z"
   },
   {
-   "id": "921006665",
-   "nombre": "Eugenia M",
-   "estado": "Controlado",
-   "comuna": "Coihueco",
-   "region": "Ñuble",
-   "superficie_ha": 0.35,
-   "inicio": "2026-12-31",
-   "lat": -36.5153,
-   "lon": -71.735,
-   "cambio": "2026-12-31T06:47:08.259Z"
-  },
-  {
    "id": "920985931",
    "nombre": "Pupunahue 2",
    "estado": "En combate",
    "comuna": "Máfil",
    "region": "Los Ríos",
-   "superficie_ha": 0.01,
+   "superficie_ha": 2,
    "inicio": "2026-12-30",
    "lat": -39.8081,
    "lon": -72.9255,
-   "cambio": "2026-12-31T10:47:58.203Z"
+   "cambio": "2026-12-31T13:33:26.278Z"
+  },
+  {
+   "id": "921131815",
+   "nombre": "Casas Viejas",
+   "estado": "En combate",
+   "comuna": "Puente Alto",
+   "region": "Metropolitana",
+   "superficie_ha": 0.3,
+   "inicio": "2026-12-31",
+   "lat": -33.6069,
+   "lon": -70.5024,
+   "cambio": "2026-12-31T13:33:26.278Z"
+  },
+  {
+   "id": "921147487",
+   "nombre": "Ruta D-687/circunvalacion",
+   "estado": "En trayecto",
+   "comuna": "Ovalle",
+   "region": "Coquimbo",
+   "superficie_ha": 0.01,
+   "inicio": "2026-12-30",
+   "lat": -30.5814,
+   "lon": -71.1724,
+   "cambio": "2026-12-31T13:48:11.884Z"
   }
  ],
  "dudosos": [],
