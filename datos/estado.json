@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-31T04:29:36.013Z",
+ "generado": "2026-12-31T05:29:38.312Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T04:29:36.013Z",
+   "ultimo_ok": "2026-12-31T05:29:38.312Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T04:29:36.013Z",
+   "ultimo_ok": "2026-12-31T05:29:38.312Z",
    "error": null,
-   "lectura": "2026-12-31T04:17:56.678Z"
+   "lectura": "2026-12-31T05:18:26.402Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T04:29:36.013Z",
+   "ultimo_ok": "2026-12-31T05:29:38.312Z",
    "error": null
   }
  },
@@ -332,14 +332,26 @@
   {
    "id": "920984689",
    "nombre": "Nueva Aldea",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Ránquil",
    "region": "Ñuble",
-   "superficie_ha": 0.1,
+   "superficie_ha": 1.6,
    "inicio": "2026-12-30",
    "lat": -36.6486,
    "lon": -72.4667,
-   "cambio": "2026-12-31T04:17:56.678Z"
+   "cambio": "2026-12-31T04:47:11.870Z"
+  },
+  {
+   "id": "921006665",
+   "nombre": "Eugenia M",
+   "estado": "Bajo observación",
+   "comuna": "Coihueco",
+   "region": "Ñuble",
+   "superficie_ha": 0.35,
+   "inicio": "2026-12-31",
+   "lat": -36.5153,
+   "lon": -71.735,
+   "cambio": "2026-12-31T04:47:11.870Z"
   }
  ],
  "dudosos": [],
