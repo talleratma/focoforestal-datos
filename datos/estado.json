@@ -1,24 +1,52 @@
 {
- "generado": "2026-12-31T18:45:21.229Z",
+ "generado": "2026-12-31T19:29:25.206Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T18:45:21.229Z",
+   "ultimo_ok": "2026-12-31T19:29:25.206Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T18:45:21.229Z",
+   "ultimo_ok": "2026-12-31T19:29:25.206Z",
    "error": null,
    "lectura": "2026-12-31T13:48:11.884Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T18:45:21.229Z",
+   "ultimo_ok": "2026-12-31T19:29:25.206Z",
    "error": null
   }
  },
  "alertas": [
+  {
+   "id": "d6c8930f-cdba-45bd-8e5b-b9cbb5fcf2aa",
+   "nivel": "preventiva",
+   "titulo": "Se declara Alerta Temprana Preventiva para las provincias de Magallanes y Última Esperanza por amenaza de incendios forestales",
+   "comunas": [],
+   "provincias": [
+    "Magallanes",
+    "Última Esperanza"
+   ],
+   "region": "Región de Magallanes y de la Antártica Chilena",
+   "cancelada": false,
+   "claves": {
+    "comunas": [],
+    "provincias": [
+     "magallanes",
+     "ultimaesperanza"
+    ],
+    "region": null
+   },
+   "fecha": "2026-12-31T16:17:30.3030-03:00",
+   "incendio": null,
+   "superficie_ha": null,
+   "estado": null,
+   "texto": "La Corporación Nacional Forestal (CONAF), señala que en consideración a los antecedentes técnicos y la vulnerabilidad de las zonas interiores de las provincias de Magallanes y Última Esperanza, la combinación de temperaturas sobre el promedio local, disminución de la humedad relativa y fuertes rachas de viento del suroeste genera un escenario propicio para la ignición y rápida propagación de incendios forestales.\nDe acuerdo con la información proporcionada por la Dirección Meteorológica de Chile (DMC), mediante la Actualización del Aviso Meteorológico CNA B12 06/2026, se prevé que, para el sábado 02 de enero de 2027, las variables meteorológicas de temperatura, humedad relativa y viento en superficie alcancen valores que podrían favorecer la propagación de incendios forestales en la Región de Magallanes. Asimismo, se pronostican las siguientes condiciones en la zona interior de la región: Temperatura máxima: entre 21 °C y 23 °C. Humedad relativa: entre 45% y 55%. Viento en superficie: dirección suroeste (SW) con intensidades de 30 a 40 km/h y rachas de hasta 50 km/h.\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED declara Alerta Temprana Preventiva Provincial por amenaza de incendios forestales, vigente a contar de hoy y hasta que las condiciones así lo ameriten.\nA partir de la declaración de Alerta Temprana Preventiva por amenaza de incendios forestales, se refuerza el llamado a las personas que eviten el uso del fuego al aire libre, no realicen actividades que puedan ocasionar chispas en zonas de vegetación -como utilización de maquinaria- e informen de inmediato la presencia de humo o focos de incendio a los organismos de respuesta. Por otra parte, el SINAPRED refuerza la vigilancia permanente del territorio generando el alistamiento de capacidades operativas para responder oportunamente.",
+   "enlace": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-provincias-de-magallanes-y-ultima-esperanza-por-amenaza-de-incendios-forestales-2026-12-31-16-18-22",
+   "cruce": "sin nombre de incendio",
+   "foco": null
+  },
   {
    "id": "c931246d-5651-44e9-aa89-58ea74929ce2",
    "nivel": "roja",
