@@ -1,28 +1,28 @@
 {
- "generado": "2026-12-31T17:20:44.409Z",
+ "generado": "2026-12-31T17:59:51.712Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T17:20:44.409Z",
+   "ultimo_ok": "2026-12-31T17:59:51.712Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T17:20:44.409Z",
+   "ultimo_ok": "2026-12-31T17:59:51.712Z",
    "error": null,
    "lectura": "2026-12-31T13:48:11.884Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T17:20:44.409Z",
+   "ultimo_ok": "2026-12-31T17:59:51.712Z",
    "error": null
   }
  },
  "alertas": [
   {
-   "id": "976f759f-3d7b-4b75-add9-e4e7fb6b2634",
+   "id": "c931246d-5651-44e9-aa89-58ea74929ce2",
    "nivel": "roja",
-   "titulo": "Monitoreo Alerta Roja para la comuna de Lampa por incendio forestal",
+   "titulo": "Se declara Alerta Amarilla y cancela Alerta Roja para la comuna de Lampa por incendio forestal",
    "comunas": [
     "Lampa"
    ],
@@ -36,11 +36,11 @@
     "provincias": [],
     "region": null
    },
-   "fecha": "2026-12-31T13:01:00.000-03:00",
+   "fecha": "2026-12-31T14:16:35.3535-03:00",
    "incendio": "Lamparaiso",
    "superficie_ha": 295,
    "estado": "En combate",
-   "texto": "De acuerdo con la información técnica proporcionada por CONAF y el SINAPRED respecto al incendio forestal en la comuna de Lampa, se informa el siguiente detalle:\nNombre del incendio\nLamparaiso\nEstado\nEn combate\nSuperficie\n295 hectáreas\nRecursos\nCuerpo de Bomberos de Colina-Lampa y Tiltil\n4 brigadas, 3 técnicos, 4 Helicópteros, 1 Avión cisterna, 1 Camión y 1 unidad de prevención CONAF\nEn consideración a este antecedente y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED mantiene la Alerta Roja para la comuna de Lampa por incendio forestal, que se encuentra vigente desde el 30 de diciembre de 2026.",
+   "texto": "De acuerdo con la información técnica proporcionada por CONAF y el SINAPRED respecto al incendio forestal en la comuna de Lampa, se informa el siguiente detalle:\nNombre del incendio\nLamparaiso\nEstado\nEn combate\nSuperficie\n295 hectáreas\nObservaciones\nCONAF informa disminución del riesgo de viviendas, pero reporta posible proyección a planta fotovoltaica.\nRecursos\nCuerpo de Bomberos de Colina-Lampa y Tiltil\n4 brigadas, 3 técnicos, 4 Helicópteros, 1 Avión cisterna, 2 camiones cisterna y 1 unidad de prevención CONAF\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED cancela la Alerta Roja y declara Alerta Amarilla para la comuna de Lampa por incendio forestal, vigente desde hoy y hasta que las condiciones del incendio así lo ameriten.\nCon la declaración de la Alerta Amarilla, se alistarán escalonadamente los recursos necesarios, en apoyo adicional a lo ya desplegado por CONAF, Bomberos y el Sistema Nacional de Prevención y Respuesta ante Desastres; para intervenir de acuerdo a la evolución del evento, con el objeto de evitar que éste crezca en extensión y severidad, minimizando los efectos negativos en las personas, sus bienes y el medio ambiente.",
    "enlace": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20",
    "cruce": "ok",
    "foco": "920745185"
@@ -357,12 +357,5 @@
   }
  ],
  "dudosos": [],
- "evacuaciones": [
-  {
-   "id": "SenapredChile/1722",
-   "fecha": "2026-12-30T17:43:03+00:00",
-   "texto": "#SENAPREDInforma\n¡ATENCIÓN&#33; Por incendio forestal SENAPRED solicita evacuar Fundo Viña del Bosque ex sector Las Cabras, comuna de #VillaAlemana, Región de Valparaíso.\nPara reforzar la evacuación en terreno por parte de los organismos técnicos #SENAPRED activó mensajería SAE 📲. Actúa con calma y acata las indicaciones de la autoridad y de los equipos de respuesta. Durante la evacuación, no olvides considerar a tu mascota y sus necesidades.\nMás información en: https://senapred.cl/dimension-animal/",
-   "clave": "villaalemana"
-  }
- ]
+ "evacuaciones": []
 }
