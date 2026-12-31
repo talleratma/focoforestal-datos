@@ -1,24 +1,50 @@
 {
- "generado": "2026-12-31T21:37:36.407Z",
+ "generado": "2026-12-31T22:24:00.781Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T21:37:36.407Z",
+   "ultimo_ok": "2026-12-31T22:24:00.781Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T21:37:36.407Z",
+   "ultimo_ok": "2026-12-31T22:24:00.781Z",
    "error": null,
    "lectura": "2026-12-31T13:48:11.884Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T21:37:36.407Z",
+   "ultimo_ok": "2026-12-31T22:24:00.781Z",
    "error": null
   }
  },
  "alertas": [
+  {
+   "id": "ec96575e-aa55-4535-bcf8-57cd8d59ec2d",
+   "nivel": "amarilla",
+   "titulo": "Monitoreo Alerta Amarilla para la comuna de Lampa por incendio forestal",
+   "comunas": [
+    "Lampa"
+   ],
+   "provincias": [],
+   "region": "Región Metropolitana de Santiago",
+   "cancelada": false,
+   "claves": {
+    "comunas": [
+     "lampa"
+    ],
+    "provincias": [],
+    "region": null
+   },
+   "fecha": "2026-12-31T19:17:26.2626-03:00",
+   "incendio": "Lamparaiso",
+   "superficie_ha": 360,
+   "estado": "En combate",
+   "texto": "De acuerdo con la información técnica proporcionada por CONAF y el SINAPRED respecto al incendio forestal en la comuna de Lampa, se informa el siguiente detalle:\nNombre del incendio\nLamparaiso\nEstado\nEn combate\nSuperficie\n360 hectáreas\nObservaciones\nCONAF informa disminución del riesgo de viviendas, pero reporta posible proyección a planta fotovoltaica.\nRecursos\nCuerpo de Bomberos de Colina-Lampa y Tiltil\n6 brigadas, 3 técnicos, 4 helicópteros, 2 aviones cisterna, 1 avión de coordinación, 2 camiones cisterna y 1 unidad de prevención CONAF\nEn consideración a este antecedente y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED mantiene la Alerta Amarilla para la Comuna de Lampa por incendio forestal, que se encuentra vigente desde el 31 de diciembre de 2026.",
+   "enlace": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20",
+   "cruce": "ok",
+   "foco": "920745185"
+  },
   {
    "id": "d6c8930f-cdba-45bd-8e5b-b9cbb5fcf2aa",
    "nivel": "preventiva",
@@ -46,32 +72,6 @@
    "enlace": "https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-provincias-de-magallanes-y-ultima-esperanza-por-amenaza-de-incendios-forestales-2026-12-31-16-18-22",
    "cruce": "sin nombre de incendio",
    "foco": null
-  },
-  {
-   "id": "c931246d-5651-44e9-aa89-58ea74929ce2",
-   "nivel": "roja",
-   "titulo": "Se declara Alerta Amarilla y cancela Alerta Roja para la comuna de Lampa por incendio forestal",
-   "comunas": [
-    "Lampa"
-   ],
-   "provincias": [],
-   "region": "Región Metropolitana de Santiago",
-   "cancelada": false,
-   "claves": {
-    "comunas": [
-     "lampa"
-    ],
-    "provincias": [],
-    "region": null
-   },
-   "fecha": "2026-12-31T14:16:35.3535-03:00",
-   "incendio": "Lamparaiso",
-   "superficie_ha": 295,
-   "estado": "En combate",
-   "texto": "De acuerdo con la información técnica proporcionada por CONAF y el SINAPRED respecto al incendio forestal en la comuna de Lampa, se informa el siguiente detalle:\nNombre del incendio\nLamparaiso\nEstado\nEn combate\nSuperficie\n295 hectáreas\nObservaciones\nCONAF informa disminución del riesgo de viviendas, pero reporta posible proyección a planta fotovoltaica.\nRecursos\nCuerpo de Bomberos de Colina-Lampa y Tiltil\n4 brigadas, 3 técnicos, 4 Helicópteros, 1 Avión cisterna, 2 camiones cisterna y 1 unidad de prevención CONAF\nEn consideración a estos antecedentes y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED cancela la Alerta Roja y declara Alerta Amarilla para la comuna de Lampa por incendio forestal, vigente desde hoy y hasta que las condiciones del incendio así lo ameriten.\nCon la declaración de la Alerta Amarilla, se alistarán escalonadamente los recursos necesarios, en apoyo adicional a lo ya desplegado por CONAF, Bomberos y el Sistema Nacional de Prevención y Respuesta ante Desastres; para intervenir de acuerdo a la evolución del evento, con el objeto de evitar que éste crezca en extensión y severidad, minimizando los efectos negativos en las personas, sus bienes y el medio ambiente.",
-   "enlace": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20",
-   "cruce": "ok",
-   "foco": "920745185"
   },
   {
    "id": "42a4a456-4b6e-4c62-80e2-f4d3bcab49df",
