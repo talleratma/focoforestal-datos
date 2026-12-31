@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-31T06:25:56.882Z",
+ "generado": "2026-12-31T07:48:06.178Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T06:25:56.882Z",
+   "ultimo_ok": "2026-12-31T07:48:06.178Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T06:25:56.882Z",
+   "ultimo_ok": "2026-12-31T07:48:06.178Z",
    "error": null,
-   "lectura": "2026-12-31T06:18:09.813Z"
+   "lectura": "2026-12-31T07:33:50.350Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T06:25:56.882Z",
+   "ultimo_ok": "2026-12-31T07:48:06.178Z",
    "error": null
   }
  },
@@ -344,14 +344,14 @@
   {
    "id": "921006665",
    "nombre": "Eugenia M",
-   "estado": "Bajo observación",
+   "estado": "Controlado",
    "comuna": "Coihueco",
    "region": "Ñuble",
    "superficie_ha": 0.35,
    "inicio": "2026-12-31",
    "lat": -36.5153,
    "lon": -71.735,
-   "cambio": "2026-12-31T04:47:11.870Z"
+   "cambio": "2026-12-31T06:47:08.259Z"
   },
   {
    "id": "920985931",
