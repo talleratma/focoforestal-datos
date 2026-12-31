@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-31T00:23:38.634Z",
+ "generado": "2026-12-31T01:38:13.761Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T00:23:38.634Z",
+   "ultimo_ok": "2026-12-31T01:38:13.761Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T00:23:38.634Z",
+   "ultimo_ok": "2026-12-31T01:38:13.761Z",
    "error": null,
-   "lectura": "2026-12-31T00:17:13.136Z"
+   "lectura": "2026-12-31T01:33:12.863Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T00:23:38.634Z",
+   "ultimo_ok": "2026-12-31T01:38:13.761Z",
    "error": null
   }
  },
@@ -330,18 +330,6 @@
    "cambio": "2026-12-30T23:39:12.910Z"
   },
   {
-   "id": "920850383",
-   "nombre": "Tranaquepe",
-   "estado": "Controlado",
-   "comuna": "Tirúa",
-   "region": "Biobío",
-   "superficie_ha": 0.08,
-   "inicio": "2026-12-30",
-   "lat": -38.1842,
-   "lon": -73.4167,
-   "cambio": "2026-12-30T23:39:12.910Z"
-  },
-  {
    "id": "920866036",
    "nombre": "Hacienda Labbe",
    "estado": "Controlado",
@@ -352,18 +340,6 @@
    "lat": -34.2052,
    "lon": -70.6703,
    "cambio": "2026-12-31T00:17:13.136Z"
-  },
-  {
-   "id": "920903486",
-   "nombre": "Vicuña Mackenna 3",
-   "estado": "En combate",
-   "comuna": "Melipilla",
-   "region": "Metropolitana",
-   "superficie_ha": 0.1,
-   "inicio": "2026-12-30",
-   "lat": -33.6753,
-   "lon": -71.2279,
-   "cambio": "2026-12-30T23:39:12.910Z"
   }
  ],
  "dudosos": [],
