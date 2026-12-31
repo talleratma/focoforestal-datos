@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-30T23:52:09.571Z",
+ "generado": "2026-12-31T00:23:38.634Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T23:52:09.571Z",
+   "ultimo_ok": "2026-12-31T00:23:38.634Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T23:52:09.571Z",
+   "ultimo_ok": "2026-12-31T00:23:38.634Z",
    "error": null,
-   "lectura": "2026-12-30T23:48:34.376Z"
+   "lectura": "2026-12-31T00:17:13.136Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-30T23:52:09.571Z",
+   "ultimo_ok": "2026-12-31T00:23:38.634Z",
    "error": null
   }
  },
@@ -344,14 +344,14 @@
   {
    "id": "920866036",
    "nombre": "Hacienda Labbe",
-   "estado": "En combate",
+   "estado": "Controlado",
    "comuna": "Machalí",
    "region": "O'Higgins",
    "superficie_ha": 1.4,
    "inicio": "2026-12-30",
    "lat": -34.2052,
    "lon": -70.6703,
-   "cambio": "2026-12-30T23:41:20.348Z"
+   "cambio": "2026-12-31T00:17:13.136Z"
   },
   {
    "id": "920903486",
