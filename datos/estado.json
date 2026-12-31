@@ -1,20 +1,20 @@
 {
- "generado": "2026-12-31T10:35:22.954Z",
+ "generado": "2026-12-31T11:21:51.028Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T10:35:22.954Z",
+   "ultimo_ok": "2026-12-31T11:21:51.028Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T10:35:22.954Z",
+   "ultimo_ok": "2026-12-31T11:21:51.028Z",
    "error": null,
-   "lectura": "2026-12-31T10:32:58.639Z"
+   "lectura": "2026-12-31T11:18:35.162Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2026-12-31T10:35:22.954Z",
+   "ultimo_ok": "2026-12-31T11:21:51.028Z",
    "error": null
   }
  },
@@ -331,7 +331,7 @@
   },
   {
    "id": "920984689",
-   "nombre": "Nueva Aldea",
+   "nombre": "La Alfalfa Lote A",
    "estado": "Controlado",
    "comuna": "Ránquil",
    "region": "Ñuble",
@@ -339,7 +339,7 @@
    "inicio": "2026-12-30",
    "lat": -36.6486,
    "lon": -72.4667,
-   "cambio": "2026-12-31T06:04:45.533Z"
+   "cambio": "2026-12-31T11:04:17.015Z"
   },
   {
    "id": "921006665",
@@ -356,14 +356,14 @@
   {
    "id": "920985931",
    "nombre": "Pupunahue 2",
-   "estado": "Bajo observación",
+   "estado": "En combate",
    "comuna": "Máfil",
    "region": "Los Ríos",
    "superficie_ha": 0.01,
    "inicio": "2026-12-30",
    "lat": -39.8081,
    "lon": -72.9255,
-   "cambio": "2026-12-31T05:34:32.013Z"
+   "cambio": "2026-12-31T10:47:58.203Z"
   }
  ],
  "dudosos": [],
