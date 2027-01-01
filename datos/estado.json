@@ -1,50 +1,24 @@
 {
- "generado": "2027-01-01T23:10:40.696Z",
+ "generado": "2027-01-01T23:50:48.320Z",
  "fuentes": {
   "senapred": {
    "ok": true,
-   "ultimo_ok": "2027-01-01T23:10:40.696Z",
+   "ultimo_ok": "2027-01-01T23:50:48.320Z",
    "error": null
   },
   "conaf": {
    "ok": true,
-   "ultimo_ok": "2027-01-01T23:10:40.696Z",
+   "ultimo_ok": "2027-01-01T23:50:48.320Z",
    "error": null,
    "lectura": "2026-12-31T13:48:11.884Z"
   },
   "telegram": {
    "ok": true,
-   "ultimo_ok": "2027-01-01T23:10:40.696Z",
+   "ultimo_ok": "2027-01-01T23:50:48.320Z",
    "error": null
   }
  },
  "alertas": [
-  {
-   "id": "ec96575e-aa55-4535-bcf8-57cd8d59ec2d",
-   "nivel": "amarilla",
-   "titulo": "Monitoreo Alerta Amarilla para la comuna de Lampa por incendio forestal",
-   "comunas": [
-    "Lampa"
-   ],
-   "provincias": [],
-   "region": "Región Metropolitana de Santiago",
-   "cancelada": false,
-   "claves": {
-    "comunas": [
-     "lampa"
-    ],
-    "provincias": [],
-    "region": null
-   },
-   "fecha": "2026-12-31T19:17:26.2626-03:00",
-   "incendio": "Lamparaiso",
-   "superficie_ha": 360,
-   "estado": "En combate",
-   "texto": "De acuerdo con la información técnica proporcionada por CONAF y el SINAPRED respecto al incendio forestal en la comuna de Lampa, se informa el siguiente detalle:\nNombre del incendio\nLamparaiso\nEstado\nEn combate\nSuperficie\n360 hectáreas\nObservaciones\nCONAF informa disminución del riesgo de viviendas, pero reporta posible proyección a planta fotovoltaica.\nRecursos\nCuerpo de Bomberos de Colina-Lampa y Tiltil\n6 brigadas, 3 técnicos, 4 helicópteros, 2 aviones cisterna, 1 avión de coordinación, 2 camiones cisterna y 1 unidad de prevención CONAF\nEn consideración a este antecedente y en base a la información técnica proporcionada por CONAF, la Dirección Regional de SENAPRED mantiene la Alerta Amarilla para la Comuna de Lampa por incendio forestal, que se encuentra vigente desde el 31 de diciembre de 2026.",
-   "enlace": "https://senapred.cl/alerta/se-declara-alerta-roja-para-la-comuna-de-lampa-por-incendio-forestal-2026-12-30-16-37-20",
-   "cruce": "ok",
-   "foco": "920745185"
-  },
   {
    "id": "d6c8930f-cdba-45bd-8e5b-b9cbb5fcf2aa",
    "nivel": "preventiva",
